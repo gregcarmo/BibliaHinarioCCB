@@ -6,12 +6,16 @@
     "orientation": "portrait",
     "icon": "./assets/bible-icon.png",
     "userInterfaceStyle": "automatic",
-    "newArchEnabled": true,
-    "splash": {
-      "image": "./assets/bible-splash.png",
-      "resizeMode": "contain",
-      "backgroundColor": "#191919"
-    },
+    "plugins": [
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/bible-splash.png",
+          "resizeMode": "contain",
+          "backgroundColor": "#191919"
+        }
+      ]
+    ],
     "ios": {
       "supportsTablet": true
     },
