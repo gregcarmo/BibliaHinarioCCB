@@ -7,6 +7,8 @@ import { View, TouchableOpacity, Text, StyleSheet, ScrollView, StatusBar, TextIn
 import { bookContent } from "./bookContent";
 import { hinoContent } from "./hinoContent";
 import { SafeAreaProvider, useSafeAreaInsets } from "react-native-safe-area-context";
+import { WebView } from "react-native-webview";
+import { abcjsBase64 } from "./assets/abcjs-base64";
 
 const Stack = createNativeStackNavigator();
 const Tab = createMaterialTopTabNavigator();
@@ -197,7 +199,7 @@ const HinarioScreen = ({ navigation }) => {
 };
 
 // Hino Content Screen Component
-const HinoContentScreen = ({ route }) => {
+const HinoContentScreen = ({ route, navigation }) => {
   const { colors } = useTheme();
   const { hinoId } = route.params;
   const hino = hinoContent[hinoId];
@@ -212,7 +214,107 @@ const HinoContentScreen = ({ route }) => {
           </Text>
         ))}
       </Text>
+      <TouchableOpacity
+        style={[styles.button, { marginTop: 20 }]}
+        onPress={() => navigation.navigate("HinoPartitura", { hinoId })}
+      >
+        <Text style={styles.buttonText}>Partitura</Text>
+      </TouchableOpacity>
     </ScrollView>
+  );
+};
+
+// Hino Partitura Screen Component
+const HinoPartituraScreen = ({ route }) => {
+  const { colors } = useTheme();
+  const colorScheme = useColorScheme();
+  const isDark = colorScheme === "dark";
+  const { hinoId } = route.params;
+  const hino = hinoContent[hinoId];
+
+  // Use specific abc notation if provided, otherwise a standard scale using the hino's title
+  const abcNotation = hino.abc || `X: 999\nT: ${hino.title}\nC: CCB\nM: 4/4\nL: 1/4\nK: C\nC D E F | G A B c | c B A G | F E D C |`;
+
+  // Inline HTML string using base64 for fully offline rendering of abcjs
+  const htmlContent = `
+    <!DOCTYPE html>
+    <html>
+      <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=4.0, user-scalable=yes" />
+        <style>
+          body {
+            margin: 0;
+            padding: 16px;
+            background-color: ${isDark ? "#191919" : "#ffffff"};
+            color: ${isDark ? "#ffffff" : "#000000"};
+            display: flex;
+            justify-content: center;
+          }
+          #paper {
+            width: 100%;
+            max-width: 800px;
+          }
+          svg {
+            width: 100% !important;
+            height: auto !important;
+          }
+          svg path, svg rect {
+            fill: ${isDark ? "#ffffff" : "#000000"} !important;
+            stroke: ${isDark ? "#ffffff" : "#000000"} !important;
+          }
+          svg text {
+            fill: ${isDark ? "#ffffff" : "#000000"} !important;
+            stroke: none !important;
+          }
+          @media (prefers-color-scheme: dark) {
+            body {
+              background-color: #191919 !important;
+              color: #ffffff !important;
+            }
+            svg path, svg rect {
+              fill: #ffffff !important;
+              stroke: #ffffff !important;
+            }
+            svg text {
+              fill: #ffffff !important;
+              stroke: none !important;
+            }
+          }
+        </style>
+        <script src="data:text/javascript;base64,${abcjsBase64}"></script>
+      </head>
+      <body>
+        <div id="paper"></div>
+        <script type="text/javascript">
+          try {
+            const abc = ${JSON.stringify(abcNotation)};
+            ABCJS.renderAbc("paper", abc, {
+              responsive: "resize",
+              scale: 1.0,
+              paddingtop: 0,
+              paddingbottom: 0,
+              paddingright: 0,
+              paddingleft: 0
+            });
+          } catch (e) {
+            document.body.innerHTML = "<p style='color: red;'>Erro ao renderizar partitura: " + e.message + "</p>";
+          }
+        </script>
+      </body>
+    </html>
+  `;
+
+  return (
+    <View style={{ flex: 1, backgroundColor: colors.background }}>
+      <WebView
+        originWhitelist={["*"]}
+        source={{ html: htmlContent }}
+        style={{ flex: 1, backgroundColor: colors.background }}
+        javaScriptEnabled={true}
+        domStorageEnabled={true}
+        scalesPageToFit={true}
+      />
+    </View>
   );
 };
 
@@ -288,6 +390,18 @@ const HinarioStack = () => {
           },
         })}
       />
+      <Stack.Screen
+        name="HinoPartitura"
+        component={HinoPartituraScreen}
+        options={({ route }) => ({
+          title: `Partitura - Hino ${route.params.hinoId}`,
+          headerTitleAlign: "center",
+          headerTintColor: "#fff",
+          headerStyle: {
+            backgroundColor: "#4A90E2",
+          },
+        })}
+      />
     </Stack.Navigator>
   );
 };
@@ -325,6 +439,7 @@ const MainTabs = () => {
     <Tab.Navigator
       tabBarPosition="bottom"
       screenOptions={{
+        swipeEnabled: false,
         tabBarStyle: {
           backgroundColor: theme.colors.background,
           borderTopColor: theme.colors.border,

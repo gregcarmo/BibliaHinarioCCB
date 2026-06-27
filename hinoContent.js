@@ -26,7 +26,22 @@ Faze perfeito o meu coração,
 Santo,_ardoroso em Te servir,
 Sempre voltado aos bens do porvir;
 Mestre amado, desejo Te_ouvir.
-    `
+    `,
+    abc: `X: 1
+T: 1. Cristo, meu Mestre...
+C: Leila Naylor Morris
+Q: 1/4=61
+M: 4/4
+L: 1/8
+K: Eb
+G2 G G yB2 B2 | E2 A A G4 !breath!y/ | vc2 c c
+w: Cris-to meu Mes-tre e meu Se-nhor, Eu Te a-
+B2 G G | G2 F uF F4 !breath!y/ | vG2 G G B2 B2 |
+w: do-ro, por fé, com fer-vor; Ro-go que guar-des
+c2 d e d4 !breath!y/ | ve2 d c B2 G B |
+w: meu co-ra-ção; Vem pro-te-gê-lo com
+B2 B3/2 A/ y G4 !breath!y/ | vc2 d e e2 HE !breath!y/ F | G2 y G3/2 F/ y E4 |]
+w: Tu-a un-ção E de-fen-dê-lo, ó meu Guar-di-ão`
   },
   2: {
     title: "2. De Deus tu és eleita",
@@ -45,7 +60,8 @@ A fim de resgatar-te, Seu sangue derramou.
 Consagra-te a Ele, andando_em Sua luz;
 Em breve, no Seu reino, gloriosa entrarás,
 E_a face do Esposo, no céu, contemplarás.
-    `
+    `,
+    abc: `X: 2\nT: 2. De Deus tu és eleita\nC: Tradicional\nM: 4/4\nL: 1/4\nK: G\nD2 | G2 G G | F2 D2 | G2 A B | A3 A | B2 B B | A2 F2 | G2 E A | D3 D | G2 A B | d2 B2 | c2 B A | G3 |`
   },
   3: {
     title: "3. Faz-nos ouvir Tua voz",
