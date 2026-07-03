@@ -33,15 +33,48 @@ C: Leila Naylor Morris
 Q: 1/4=61
 M: 4/4
 L: 1/8
+%%staves (S C) (T B)
+V:S  clef=treble
+V:C  clef=treble
+V:T  clef=bass
+V:B  clef=bass
 K: Eb
-G2 G G yB2 B2 | E2 A A G4 !breath!y/ | vc2 c c
+%
+[V:S] G2 G G yB2 B2 | E2 A A G4 !breath!y/ | vc2 c c
+[V:C] E2 E E yF2 B,2 | C2 E E E4 !breath!y/ | E2 E E
 w: Cris-to meu Mes-tre e meu Se-nhor, Eu Te a-
-B2 G G | G2 F uF F4 !breath!y/ | vG2 G G B2 B2 |
+w: Mes-tre di-vi-no, sem-pre sen-ti Meu co-ra-
+w: Va-le pro-fun-do, chei-o de Mal, É es-te
+w: Mes-tre pie-do-so, com Tu-a mão, Fa-ze per-
+[V:T] B,2 B, B, yB,2 F,2 | G,2 C A, B,4 !breath!y/ | vA,2 A, A,
+[V:B] E,2 E, E, yD,2 D,2 | C,2 A,, C, E,4 !breath!y/ | A,2 A, A,
+%
+[V:S] B2 G G | G2 F uF F4 !breath!y/ | vG2 G G B2 B2 |
+[V:C] E2 B, B, | E2 E E D4 !breath!y/ | E2 E E F2 G2 |
 w: do-ro, por fé, com fer-vor; Ro-go que guar-des
-c2 d e d4 !breath!y/ | ve2 d c B2 G B |
+w: ção de-pen-den-te de ti; Bom fun-da-men-to
+w: mun-do, ó Rei di-vi-nal. Só Tu-a for-ça
+w: fei-to  o meu co-ra-ção, san-to,~ar-do-ro-so
+[V:T] G,2 E, E, | G,2 =A, uA, B,4 !breath!y/ | vB,2 B, vB, B,2 E2 |
+[V:B] E,2 E, E, | C,2 F, F, B,, _A,, G,, F,, !breath!y/ | E,,2 E, uE, D,2 E,2 |
+%
+[V:S] c2 d e d4 !breath!y/ | ve2 d c B2 G B |
+[V:C] A2 A G F4 !breath!y/ | E2 A A G2 E G |
 w: meu co-ra-ção; Vem pro-te-gê-lo com
-B2 B3/2 A/ y G4 !breath!y/ | vc2 d e e2 HE !breath!y/ F | G2 y G3/2 F/ y E4 |]
-w: Tu-a un-ção E de-fen-dê-lo, ó meu Guar-di-ão`
+w: dá-lhe, Se-nhor, Dá-lhe fir-me-za, vir-
+w: po-de man-ter San-to e pu-ro, na
+w: em Te ser-vir, Sem-pre vol-ta-do aos
+[V:T] E2 B, B, B,4 !breath!y/ | vB,2 E E E2 B, E |
+[V:B] A,2 uF, vE, (uB,2 A,2 !breath!y/ | G,2) A, A, E,2 E, E, |
+%
+[V:S] B2 B3/2 A/ y G4 !breath!y/ | vc2 d e e2 HE !breath!y/ F | G2 y G3/2 F/ y E4 |]
+[V:C] F2 F3/2 F/ y E4 !breath!y/ | E2 A A G2 HE !breath!y/ E | E2 y D3/2 D/ y B,4 |]
+w: Tu-a un-ção E de-fen-dê-lo, ó meu Guar-di-ão.
+w: tu-de, va-lor E for-ta-le-za, ó meu Pro-te-tor.
+w: gra-ça, meu ser, Sem-pre se-gu-ro, com fé e po-der.
+w: bens do por-vir; Mes-tre a-ma-do, de-se-jo Te~ou-vir.
+[V:T] D2 D3/2 B,/ y B,4 !breath!y/ | vA,2 F, A, B,2 H=A, !breath!y/ A, | B,2 y B,3/2 _A,/ y G,4 |]
+[V:B] B,,2 B,,3/2 D,/ y E,4 !breath!y/ | A,,2 B,, C, B,,2 _C, !breath!y/ C, | B,,2 y B,,2 y E,,4 |]`
   },
   2: {
     title: "2. De Deus tu és eleita",
