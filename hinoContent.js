@@ -9458,7 +9458,7 @@ Da pena_eterna nos libertou.
     `
   },
   419: {
-    title: "\"Fazei isto em memória de Mim...\"",
+    title: "419. Fazei isto em memória de Mim...",
     content: `
 1. Sempre lembremo-nos da morte do nosso_amado_e bom Jesus;
 Sua memória celebremos, Seu sacrifício sobre_a cruz.
