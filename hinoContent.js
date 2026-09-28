@@ -34,10 +34,10 @@ Q: 1/4=61
 M: 4/4
 L: 1/8
 %%staves (S C) (T B)
-V:S  clef=treble stem=up
-V:C  clef=treble stem=up
-V:T  clef=bass stem=down
-V:B  clef=bass stem=down
+V:S  clef=treble
+V:C  clef=treble
+V:T  clef=bass
+V:B  clef=bass
 K: Eb
 %
 [V:S] G2 G G yB2 B2 | E2 A A G4 !breath!y/ | c2 c c
@@ -94,7 +94,50 @@ Consagra-te a Ele, andando_em Sua luz;
 Em breve, no Seu reino, gloriosa entrarás,
 E_a face do Esposo, no céu, contemplarás.
     `,
-    abc: `X: 2\nT: 2. De Deus tu és eleita\nC: Tradicional\nM: 4/4\nL: 1/4\nK: G\nD2 | G2 G G | F2 D2 | G2 A B | A3 A | B2 B B | A2 F2 | G2 E A | D3 D | G2 A B | d2 B2 | c2 B A | G3 |`
+    abc: `X: 2
+T: 2. De Deus tu és eleita
+C: Samuel Sebastian Wesley
+Q: 1/4=70
+M: 4/4
+L: 1/8
+%%staves (S C) (T B)
+V:S  clef=treble
+V:C  clef=treble
+V:T  clef=bass
+V:B  clef=bass
+K: Eb
+%
+[V:S] G2 | G2 G2 A2 G2 | G4 F2 !breath!y/ E2 | E2 c2 B2 A2 | G6 !breath!y/
+[V:C] E2 | E2 E2 E2 E2 | E4 D2 !breath!y/ E2 | E2 A2 F2 F2 | E6 !breath!y/
+w: De | Deus tu és e- | lei-ta, i- | gre-ja de Je- | sus,
+w: Com | ce-les-tiais a- | dor-nos es- | pe-ra~o teu Se- | nhor,
+w: É | gran-de tu-a | gló-ria, i- | gre-ja de Je- | sus;
+[V:T] B,2 | B,2 B,2 C2 B,2 | B,4 B,2 !breath!y/ B,2 | C2 E2 D2 B,2 | B,6 !breath!y/
+[V:B] E,2 | E,2 E,2 E,2 E,2 | B,,4 A,,2 !breath!y/ G,,2 | A,,2 A,,2 B,,2 D,2 | E,6 !breath!y/
+%
+[V:S] A2 | B2 e2 e2 d2 | d4 c2 !breath!y/ B2 | A2 B2 G2 E2 | F6 !breath!y/
+[V:C] D2 | E2 E2 E2 E2 | E4 E2 !breath!y/ E2 | F2 F2 B,2 C2 | D6 !breath!y/
+w: O | teu di-vi-no | Mes-tre à | gló-ria te con- | duz,
+w: Ves- | ti-da de jus- | ti-ça e | do di-vi-no~a- | mor;
+w: Con- | sa-gra-te a | E-le, an- | dan-do~em Su-a | luz,
+[V:T] B,2 | B,2 B,2 =B,2 B,2 | C4 C2 !breath!y/ E2 | C2 B,2 B,2 =A,2 | B,6 !breath!y/
+[V:B] F,2 | G,2 G,2 G,2 G,2 | A,4 A,2 !breath!y/ G,2 | F,2 D,2 E,2 C,2 | B,,6 !breath!y/
+%
+[V:S] F2 | G2 A2 B2 c2 | c4 B2 !breath!y/ e2 | e3 d c2 G2 | A6 !breath!y/
+[V:C] D2 | E2 D2 E2 E2 | E4 E2 !breath!y/ G2 | G3 G G2 G2 | F6 !breath!y/
+w: Pre- | pa-ra-te, pois | E-le mui | bre-ve vol-ta- | rá;
+w: Di- | le-ta és de | Cris-to, que | vi-da te do- | ou;
+w: Em | bre-ve, no Seu | rei-no, glo- | rio-sa en-tra- | rás,
+[V:T] B,2 | B,2 B,2 B,2 A,2 | A,4 B,2 !breath!y/ C2 | C3 =B, C2 C2 | C6 !breath!y/
+[V:B] B,,2 | E,2 F,2 G,2 A,2 | A,4 G,2 !breath!y/ C,2 | C,3 D, E,2 =E,2 | F,6 !breath!y/
+%
+[V:S] F2 | G2 G2 A2 G2 | G4 F2 !breath!y/ E2 | E2 F2 E2 D2 | E6 |]
+[V:C] D2 | E2 E2 E2 _D2 | C4 C2 !breath!y/ C2 | B,2 D2 E2 B,2 | B,6 |]
+w: A | gló-ria que te~es- | pe-ra já | pre-pa-ra-da~es- | tá.
+w: A | fim de res-ga- | tar-te, Seu | san-gue der-ra- | mou.
+w: A | fa-ce do Es- | po-so, no | céu, con-tem-pla- | rás.
+[V:T] B,2 | B,2 B,2 C2 B,2 | B,4 A,2 !breath!y/ F,2 | G,2 A,2 G,2 F,2 | G,6 |]
+[V:B] B,,2 | E,2 E,2 E,2 E,2 | A,,4 A,,2 !breath!y/ A,,2 | B,,2 B,,2 B,,2 B,,2 | [E,6E,,6] |]`
   },
   3: {
     title: "3. Faz-nos ouvir Tua voz",
@@ -117,7 +160,54 @@ A glória_eterna do Teu esplendor.
 Para_encontrar-se Contigo,_ó Jesus;
 Com santas vestes, está aguardando
 Ver Tua face no reino de luz.
-    `
+    `,
+    abc: `X: 3
+T: 3. Faz-nos ouvir Tua voz
+Q: 1/4=68
+M: 4/4
+L: 1/8
+%%staves (S C) (T B)
+V:S  clef=treble
+V:C  clef=treble
+V:T  clef=bass
+V:B  clef=bass
+K: G
+%
+[V:S] G2 G  B G2     G G | A2 A A B2 G2 !breath!y/ | c2 c c
+[V:C] D2 B, D (B, C) D D | E2 D C D2 D2 !breath!y/ | C2 D D
+w: Faz- nos ou- vir* Tu- a | voz glo- ri- o- sa, | Ó nos- so
+w: Ó Je- sus Cris-* to, ce- | les- te Es- po- so, | Vem con- du-
+w: A Tu- a~i gre-* ja es- | tá se~a- dor- nan- do | Pa- ra~en con-
+[V:T] B,2 G,2 G,2 G,2  | G,2 F,2 G,2  B,2   !breath!y/  | G,2  A,2
+[V:B] G,2 D,2 D,2 B,,2 | C,2 D,2 G,,2 (G, F, y/         | E,2) F,2
+%
+[V:S] B2 B B | A2 A A G4  !breath!y/ | G2 G  B G2     G G |
+[V:C] D2 D D | E2 D C B,4 !breath!y/ | D2 B, D (B, C) D D |
+w: Mes- tre, fi- | el Re- den- tor; | A Tu- a~i- gre- ja, di- |
+w: zir- nos, por | Teu gran- de~a- mor; | Já an- te- ve- mos, ó |
+w: trar- se Con- | ti- go,~ó Je- sus; | Com san- tas ves- tes, es- |
+[V:T] G,2 G,2  | G,2 F,2 G,4  !breath!y/ | B,2 G,2  G,2 G,2  |
+[V:B] G,2 B,,2 | C,2 D,2 G,,4 !breath!y/ | G,2 D,2  E,2 B,,2 |
+%
+[V:S] A2 A A B2 G2 !breath!y/ | c2 c c B2 B B | A2 A A G4  !breath!y/ ||
+[V:C] E2 D C D2 D2 !breath!y/ | C2 D D D2 D D | E2 D C B,4 !breath!y/ ||
+w: le- ta es- po- sa, | Sen- te por Ti i- ne- | fá- vel a- mor.
+w: Rei ma- jes- to- so, | A gló- ria~e- ter- na do | Teu es- plen- dor.
+w: tá a- guar- dan- do | Ver Tu- a fa- ce no | rei- no de luz.
+[V:T] G,2 F,2 G,2  B,2 !breath!y/ | G,2 A,2 G,2 G,2 | G,2 F,2 G,4 !breath!y/ ||
+[V:B] C,2 D,2 G,,2 (G, F, y/     | E,2) F,2 G,2 B,,2 | C,2 D,2 G,,4 !breath!y/ ||
+%
+[V:S] [P:Coro] A2 B A G3/2 B/ d2 | A2 B A G3/2 B/ d2 !breath!y/ | c2 c c B G B2 |
+[V:C]          D2 F F G3/2 G/ G2 | E2 D D D3/2 D/ G2 !breath!y/ | E2 C C D D E2 |
+w: Ó ca- ro Sal- va- dor; | a Tu- a voz de~a- mor | Nos gui- a pa- ra~o céu,
+[V:T] F,2 D2  D2   B,2  | C2  C2  B,2 G,2  !breath!y/ | G,2 G,2 G,2   G,2 |
+[V:B] D,2 C,2 B,,2 G,,2 | G,2 F,2 G,2 B,,2 !breath!y/ | C,2 E,2 G, F, E, D, |
+%
+[V:S] A2 A A HB4 !breath!y/ | c2 c e B3/2 G/ B2 | A2 A A HG4 |]
+[V:C] E2 E E ^D4 !breath!y/ | E2 E E D3/2 D/ D2 | E2 D C B,4 |]
+w: glo- rio- so lar; | Pe- la Pa- la- vra vem | nos con- so- lar.
+[V:T] G,2 F,2 HF,4 !breath!y/ | G,2 G,2 G,2 G,2 | G,2 F,2 H[G,4D,4] |]
+[V:B] C,2 C,2 B,,4 !breath!y/ | E,2 C,2 G,2 G,,2 | C,2 D,2 G,,4 |]`
   },
   4: {
     title: "4. Ouve a nossa oração",
