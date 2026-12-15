@@ -225,7 +225,47 @@ Confiando_em Teu amor, a nossa voz alçamos.
 
 3. No Teu trono, ó Senhor, recebe nesta hora
 A humilde oração do povo que Te_adora.
-    `
+    `,
+    abc: `X: 4
+T: 4. Ouve a nossa oração
+C: Bentley Deforest Ackley
+Q: 1/4=125
+M: 6/4
+L: 1/4
+%%staves (S C) (T B)
+V:S  clef=treble
+V:C  clef=treble
+V:T  clef=bass
+V:B  clef=bass
+K: Ab
+%
+[V:S] c2 c =B2 B | c2 c B2 !breath!y/ A | E2 A B2 A | A3 G3 !breath!y/ |
+[V:C] E2 E =D2 D | E2 E D2 !breath!y/ C | C2 C D2 E | D3 E3 !breath!y/ |
+w: Nos-sos o-lhos | pa-ra~os céus, ó | Deus, nós le-van- | ta-mos;
+w: Re-fri-gé-rio | ce-les-tial e | bál-sa-mo pre- | cio-so
+w: No Teu tro-no, | ó Se-nhor, re- | ce-be nes-ta | ho-ra
+[V:T] A,2 E, F,2 F, | E,2 E, G,2 !breath!y/ A, | A,2 E, E,2 C | B,3 B,3 !breath!y/ |
+[V:B] A,,2 A,, A,,2 A,, | A,,2 A,, E,2 !breath!y/ E, | A,,2 A,, G,,2 A,, | B,,3 E,3 !breath!y/ |
+%
+[V:S] d2 d c2 c | d2 B G2 !breath!y/ E | A2 B c2 =d | e3 HE3 !breath!y/ ||
+[V:C] G2 G ^F2 F | G2 G E2 !breath!y/ B, | E2 E E2 A | G3 !invertedfermata!E3 !breath!y/ ||
+w: Con-fi-an-do~em | Teu a-mor, a | nos-sa voz al- | ça-mos.
+w: É sen-tir-Te~em | nos-so ser, Pai | san-to, glo-ri- | o-so.
+w: A hu-mil-de | o-ra-ção do | po-vo que Te~a- | do-ra.
+[V:T] B,2 B, =A,2 A, | B,2 D B,2 !breath!y/ G, | A,2 G, A,2 B, | B,3 G,3 !breath!y/ ||
+[V:B] E,2 E, E,2 E, | E,2 E, D,2 !breath!y/ D, | C,2 E, A,2 F, | E,3 !invertedfermata!E,3 !breath!y/ ||
+%
+[V:S] [P:Coro] c2 c d2 c | c2 B F3 !breath!y/ | B2 B c2 B | B2 A E3 !breath!y/ |
+[V:C]          E2 E F2 E | =D2 D B,3 !breath!y/ | B,2 E D2 D | C2 C C3 !breath!y/ |
+w: Ou-ve~a nos-sa | o-ra-ção | Des-de~a Tua ha- | bi-ta-ção;
+[V:T] A,2 A, A,2 A, | A,2 A, A,3 !breath!y/ | G,2 G, G,2 G, | E,2 E, A,3 !breath!y/ |
+[V:B] A,,2 A,, A,,2 A,, | B,,2 B,, =D,3 !breath!y/ | E,2 E, E,2 E, | A,,2 A,, A,,3 !breath!y/ |
+%
+[V:S] C2 E A2 B | c2 e Hd3 !breath!y/ | c2 A c2 A | B3 HA3 |]
+[V:C] A,2 C E2 E | E2 _G F3 !breath!y/ | E2 E E2 C | D3 C3 |]
+w: Tu-a bên-ção, | Teu per-dão, | Man-da,~ó Deus pie- | do-so.
+[V:T] E,2 A, A,2 G, | A,2 A, A,3 !breath!y/ | A,2 C A,2 A, | G,3 HA,3 |]
+[V:B] A,,2 A,, C,2 E, | A,2 C, !invertedfermata!D,3 !breath!y/ | E,2 E, E,2 E, | E,3 !invertedfermata![E,3A,,3] |]`
   },
   5: {
     title: "5. A Rocha celestial",
