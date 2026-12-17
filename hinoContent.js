@@ -30,7 +30,7 @@ Mestre amado, desejo Te_ouvir.
     abc: `X: 1
 T: 1. Cristo, meu Mestre...
 C: Leila Naylor Morris
-Q: 1/4=61
+Q: 1/4=64
 M: 4/4
 L: 1/8
 %%staves (S C) (T B)
@@ -41,38 +41,38 @@ V:B  clef=bass
 K: Eb
 %
 [V:S] G2 G G yB2 B2 | E2 A A G4 !breath!y/ | c2 c c
-[V:C] E2 E E yF2 B,2 | C2 E E E4 !breath!y/ | E2 E E
 w: Cris-to meu Mes-tre e meu Se-nhor, Eu Te a-
 w: Mes-tre di-vi-no, sem-pre sen-ti Meu co-ra-
 w: Va-le pro-fun-do, chei-o de Mal, É es-te
 w: Mes-tre pie-do-so, com Tu-a mão, Fa-ze per-
+[V:C] E2 E E yF2 B,2 | C2 E E E4 !breath!y/ | E2 E E
 [V:T] B,2 B, B, yB,2 F,2 | G,2 C A, B,4 !breath!y/ | A,2 A, A,
 [V:B] E,2 E, E, yD,2 D,2 | C,2 A,, C, E,4 !breath!y/ | A,2 A, A,
 %
 [V:S] B2 G G | G2 F F F4 !breath!y/ | G2 G G B2 B2 |
-[V:C] E2 B, B, | E2 E E D4 !breath!y/ | E2 E E F2 G2 |
 w: do-ro, por fé, com fer-vor; Ro-go que guar-des
 w: ção de-pen-den-te de ti; Bom fun-da-men-to
 w: mun-do, ó Rei di-vi-nal. Só Tu-a for-ça
 w: fei-to  o meu co-ra-ção, san-to,~ar-do-ro-so
+[V:C] E2 B, B, | E2 E E D4 !breath!y/ | E2 E E F2 G2 |
 [V:T] G,2 E, E, | G,2 =A, A, B,4 !breath!y/ | B,2 B, B, B,2 E2 |
 [V:B] E,2 E, E, | C,2 F, F, B,, _A,, G,, F,, !breath!y/ | E,,2 E, E, D,2 E,2 |
 %
 [V:S] c2 d e d4 !breath!y/ | e2 d c B2 G B |
-[V:C] A2 A G F4 !breath!y/ | E2 A A G2 E G |
 w: meu co-ra-ção; Vem pro-te-gê-lo com
 w: dá-lhe, Se-nhor, Dá-lhe fir-me-za, vir-
 w: po-de man-ter San-to e pu-ro, na
 w: em Te ser-vir, Sem-pre vol-ta-do aos
+[V:C] A2 A G F4 !breath!y/ | E2 A A G2 E G |
 [V:T] E2 B, B, B,4 !breath!y/ | B,2 E E E2 B, E |
 [V:B] A,2 F, E, (B,2 A,2 !breath!y/ | G,2) A, A, E,2 E, E, |
 %
 [V:S] B2 B3/2 A/ y G4 !breath!y/ | vc2 d e e2 HE !breath!y/ F | G2 y G3/2 F/ y E4 |]
-[V:C] F2 F3/2 F/ y E4 !breath!y/ | E2 A A G2 HE !breath!y/ E | E2 y D3/2 D/ y B,4 |]
 w: Tu-a un-ção E de-fen-dê-lo, ó meu Guar-di-ão.
 w: tu-de, va-lor E for-ta-le-za, ó meu Pro-te-tor.
 w: gra-ça, meu ser, Sem-pre se-gu-ro, com fé e po-der.
 w: bens do por-vir; Mes-tre a-ma-do, de-se-jo Te~ou-vir.
+[V:C] F2 F3/2 F/ y E4 !breath!y/ | E2 A A G2 HE !breath!y/ E | E2 y D3/2 D/ y B,4 |]
 [V:T] D2 D3/2 B,/ y B,4 !breath!y/ | A,2 F, A, B,2 H=A, !breath!y/ A, | B,2 y B,3/2 _A,/ y G,4 |]
 [V:B] B,,2 B,,3/2 D,/ y E,4 !breath!y/ | A,,2 B,, C, B,,2 _C, !breath!y/ C, | B,,2 y B,,2 y E,,4 |]`
   },
@@ -97,7 +97,7 @@ E_a face do Esposo, no céu, contemplarás.
     abc: `X: 2
 T: 2. De Deus tu és eleita
 C: Samuel Sebastian Wesley
-Q: 1/4=70
+Q: 1/4=76
 M: 4/4
 L: 1/8
 %%staves (S C) (T B)
@@ -108,34 +108,34 @@ V:B  clef=bass
 K: Eb
 %
 [V:S] G2 | G2 G2 A2 G2 | G4 F2 !breath!y/ E2 | E2 c2 B2 A2 | G6 !breath!y/
-[V:C] E2 | E2 E2 E2 E2 | E4 D2 !breath!y/ E2 | E2 A2 F2 F2 | E6 !breath!y/
 w: De | Deus tu és e- | lei-ta, i- | gre-ja de Je- | sus,
 w: Com | ce-les-tiais a- | dor-nos es- | pe-ra~o teu Se- | nhor,
 w: É | gran-de tu-a | gló-ria, i- | gre-ja de Je- | sus;
+[V:C] E2 | E2 E2 E2 E2 | E4 D2 !breath!y/ E2 | E2 A2 F2 F2 | E6 !breath!y/
 [V:T] B,2 | B,2 B,2 C2 B,2 | B,4 B,2 !breath!y/ B,2 | C2 E2 D2 B,2 | B,6 !breath!y/
 [V:B] E,2 | E,2 E,2 E,2 E,2 | B,,4 A,,2 !breath!y/ G,,2 | A,,2 A,,2 B,,2 D,2 | E,6 !breath!y/
 %
 [V:S] A2 | B2 e2 e2 d2 | d4 c2 !breath!y/ B2 | A2 B2 G2 E2 | F6 !breath!y/
-[V:C] D2 | E2 E2 E2 E2 | E4 E2 !breath!y/ E2 | F2 F2 B,2 C2 | D6 !breath!y/
 w: O | teu di-vi-no | Mes-tre à | gló-ria te con- | duz,
 w: Ves- | ti-da de jus- | ti-ça e | do di-vi-no~a- | mor;
 w: Con- | sa-gra-te a | E-le, an- | dan-do~em Su-a | luz,
+[V:C] D2 | E2 E2 E2 E2 | E4 E2 !breath!y/ E2 | F2 F2 B,2 C2 | D6 !breath!y/
 [V:T] B,2 | B,2 B,2 =B,2 B,2 | C4 C2 !breath!y/ E2 | C2 B,2 B,2 =A,2 | B,6 !breath!y/
 [V:B] F,2 | G,2 G,2 G,2 G,2 | A,4 A,2 !breath!y/ G,2 | F,2 D,2 E,2 C,2 | B,,6 !breath!y/
 %
 [V:S] F2 | G2 A2 B2 c2 | c4 B2 !breath!y/ e2 | e3 d c2 G2 | A6 !breath!y/
-[V:C] D2 | E2 D2 E2 E2 | E4 E2 !breath!y/ G2 | G3 G G2 G2 | F6 !breath!y/
 w: Pre- | pa-ra-te, pois | E-le mui | bre-ve vol-ta- | rá;
 w: Di- | le-ta és de | Cris-to, que | vi-da te do- | ou;
 w: Em | bre-ve, no Seu | rei-no, glo- | rio-sa en-tra- | rás,
+[V:C] D2 | E2 D2 E2 E2 | E4 E2 !breath!y/ G2 | G3 G G2 G2 | F6 !breath!y/
 [V:T] B,2 | B,2 B,2 B,2 A,2 | A,4 B,2 !breath!y/ C2 | C3 =B, C2 C2 | C6 !breath!y/
 [V:B] B,,2 | E,2 F,2 G,2 A,2 | A,4 G,2 !breath!y/ C,2 | C,3 D, E,2 =E,2 | F,6 !breath!y/
 %
 [V:S] F2 | G2 G2 A2 G2 | G4 F2 !breath!y/ E2 | E2 F2 E2 D2 | E6 |]
-[V:C] D2 | E2 E2 E2 _D2 | C4 C2 !breath!y/ C2 | B,2 D2 E2 B,2 | B,6 |]
 w: A | gló-ria que te~es- | pe-ra já | pre-pa-ra-da~es- | tá.
 w: A | fim de res-ga- | tar-te, Seu | san-gue der-ra- | mou.
 w: A | fa-ce do Es- | po-so, no | céu, con-tem-pla- | rás.
+[V:C] D2 | E2 E2 E2 _D2 | C4 C2 !breath!y/ C2 | B,2 D2 E2 B,2 | B,6 |]
 [V:T] B,2 | B,2 B,2 C2 B,2 | B,4 A,2 !breath!y/ F,2 | G,2 A,2 G,2 F,2 | G,6 |]
 [V:B] B,,2 | E,2 E,2 E,2 E,2 | A,,4 A,,2 !breath!y/ A,,2 | B,,2 B,,2 B,,2 B,,2 | [E,6E,,6] |]`
   },
@@ -163,7 +163,7 @@ Ver Tua face no reino de luz.
     `,
     abc: `X: 3
 T: 3. Faz-nos ouvir Tua voz
-Q: 1/4=68
+Q: 1/4=73
 M: 4/4
 L: 1/8
 %%staves (S C) (T B)
@@ -174,38 +174,38 @@ V:B  clef=bass
 K: G
 %
 [V:S] G2 G  B G2     G G | A2 A A B2 G2 !breath!y/ | c2 c c
+w: Faz- nos ou- vir Tu- a | voz glo- ri- o- sa, | Ó nos- so
+w: Ó Je- sus Cris- to, ce- | les- te Es- po- so, | Vem con- du-
+w: A Tu- a~i- gre- ja es- | tá se~a- dor- nan- do | Pa- ra~en- con-
 [V:C] D2 B, D (B, C) D D | E2 D C D2 D2 !breath!y/ | C2 D D
-w: Faz- nos ou- vir* Tu- a | voz glo- ri- o- sa, | Ó nos- so
-w: Ó Je- sus Cris-* to, ce- | les- te Es- po- so, | Vem con- du-
-w: A Tu- a~i gre-* ja es- | tá se~a- dor- nan- do | Pa- ra~en con-
 [V:T] B,2 G,2 G,2 G,2  | G,2 F,2 G,2  B,2   !breath!y/  | G,2  A,2
 [V:B] G,2 D,2 D,2 B,,2 | C,2 D,2 G,,2 (G, F, y/         | E,2) F,2
 %
 [V:S] B2 B B | A2 A A G4  !breath!y/ | G2 G  B G2     G G |
-[V:C] D2 D D | E2 D C B,4 !breath!y/ | D2 B, D (B, C) D D |
 w: Mes- tre, fi- | el Re- den- tor; | A Tu- a~i- gre- ja, di- |
 w: zir- nos, por | Teu gran- de~a- mor; | Já an- te- ve- mos, ó |
 w: trar- se Con- | ti- go,~ó Je- sus; | Com san- tas ves- tes, es- |
+[V:C] D2 D D | E2 D C B,4 !breath!y/ | D2 B, D (B, C) D D |
 [V:T] G,2 G,2  | G,2 F,2 G,4  !breath!y/ | B,2 G,2  G,2 G,2  |
 [V:B] G,2 B,,2 | C,2 D,2 G,,4 !breath!y/ | G,2 D,2  E,2 B,,2 |
 %
 [V:S] A2 A A B2 G2 !breath!y/ | c2 c c B2 B B | A2 A A G4  !breath!y/ ||
-[V:C] E2 D C D2 D2 !breath!y/ | C2 D D D2 D D | E2 D C B,4 !breath!y/ ||
 w: le- ta es- po- sa, | Sen- te por Ti i- ne- | fá- vel a- mor.
 w: Rei ma- jes- to- so, | A gló- ria~e- ter- na do | Teu es- plen- dor.
 w: tá a- guar- dan- do | Ver Tu- a fa- ce no | rei- no de luz.
+[V:C] E2 D C D2 D2 !breath!y/ | C2 D D D2 D D | E2 D C B,4 !breath!y/ ||
 [V:T] G,2 F,2 G,2  B,2 !breath!y/ | G,2 A,2 G,2 G,2 | G,2 F,2 G,4 !breath!y/ ||
 [V:B] C,2 D,2 G,,2 (G, F, y/     | E,2) F,2 G,2 B,,2 | C,2 D,2 G,,4 !breath!y/ ||
 %
 [V:S] [P:Coro] A2 B A G3/2 B/ d2 | A2 B A G3/2 B/ d2 !breath!y/ | c2 c c B G B2 |
-[V:C]          D2 F F G3/2 G/ G2 | E2 D D D3/2 D/ G2 !breath!y/ | E2 C C D D E2 |
 w: Ó ca- ro Sal- va- dor; | a Tu- a voz de~a- mor | Nos gui- a pa- ra~o céu,
+[V:C]          D2 F F G3/2 G/ G2 | E2 D D D3/2 D/ G2 !breath!y/ | E2 C C D D E2 |
 [V:T] F,2 D2  D2   B,2  | C2  C2  B,2 G,2  !breath!y/ | G,2 G,2 G,2   G,2 |
 [V:B] D,2 C,2 B,,2 G,,2 | G,2 F,2 G,2 B,,2 !breath!y/ | C,2 E,2 G, F, E, D, |
 %
 [V:S] A2 A A HB4 !breath!y/ | c2 c e B3/2 G/ B2 | A2 A A HG4 |]
-[V:C] E2 E E ^D4 !breath!y/ | E2 E E D3/2 D/ D2 | E2 D C B,4 |]
 w: glo- rio- so lar; | Pe- la Pa- la- vra vem | nos con- so- lar.
+[V:C] E2 E E ^D4 !breath!y/ | E2 E E D3/2 D/ D2 | E2 D C B,4 |]
 [V:T] G,2 F,2 HF,4 !breath!y/ | G,2 G,2 G,2 G,2 | G,2 F,2 H[G,4D,4] |]
 [V:B] C,2 C,2 B,,4 !breath!y/ | E,2 C,2 G,2 G,,2 | C,2 D,2 G,,4 |]`
   },
@@ -229,7 +229,7 @@ A humilde oração do povo que Te_adora.
     abc: `X: 4
 T: 4. Ouve a nossa oração
 C: Bentley Deforest Ackley
-Q: 1/4=125
+Q: 1/4=133
 M: 6/4
 L: 1/4
 %%staves (S C) (T B)
@@ -240,30 +240,30 @@ V:B  clef=bass
 K: Ab
 %
 [V:S] c2 c =B2 B | c2 c B2 !breath!y/ A | E2 A B2 A | A3 G3 !breath!y/ |
-[V:C] E2 E =D2 D | E2 E D2 !breath!y/ C | C2 C D2 E | D3 E3 !breath!y/ |
 w: Nos-sos o-lhos | pa-ra~os céus, ó | Deus, nós le-van- | ta-mos;
 w: Re-fri-gé-rio | ce-les-tial e | bál-sa-mo pre- | cio-so
 w: No Teu tro-no, | ó Se-nhor, re- | ce-be nes-ta | ho-ra
+[V:C] E2 E =D2 D | E2 E D2 !breath!y/ C | C2 C D2 E | D3 E3 !breath!y/ |
 [V:T] A,2 E, F,2 F, | E,2 E, G,2 !breath!y/ A, | A,2 E, E,2 C | B,3 B,3 !breath!y/ |
 [V:B] A,,2 A,, A,,2 A,, | A,,2 A,, E,2 !breath!y/ E, | A,,2 A,, G,,2 A,, | B,,3 E,3 !breath!y/ |
 %
 [V:S] d2 d c2 c | d2 B G2 !breath!y/ E | A2 B c2 =d | e3 HE3 !breath!y/ ||
-[V:C] G2 G ^F2 F | G2 G E2 !breath!y/ B, | E2 E E2 A | G3 !invertedfermata!E3 !breath!y/ ||
 w: Con-fi-an-do~em | Teu a-mor, a | nos-sa voz al- | ça-mos.
 w: É sen-tir-Te~em | nos-so ser, Pai | san-to, glo-ri- | o-so.
 w: A hu-mil-de | o-ra-ção do | po-vo que Te~a- | do-ra.
+[V:C] G2 G ^F2 F | G2 G E2 !breath!y/ B, | E2 E E2 A | G3 !invertedfermata!E3 !breath!y/ ||
 [V:T] B,2 B, =A,2 A, | B,2 D B,2 !breath!y/ G, | A,2 G, A,2 B, | B,3 G,3 !breath!y/ ||
 [V:B] E,2 E, E,2 E, | E,2 E, D,2 !breath!y/ D, | C,2 E, A,2 F, | E,3 !invertedfermata!E,3 !breath!y/ ||
 %
 [V:S] [P:Coro] c2 c d2 c | c2 B F3 !breath!y/ | B2 B c2 B | B2 A E3 !breath!y/ |
-[V:C]          E2 E F2 E | =D2 D B,3 !breath!y/ | B,2 E D2 D | C2 C C3 !breath!y/ |
 w: Ou-ve~a nos-sa | o-ra-ção | Des-de~a Tua ha- | bi-ta-ção;
+[V:C]          E2 E F2 E | =D2 D B,3 !breath!y/ | B,2 E D2 D | C2 C C3 !breath!y/ |
 [V:T] A,2 A, A,2 A, | A,2 A, A,3 !breath!y/ | G,2 G, G,2 G, | E,2 E, A,3 !breath!y/ |
 [V:B] A,,2 A,, A,,2 A,, | B,,2 B,, =D,3 !breath!y/ | E,2 E, E,2 E, | A,,2 A,, A,,3 !breath!y/ |
 %
 [V:S] C2 E A2 B | c2 e Hd3 !breath!y/ | c2 A c2 A | B3 HA3 |]
-[V:C] A,2 C E2 E | E2 _G F3 !breath!y/ | E2 E E2 C | D3 C3 |]
 w: Tu-a bên-ção, | Teu per-dão, | Man-da,~ó Deus pie- | do-so.
+[V:C] A,2 C E2 E | E2 _G F3 !breath!y/ | E2 E E2 C | D3 C3 |]
 [V:T] E,2 A, A,2 G, | A,2 A, A,3 !breath!y/ | A,2 C A,2 A, | G,3 HA,3 |]
 [V:B] A,,2 A,, C,2 E, | A,2 C, !invertedfermata!D,3 !breath!y/ | E,2 E, E,2 E, | E,3 !invertedfermata![E,3A,,3] |]`
   },
@@ -289,7 +289,55 @@ Em falso_alicerce_estará.
 A todos, com grande furor;
 Mas os que sobre a Rocha estão,
 Firmeza terão nos Senhor.
-    `
+    `,
+    abc: `X: 5
+T: 5. A Rocha celestial
+C: Leila Naylor Morris
+Q: 1/8=138
+M: 6/8
+L: 1/8
+%%staves (S C) (T B)
+V:S  clef=treble
+V:C  clef=treble
+V:T  clef=bass
+V:B  clef=bass
+K: Ab
+%
+[V:S] E E E E C E | A B c E2 !breath!y/ A | G G G
+w: Sá- bio~e pru- den- te se- | rá o va- rão Que~a | ca- sa na
+w: Quem so- bre~a~a- rei- a qui- | ser cons- tru- ir, Em | vão tra- ba-
+w: As tem- pes- ta- des e~os | ven- tos vi- rão A | to- dos, com
+[V:C] C C C C A, C | E D E C2 !breath!y/ E | E E E
+[V:T] A, A, A, A, E, A, | C B, A, A,2 !breath!y/ C | B, B, B,
+[V:B] A,, A,, A,, A,, A,, A,, | A,, A,, A,, A,,2 !breath!y/ A,, | E, E, E,
+%
+[V:S] G A B | (A3 E3) !breath!y/ | E E E E C E | A B c E2 !breath!y/
+w: ro- cha er- | guer, _ | Sem- pre te- rá e- fi- | caz pro- te- ção,
+w: lha- do te- | rá, _ | Pois su- a ca- sa vi- | rá a ca- ir;
+w: gran- de fu- | ror; _ | Mas os que so- bre a | Ro- cha es- tão,
+[V:C] E A G | (E3 C3) !breath!y/ | C C C C A, C | E D E C2 !breath!y/
+[V:T] B, C D | (C3 A,3) !breath!y/ | A, A, A, A, E, A, | C B, A, A,2 !breath!y/
+[V:B] E, E, E, | A,,6 !breath!y/ | A,, A,, A,, A,, A,, A,, | A,, A,, A,, A,,2 !breath!y/
+%
+[V:S] c | B B B B A F | E3 z3 || [P:Coro] c3 A2 F |
+w: Pois | na- da a po- de~a- ba- | ter. | A Ro- cha
+w: Em | fal- so~a- li- cer- ce~es- ta- | rá.
+w: Fir- | me- za te- rão no Se- | nhor.
+[V:C] E | E E E =D D D | E3 z3 ||          E3 C2 D |
+[V:T] A, | G, G, G, F, F, A, | G,3 z3 || A,3 E,2 A, |
+[V:B] A,, | B,, B,, B,, B,, B,, B,, | E,2 D, C,2 B,, || A,,3 A,,2 A,, |
+%
+[V:S] E C F E3 !breath!y/ | c3 d2 c | B F c B3 !breath!y/ | c3 e2 e |
+w: ce- les- ti- al | É Cris- to,~o | Fi- lho de Deus, | O Fun- da-
+[V:C] C A, D C3 !breath!y/ | E3 E2 E | =D D D E3 !breath!y/ | E3 _G2 G |
+[V:T] A, E, A, A,3 !breath!y/ | A,3 B,2 A, | F, B, A, G,3 !breath!y/ | A,3 C2 A, |
+[V:B] A,, A,, A,, A,,3 !breath!y/ | A,,3 G,,2 A,, | B,, B,, B,, E,3 !breath!y/ | A,,3 A,,2 C, |
+%
+[V:S] d A B c3- | c3 !breath!y/ d3 | c B A G A B | A6 |]
+w: men- to~e- ter- nal | _ De | quem bus- ca~o rei- no dos | céus.
+[V:C] F D F =E3- | E3 !breath!y/ F3 | A G E E A G | E6 |]
+[V:T] A, F, F, G,3- | G,3 !breath!y/ B,3 | A, D C B, C D | C6 |]
+[V:B] D, D, D, C,3- | C,3 !breath!y/ B,,3 | E, E, E, E, E, E, | A,,6 |]`
   },
   6: {
     title: "6. Glória ao Justo, fiel Cordeiro!",
@@ -310,7 +358,54 @@ Para dar-nos a herança no Seu lar celestial.
     Puro, Santo, Verdadeiro!
     Pela morte no madeiro,
     Nos reconciliou com Deus.
-    `
+    `,
+    abc: `X: 6
+T: 6. Glória ao Justo, fiel Cordeiro!
+Q: 1/4=76
+M: 4/4
+L: 1/8
+%%staves (S C) (T B)
+V:S  clef=treble
+V:C  clef=treble
+V:T  clef=bass
+V:B  clef=bass
+K: C
+%
+[V:S] |: G3/2 F/ | E2 G3 c e3/2 d/ | c2 G4 !breath!y/ c3/2 B/ | A2 d4 c B | c2 G4 !breath!y/
+w: Ao Cor- | dei- ro i- ma- cu- | la- do, Je- sus | Cris- to, e- xal- | te- mos,
+w: Se- gui- | re- mos a Je- sus | Cris- to com in- | tei- ra con- fi- | an- ça;
+w: Só a | Cris- to da- re- mos | gló- ria e lou- | vo- res em e- | ter- no,
+[V:C] |: B,3/2 D/ | C2 E3 G G3/2 G/ | G2 E4 !breath!y/ G3/2 G/ | F2 D4 E F | G2 E4 !breath!y/
+[V:T] |: G,3/2 G,/ | G,2 C3 C B,3/2 B,/ | C2 C4 !breath!y/ C2 | C2 A,4 C D | E2 C4 !breath!y/
+[V:B] |: G,,3/2 B,,/ | C,2 C,3 E, G,3/2 F,/ | E,2 C,4 !breath!y/ E,2 | F,2 F,4 G,2 | C,2 C,4 !breath!y/
+%
+[V:S] G3/2 F/ | E2 G4 A B | c2 G4 !breath!y/ c B | A2 d2 B3 A | G6 !breath!y/
+w: Do Seu | No- me fa- la- | re- mos, pois, com | in- fi- ni- to~a- | mor,
+w: Te- mos | vi- va es- pe- | ran- ça de che- | gar ao lar de~a- | mor,
+w: Pois li- | vrou- nos do in- | fer- no, do pe- | ca- do e do | mal,
+[V:C] D3/2 D/ | C2 C4 F D | C2 E4 !breath!y/ G ^G | A2 ^F2 G3 D | D6 !breath!y/
+[V:T] G,3/2 G,/ | G,2 G,4 C G, | G,2 G,4 !breath!y/ E D | C2 A,2 D3 C | B,6 !breath!y/
+[V:B] B,,3/2 B,,/ | C,2 E,4 F, F, | E,2 C,4 !breath!y/ E,2 | E,2 D,2 D,3 ^F,, | G,,6 !breath!y/
+%
+[V:S] E E | A2 A4 G F | E2 G4 !breath!y/ c e | d2 A2 B2 d2 | [1,2 c6 !breath!y/ :| [3 c6 !breath!y/ ||
+w: Vei- o~à | ter- ra, glo- ri- | o- so, com po- | der e es- plen- | dor.
+w: Di- ri- | gi- dos, am- pa- | ra- dos pe- lo | sá- bio Con- du- | tor.
+w: Pa- ra | dar- nos a he- | ran- ça no Seu | lar ce- les- ti- | * | al.
+[V:C] D D | E2 (E2 F2) D2 | C2 E4 !breath!y/ E C | D2 F2 D2 F2 | [1,2 !invertedfermata!E6 !breath!y/ :| [3 (E2 F2 E2) !breath!y/ ||
+[V:T] B, B, | C2 A,4 B,2 | C2 C4 !breath!y/ C B, | A,2 A,2 G,2 B,2 | [1,2 G,6 !breath!y/ :| [3 (G,2 A,2 G,2) !breath!y/ ||
+[V:B] ^G,, G,, | A,,2 C,2 D,2 F, G, | C,2 B,,2 A,,2 !breath!y/ G,,2 | F,,2 D,2 G,,2 G,2 | [1,2 !invertedfermata!C,6 !breath!y/ :| [3 C,6 !breath!y/ ||
+%
+[V:S] [P:Final] c B | d2 A3 F F3/2 E/ | G2 E4 !breath!y/ E D | F2 D4 D C | E2 C4 !breath!y/
+w: Gló- ria~ao | Jus- to, fi- el Cor- | dei- ro, Pu- ro, | San- to, Ver- da- | dei- ro!
+[V:C]           E E | D2 F3 C B,3/2 C/ | E2 C4 !breath!y/ B, B, | B,2 B,4 B, C | C2 C4 !breath!y/
+[V:T] G, ^G, | A,2 C3 A, G,3/2 G,/ | G,2 G,4 !breath!y/ G, G, | G,2 G,4 G, G, | G,2 E,4 !breath!y/
+[V:B] C, C, | F,2 F,3 F, G,3/2 G,/ | C,2 C,4 !breath!y/ G, G, | D,2 F,4 F, E, | C,2 C,4 !breath!y/
+%
+[V:S] c B | d2 A4 G B | c2 G4 !breath!y/ e3/2 e/ | e2 d2 A2 B2 | c6 |]
+w: Pe- la | mor- te no ma- | dei- ro, Nos re- | con- ci- liou com | Deus.
+[V:C] E E | D2 F4 G G | G2 E4 !breath!y/ G3/2 ^G/ | A2 A2 F2 F2 | E6 |]
+[V:T] G, ^G, | A,2 C4 C D | C2 C4 !breath!y/ C3/2 C/ | C2 D2 D2 D2 | C6 |]
+[V:B] C, C, | F,2 F,4 E, F, | E,2 C,4 !breath!y/ C,3/2 C,/ | F,2 F,2 D,2 G,2 | [G,6C,6] |]`
   },
   7: {
     title: "7. Granjeai, granjeai os talentos",
@@ -334,7 +429,55 @@ No repouso da glória sem par.
 Pois os frutos Jesus vai pedir;
 Os talentos, jamais escondamos,
 Se quisermos a glória fruir.
-    `
+    `,
+    abc: `X: 7
+T: 7. Granjeai, granjeai os talentos
+C: João Dieners
+Q: 1/4=96
+M: 6/4
+L: 1/8
+%%staves (S C) (T B)
+V:S  clef=treble
+V:C  clef=treble
+V:T  clef=bass
+V:B  clef=bass
+K: Eb
+%
+[V:S] B,3/2 B,/ | G4 G3/2 G/ A2 G2 F2 | G6 E4 !breath!y/ B,3/2 B,/ | F4 F3/2 F/
+w: Os ta- | len- tos Je- sus nos tem | da- do, Dons ce- | les- tes de
+w: Se em | tu- do nós for- mos pru- | den- tes, Se fi- | éis o Se-
+w: Di- li- | gen- tes o- brei- ros se- | ja- mos, Pois os | fru- tos Je-
+[V:C] B,3/2 B,/ | B,4 E3/2 E/ E2 E2 E2 | E6 B,4 !breath!y/ B,3/2 B,/ | D4 D3/2 D/
+[V:T] B,3/2 B,/ | B,4 B,3/2 B,/ C2 B,2 A,2 | B,6 G,4 !breath!y/ E,3/2 E,/ | F,4 A,3/2 A,/
+[V:B] B,,3/2 B,,/ | E,4 E,3/2 E,/ E,2 E,2 E,2 | E,6 E,4 !breath!y/ G,,3/2 G,,/ | B,,4 B,,3/2 B,,/
+%
+[V:S] A2 G2 F2 | G6- G2 z2 B,3/2 B,/ | G4 G3/2 G/ A2 G2 F2 | G6 E4 !breath!y/
+w: gran- de va- | lor, _ Nós de- | ve- mos, com to- do~o cui- | da- do,
+w: nhor nos a- | char, _ Her- da- | re- mos Seus bens per- ma- | nen- tes
+w: sus vai pe- | dir, _ Os ta- | len- tos, ja- mais es- con- | da- mos,
+[V:C] D2 D2 D2 | E6- E2 z2 B,3/2 B,/ | B,4 E3/2 E/ E2 E2 E2 | E6 B,4 !breath!y/
+[V:T] C2 B,2 A,2 | B,6- B,2 z2 F,3/2 F,/ | B,4 B,3/2 B,/ C2 B,2 A,2 | B,6 G,4 !breath!y/
+[V:B] B,,2 B,,2 B,,2 | E,6- E,2 z2 D,3/2 D,/ | E,4 E,3/2 E,/ E,2 E,2 E,2 | E,6 E,4 !breath!y/
+%
+[V:S] B,3/2 B,/ | F4 F3/2 F/ A2 G2 F2 | E6- E4 !breath!y/ || [P:Coro] E3/2 E/ | c4 A3/2 c/
+w: Gran- je- | á- los, ser- vin- do~ao Se- | nhor. _ | Gran- je- | ai, gran- je-
+w: No re- | pou- so da gló- ria sem | par.
+w: Se qui- | ser- mos a gló- ria fru- | ir.
+[V:C] B,3/2 B,/ | D4 D3/2 D/ D2 D2 D2 | E2 B,2 C2 _D4 !breath!y/ ||   _D3/2 D/ | E4 C3/2 E/
+[V:T] E,3/2 E,/ | F,4 A,3/2 A,/ C2 B,2 A,2 | G,2 G,2 A,2 B,4 !breath!y/ || G,3/2 G,/ | A,4 E,3/2 A,/
+[V:B] G,,3/2 G,,/ | B,,4 B,,3/2 B,,/ B,,2 B,,2 B,,2 | E,6- E,4 !breath!y/ || E,3/2 E,/ | A,,4 A,,3/2 A,,/
+%
+[V:S] e2 d2 c2 | B6 G4 !breath!y/ B3/2 B/ | B4 A3/2 G/ F2 E2 F2 | G6- G4 !breath!y/
+w: ai os ta- | len- tos; So- bre~o | mui- to~o Se- nhor vos po- | rá; _
+[V:C] E2 E2 E2 | E6 E4 !breath!y/ E3/2 E/ | D4 D3/2 E/ D2 E2 D2 | E2 B,2 C2 _D4 !breath!y/
+[V:T] C2 B,2 A,2 | G,6 B,4 !breath!y/ G,3/2 G,/ | A,4 F,3/2 B,/ A,2 G,2 B,2 | B,2 G,2 A,2 B,4 !breath!y/
+[V:B] A,,2 A,,2 A,,2 | E,6 E,4 !breath!y/ E,3/2 E,/ | B,,4 B,,3/2 B,,/ B,,2 B,,2 B,,2 | E,6- E,4 !breath!y/
+%
+[V:S] E3/2 E/ | c4 A3/2 c/ e2 d2 c2 | B6 G4 !breath!y/ B3/2 B/ | B4 A3/2 G/ F2 G2 F2 | E6- E4 |]
+w: Vi- gi- | ai e es- tai sem- pre~a- | ten- tos, Eis que | E- le à por- ta es- | tá. _
+[V:C] _D3/2 D/ | E4 C3/2 E/ E2 E2 E2 | E6 E4 !breath!y/ G3/2 G/ | F4 D3/2 D/ D2 E2 D2 | B,6- B,4 |]
+[V:T] G,3/2 G,/ | A,4 E,3/2 A,/ C2 B,2 A,2 | G,6 B,4 !breath!y/ B,3/2 B,/ | D4 C3/2 B,/ A,2 B,2 A,2 | G,6- G,4 |]
+[V:B] E,3/2 E,/ | A,,4 A,,3/2 A,,/ A,,2 A,,2 A,,2 | E,6 E,4 !breath!y/ E,3/2 E,/ | B,,4 B,,3/2 B,,/ B,,2 B,,2 B,,2 | [E,6E,,6]- [E,4E,,4] |]`
   },
   8: {
     title: "8. Oh! Vem, sim, vem",
@@ -350,7 +493,47 @@ Mas Teus remidos sentem a Tua paz e_amor.
 
 3. Do céu Te esperamos, glorioso,_eterno Rei;
 Tu és veraz Pastor e nós somos Tua grei.
-    `
+    `,
+    abc: `X: 8
+T: 8. Oh! Vem, sim, vem
+C: Peter Philip Bilhorn
+Q: 1/8=133
+M: 6/8
+L: 1/8
+%%staves (S C) (T B)
+V:S  clef=treble
+V:C  clef=treble
+V:T  clef=bass
+V:B  clef=bass
+K: Bb
+%
+[V:S] F G A B2 B | (A2 G) A3 !breath!y/ | F G A c2 d | B3- B2 z |
+w: Nes- ta ter- re- na | vi- _ da, | ó jus- to Re- den- | tor, _
+w: No mun- do há vai- | da- _ de, | mui- ta tris- te- za~e | dor, _
+w: Do céu Te es- pe- | ra- _ mos, | glo- rio- so,~e- ter- no | Rei; _
+[V:C] D D D F2 F | E3 E3 !breath!y/ | E E E E2 E | D3- D2 z |
+[V:T] B, B, B, D2 B, | (C2 B,) C3 !breath!y/ | A, B, C A,2 A, | F,3- F,2 z |
+[V:B] B,, B,, B,, B,,2 D, | F,3 F,3 !breath!y/ | F, F, F, F,2 F, | B,,3- B,,2 z |
+%
+[V:S] d ^c d B2 =c | d2 d c B G | B3 c3 | B3- B2 z ||
+w: São gran- des os com- | ba- tes aos Teus fi- | êis, Se- | nhor. _
+w: Mas Teus re- mi- dos | sen- tem a Tu- a | paz e~a- | mor. _
+w: Tu és ve- raz Pas- | tor e nós so- mos | Tu- a | grei. _
+[V:C] F =E F D2 _E | F2 F E E E | =E3 _E3 | D3- D2 z ||
+[V:T] B, G, F, F,2 A, | B,2 _A, G, G, G, | G,3 A,3 | B,3- B,2 z ||
+[V:B] B,, B,, B,, B,,2 B,, | B,,2 D, E, E, E, | C,3 F,,3 | B,,3- B,,2 z ||
+%
+[V:S] [P:Coro] d3 B3 | c3 G3 !breath!y/ | c =B c d2 c | F3- F2 z |
+w: Oh! Vem, | sim, vem | nos a- le- grar, Se- | nhor; _
+[V:C]          F3 D3 | E3 E3 !breath!y/ | E D E F2 E | D3- D2 z |
+[V:T] B,2 F, B,2 _A, | G,2 G, C2 G, !breath!y/ | A, ^G, A, A,2 F, | F,3- F,2 z |
+[V:B] B,,2 B,, B,,2 B,, | E,2 E, E,2 E, !breath!y/ | F, F, F, F,,2 A,, | B,,3- B,,2 z |
+%
+[V:S] F G A B2 c | d2 d c B G | B3 c3 | B6 |]
+w: És nos- sa Es- pe- | ran- ça e nos- so | De- fen- | sor.
+[V:C] D E F F2 F | F2 F E E E | =E3 _E3 | D6 |]
+[V:T] B, B, C B,2 A, | B,2 _A, G, G, G, | G,3 A,3 | F,6 |]
+[V:B] B,, E, E, D,2 C, | B,,2 D, E, E, E, | C,3 F,,3 | B,,6 |]`
   },
   9: {
     title: "9. Luminosa é a senda",
@@ -372,7 +555,47 @@ Protegendo-me do mal.
 Quando estou em aflição;
 Seu Espírito controla
 Minha mente e coração.
-    `
+    `,
+    abc: `X: 9
+T: 9. Luminosa é a senda
+C: Silas Jones Vail
+Q: 1/4=70
+M: 3/4
+L: 1/8
+%%staves (S C) (T B)
+V:S  clef=treble
+V:C  clef=treble
+V:T  clef=bass
+V:B  clef=bass
+K: G
+%
+[V:S] D3/2 G/ | B3 G F3/2 A/ | G2 D2 !breath!y/ G3/2 B/ | d3 B G3/2 B/ | A4 !breath!y/
+w: Lu- mi- | no- sa é a | sen- da Que con- | duz, por fé, a | Deus,
+w: Ju- bi- | lo- so, eu pros- | si- go Pa- ra~a | gló- ria e- ter- | nal,
+w: Je- sus | Cris- to me con- | so- la Quan- do~es- | tou em a- fli- | ção;
+[V:C] B,3/2 B,/ | D3 D D3/2 C/ | B,2 B,2 !breath!y/ D3/2 G/ | G3 G D3/2 D/ | D4 !breath!y/
+[V:T] G,3/2 G,/ | G,3 B, A,3/2 F,/ | G,2 G,2 !breath!y/ B,3/2 D/ | B,3 D D3/2 G,/ | F,4 !breath!y/
+[V:B] G,3/2 G,/ | G,3 G, D,3/2 D,/ | G,2 G,2 !breath!y/ G,3/2 G,/ | G,3 G, B,3/2 G,/ | D,4 !breath!y/
+%
+[V:S] D3/2 G/ | B3 B B3/2 d/ | d2 c2 !breath!y/ B3/2 A/ | G3 B B3/2 A/ | G4 !breath!y/ ||
+w: Não há | na- da que me | pren- da Nem de- | te- nha~os pas- sos | meus.
+w: Sei que | Cris- to~es- tá co- | mi- go, Pro- te- | gen- do- me do | mal.
+w: Seu Es- | pí- ri- to con- | tro- la Mi- nha | men- te~e co- ra- | ção.
+[V:C] C3/2 B,/ | D3 D G3/2 =F/ | E2 E2 !breath!y/ E3/2 E/ | D3 G F3/2 F/ | D4 !breath!y/ ||
+[V:T] F,3/2 G,/ | G,3 G, G,3/2 G,/ | G,2 G,2 !breath!y/ G,3/2 A,/ | B,3 D D3/2 C/ | B,4 !breath!y/ ||
+[V:B] D,3/2 D,/ | G,3 G, G,3/2 B,,/ | C,2 C,2 !breath!y/ C,3/2 C,/ | D,3 D, D,3/2 D,/ | G,,4 !breath!y/ ||
+%
+[V:S] [P:Coro] F3/2 G/ | A4 c3/2 F/ | G4 !breath!y/ B3/2 c/ | d4 d3/2 B/ | A4 !breath!y/
+w: Que pra- | zer é vi- | ver com o | meu bom Je- | sus!
+[V:C]          D3/2 D/ | F4 F3/2 D/ | D4 !breath!y/ D3/2 E/ | D4 D3/2 D/ | F4 !breath!y/
+[V:T] A,3/2 B,/ | C4 A,3/2 C/ | B,4 !breath!y/ G,3/2 G,/ | G,4 G,3/2 G,/ | A,4 !breath!y/
+[V:B] D,3/2 D,/ | D,4 D,3/2 D,/ | G,4 !breath!y/ D,3/2 C,/ | B,,4 B,,3/2 G,,/ | D,2 C,2 y/
+%
+[V:S] D3/2 G/ | B3 B B3/2 d/ | d2 c2 !breath!y/ B3/2 A/ | G3 B B3/2 A/ | HG4 |]
+w: Na tris- | te- za~e na~a- le- | gri- a sin- to~em | mim a Su- a | luz.
+[V:C] D3/2 D/ | D3 D G3/2 =F/ | E2 E2 !breath!y/ E3/2 E/ | D3 G F3/2 F/ | D4 |]
+[V:T] G,3/2 B,/ | G,3 G, G,3/2 G,/ | G,2 G,2 !breath!y/ G,3/2 A,/ | B,3 D D3/2 C/ | B,4 |]
+[V:B] B,,3/2 D,/ | G,3 G, G,3/2 B,,/ | C,2 C,2 !breath!y/ C,3/2 C,/ | D,3 D, D,3/2 D,/ | !invertedfermata!G,,4 |]`
   },
   10: {
     title: "10. Prossegui vitoriosos em Cristo",
@@ -396,7 +619,54 @@ Um lugar no Seu reino de_amor.
 O_inimigo de vós fugirá;
 Vigiai na_oração, no cuidado,
 E convosco Jesus estará.
-    `
+    `,
+    abc: `X: 10
+T: 10. Prossegui vitoriosos em Cristo
+Q: 1/4=81
+M: 4/4
+L: 1/8
+%%staves (S C) (T B)
+V:S  clef=treble
+V:C  clef=treble
+V:T  clef=bass
+V:B  clef=bass
+K: Bb
+%
+[V:S] D3/2 E/ | F2 D3/2 F/ B2 F3/2 B/ | d2 B4 !breath!y/ D3/2 D/ | E2 D3/2 C/
+w: Pros- se- | gui vi- to- rio- sos em | Cris- to, E- le~em | bre- ve, dos
+w: Pros- se- | gui, re- jei- tan- do~o pe- | ca- do, Pois i- | reis en- con-
+w: Pros- se- | gui nes- ta fé glo- ri- | o- sa, O~i- ni- | mi- go de
+[V:C] B,3/2 C/ | D2 B,3/2 D/ D2 D3/2 D/ | F2 D4 !breath!y/ B,3/2 B,/ | C2 B,3/2 A,/
+[V:T] F,3/2 F,/ | F,2 F,3/2 F,/ F,2 F,3/2 F,/ | B,2 F,4 !breath!y/ F,3/2 F,/ | A,2 B,3/2 F,/
+[V:B] B,,3/2 B,,/ | B,,2 B,,3/2 B,,/ B,,2 B,,3/2 B,,/ | B,,2 B,,4 !breath!y/ B,,3/2 B,,/ | F,2 F,3/2 F,/
+%
+[V:S] D2 B3/2 A/ | (G2 F4) !breath!y/ B3/2 c/ | d2 c3/2 B/ G2 A3/2 B/ | e2 G4 !breath!y/
+w: céus vai vol- | tar; _ Man- da- | rá re- co- lher Seus re- | mi- dos
+w: trar o Se- | nhor; _ Pa- ra | vós, E- le tem pre- pa- | ra- do
+w: vós fu- gi- | rá, _ Vi- gi- | ai na~o- ra- ção, no cui- | da- do,
+[V:C] B,2 D3/2 D/ | (=E2 F4) !breath!y/ F3/2 F/ | F2 F3/2 F/ E2 F3/2 G/ | G2 E4 !breath!y/
+[V:T] F,2 F,3/2 F,/ | (B,2 A,4) !breath!y/ B,3/2 A,/ | B,2 A,3/2 B,/ B,2 B,3/2 B,/ | B,2 B,4 !breath!y/
+[V:B] B,,2 B,,3/2 B,,/ | (C,2 F,4) !breath!y/ D,3/2 C,/ | B,,2 C,3/2 D,/ E,2 E,3/2 E,/ | E,2 E,4 !breath!y/
+%
+[V:S] F3/2 B/ | d2 c3/2 B/ A2 G3/2 A/ | B6 !breath!y/ || [P:Coro] A3/2 B/ | c2 c3/2 d/
+w: Pa- ra,~à | gló- ria e- ter- na,~os le- | var. | Cer- ta- | men- te~e- xal-
+w: Um lu- | gar no Seu rei- no de~a- | mor.
+w: E con- | vos- co Je- sus es- ta- | rá.
+[V:C] D3/2 D/ | F2 E3/2 D/ E2 E3/2 E/ | D6 !breath!y/ ||          E3/2 D/ | F2 E3/2 D/
+[V:T] B,3/2 B,/ | B,2 A,3/2 B,/ C2 B,3/2 C/ | B,6 !breath!y/ || C3/2 B,/ | A,2 A,3/2 B,/
+[V:B] F,3/2 F,/ | F,2 F,3/2 F,/ F,2 F,3/2 F,/ | B,,6 !breath!y/ || F,3/2 F,/ | F,2 F,3/2 F,/
+%
+[V:S] e2 A3/2 A/ | B6 !breath!y/ B3/2 c/ | d2 B3/2 d/ c B A3/2 B/ | c6 !breath!y/ F3/2 B/ |
+w: ta- do se- | rá Quem o | No- me de Cris- to não ne- | gar; E- xal-
+[V:C] C2 E3/2 E/ | D6 !breath!y/ D3/2 E/ | F2 F3/2 F/ =E E E3/2 E/ | F6 !breath!y/ E3/2 D/ |
+[V:T] A,2 C3/2 C/ | B,6 !breath!y/ F,3/2 A,/ | B,2 B,3/2 B,/ G, G, C3/2 G,/ | A,6 !breath!y/ A,3/2 B,/ |
+[V:B] F,2 F,3/2 F,/ | B,,6 !breath!y/ B,,3/2 B,,/ | B,,2 D,3/2 B,,/ C, C, C,3/2 C,/ | F,,6 !breath!y/ F,3/2 F,/ |
+%
+[V:S] d2 c3/2 B/ A c B3/2 G/ | F6 !breath!y/ B3/2 c/ | d2 c3/2 B/ A2 d3/2 c/ | B6 |]
+w: ta- do com gló- ria ce- les- | tial, Her- da- | rá a ri- que- za~e- ter- | nal.
+[V:C] F2 F3/2 F/ F F F3/2 E/ | D6 !breath!y/ F3/2 G/ | F2 E3/2 D/ E2 F3/2 E/ | D6 |]
+[V:T] B,2 A,3/2 B,/ C A, B,3/2 B,/ | B,6 !breath!y/ B,3/2 B,/ | B,2 A,3/2 B,/ C2 B,3/2 A,/ | F,6 |]
+[V:B] B,,2 C,3/2 D,/ E, E, D,3/2 E,/ | B,,6 !breath!y/ D,3/2 E,/ | F,2 F,3/2 F,/ F,2 F,3/2 F,/ | B,,6 |]`
   },
   11: {
     title: "11. Ó igreja de Deus, resplandece",
@@ -420,7 +690,55 @@ De justiça e sublime amor.
 Irás, com Jesus, Salvador;
 Lá há paz, grande amor, santidade;
 Lá verás o fiel Criador.
-    `
+    `,
+    abc: `X: 11
+T: 11. Ó igreja de Deus, resplandece
+C: William Savage Pitts
+Q: 1/4=82
+M: 4/4
+L: 1/8
+%%staves (S C) (T B)
+V:S  clef=treble
+V:C  clef=treble
+V:T  clef=bass
+V:B  clef=bass
+K: Bb
+%
+[V:S] D3/2 E/ | F2 G3/2 F/ F2 B3/2 c/ | d4 c2 !breath!y/ c2 | F2 A3/2 B/ c2
+w: Ó i- | gre- ja de Deus, res- plan- | de- ce E~a- | le- gra- te, de
+w: És i- | gre- ja for- mo- sa e~a- | ma- da Por | Cris- to, o teu
+w: À glo- | rio- sa~e ce- les- te ci- | da- de I- | rás, com Je- sus,
+[V:C] B,3/2 C/ | D2 E3/2 D/ D2 D3/2 E/ | F4 F2 !breath!y/ F2 | E2 E3/2 D/ E2
+[V:T] F,3/2 F,/ | B,2 B,3/2 B,/ B,2 F,3/2 A,/ | B,4 A,2 !breath!y/ A,2 | A,2 C3/2 B,/ A,2
+[V:B] B,,3/2 B,,/ | B,,2 B,,3/2 B,,/ B,,2 B,,3/2 B,,/ | F,4 F,2 !breath!y/ F,2 | F,2 F,3/2 F,/ F,2
+%
+[V:S] d3/2 c/ | B6 !breath!y/ B3/2 A/ | G2 G3/2 G/ B2 A G | (F2 B2) F2 !breath!y/ A3/2 G/ |
+w: co- ra- | ção, Es- pa- | lhan- do~a se- men- te ce- | les- _ te, A- nun-
+w: Sal- va- | dor, Que te | quer sem- pre mais a- dor- | na- _ da De jus-
+w: Sal- va- | dor; Lá há | paz, gran- de~a- mor, san- ti- | da- _ de; Lá ve-
+[V:C] F3/2 E/ | D2 E2 D2 !breath!y/ F3/2 F/ | E2 E3/2 E/ G2 F E | D4 F2 !breath!y/ ^C3/2 C/ |
+[V:T] A,3/2 A,/ | F,2 G,2 F,2 !breath!y/ B,3/2 B,/ | B,2 B,3/2 B,/ B,2 B, B, | (B,2 F,2) B,2 !breath!y/ B,3/2 B,/ |
+[V:B] F,,3/2 F,,/ | B,,6 !breath!y/ D,3/2 D,/ | E,2 E,3/2 E,/ E,2 E, E, | B,,4 D,2 !breath!y/ =E,3/2 E,/ |
+%
+[V:S] F2 F3/2 F/ F2 G A | B6 z2 || [P:Coro] F4 E4 | D2 D2 D2 D2 !breath!y/ | F2 G3/2 F/
+w: cian- do~a ve- raz sal- va- | ção. | Tu és | a i- gre- ja | de Je- sus
+w: ti- ça~e su- bli- me a- | mor.
+w: rás o fi- el Cri- a- | dor.
+[V:C] D2 D3/2 D/ E2 E E | D6 z2 ||          D4 C4 | B,2 B,2 B,2 B,2 !breath!y/ | D2 E3/2 D/
+[V:T] B,2 B,3/2 B,/ A,2 B, C | B,6 z2 || B,4 F,4 | F,2 F,2 G,2 F,2 !breath!y/ | B,2 B,2
+[V:B] F,2 F,3/2 F,/ F,2 F, F, | B,,6 z2 || B,,4 A,,4 | B,,2 B,,2 B,,2 B,,2 !breath!y/ | B,,2 B,,2
+%
+[V:S] F2 B3/2 c/ | d4 c2 !breath!y/ c2 | F2 A3/2 B/ c2 B3/2 A/ | B6 !breath!y/ B3/2 A/ |
+w: Cris- to,~o Cor- | dei- ro, Que | tem o Seu tro- no nos | céus; E- le,~o
+[V:C] D2 D3/2 E/ | F4 F2 !breath!y/ F2 | E2 E3/2 D/ E2 D3/2 E/ | D2 B,3/2 D/ F2 !breath!y/ F3/2 F/ |
+[V:T] B,2 F,3/2 A,/ | B,4 A,2 !breath!y/ A,2 | A,2 C3/2 B,/ A,2 B,3/2 C/ | B,2 F,3/2 B,/ D2 !breath!y/ B,3/2 B,/ |
+[V:B] B,,2 B,,3/2 B,,/ | B,,2 B,,3/2 D,/ F,2 !breath!y/ F,2 | F,2 F,3/2 F,/ F,2 F,,2 | B,,2 D,3/2 F,/ B,2 !breath!y/ D,3/2 D,/ |
+%
+[V:S] G2 G3/2 G/ B2 A G | (F2 B2) F2 !breath!y/ A3/2 G/ | F2 F3/2 F/ F2 A c | B6 |]
+w: Jus- to, Fi- el, Ver- da- | dei- _ ro, Te da- | rá as pro- mes- sas de | Deus.
+[V:C] E2 E3/2 E/ G2 F E | D4 F2 !breath!y/ ^C3/2 C/ | D2 D3/2 D/ E2 E E | D6 |]
+[V:T] B,2 B,3/2 B,/ E2 B, B, | (B,2 F,2) B,2 !breath!y/ B,3/2 B,/ | B,2 B,3/2 B,/ A,2 C A, | B,6 |]
+[V:B] E,2 E,3/2 E,/ E,2 E, E, | B,,4 D,2 !breath!y/ =E,3/2 E,/ | F,2 F,3/2 F,/ F,2 [F,2F,,2] | [F,6B,,6] |]`
   },
   12: {
     title: "12. Sempre em Jesus confiarei",
@@ -438,7 +756,47 @@ Eles me trazem retidão e divinal consolação.
 
 3. Eu vou avante, com valor; sigo por fé o meu Senhor.
 No céu, um dia, O verei e_igual a Ele_então serei.
-    `
+    `,
+    abc: `X: 12
+T: 12. Sempre em Jesus confiarei
+C: James Milton Black
+Q: 1/4=72
+M: 3/4
+L: 1/8
+%%staves (S C) (T B)
+V:S  clef=treble
+V:C  clef=treble
+V:T  clef=bass
+V:B  clef=bass
+K: Eb
+%
+[V:S] (3G G G | G2 E2 B3/2 B/ | B4 !breath!y/ (3c c c | B2 G2 F3/2 G/ | F4 !breath!y/
+w: Sem- pre~em Je- | sus con- fi- a- | rei, Su- a Pa- | la- vra hon- ra- | rei;
+w: Os bons con- | se- lhos de Je- | sus são, pa- ra | mim, di- vi- na | luz;
+w: Eu vou a- | van- te, com va- | lor; si- go por | fé o meu Se- | nhor.
+[V:C] (3E E E | E2 B,2 G3/2 G/ | G4 !breath!y/ (3A A A | G2 E2 E3/2 E/ | D4 !breath!y/
+[V:T] (3B, B, B, | B,2 G,2 E3/2 E/ | E4 !breath!y/ (3E E E | E2 B,2 =A,3/2 A,/ | B,4 !breath!y/
+[V:B] (3E, E, E, | E,2 E,2 E,3/2 E,/ | E,4 !breath!y/ (3A, A, A, | E,2 E,2 F,3/2 F,/ | B,,4 !breath!y/
+%
+[V:S] (3G G G | G2 E2 B3/2 B/ | B4 !breath!y/ (3A B c | B2 G2 F3/2 E/ | E4 !breath!y/ ||
+w: Por Su- a | mor- te~a- troz na | cruz, me con- ce- | deu e- ter- na | luz.
+w: E- les me | tra- zem re- ti- | dão e di- vi- | nal con- so- la- | ção.
+w: No céu, um | di- a, O ve- | rei e~i- gual a | E- le~en- tão se- | rei.
+[V:C] (3E E E | E2 B,2 G3/2 G/ | G4 !breath!y/ (3E E E | E2 E2 D3/2 B,/ | B,4 !breath!y/ ||
+[V:T] (3B, B, B, | B,2 G,2 E3/2 E/ | E4 !breath!y/ (3E E E | E2 B,2 A,3/2 G,/ | G,4 !breath!y/ ||
+[V:B] (3E, E, E, | E,2 E,2 E,3/2 E,/ | E,4 !breath!y/ (3C B, A, | G,2 E,2 B,,3/2 E,/ | E,4 !breath!y/ ||
+%
+[V:S] [P:Coro] (3E F G | A2 A2 A3/2 A/ | G4 !breath!y/ (3G A B | c2 c2 c3/2 e/ | d4 !breath!y/
+w: Cris- to me | gui- a com po- | der, Cris- to me | gui- a com sa- | ber;
+[V:C]          (3E D _D | C2 C2 E3/2 E/ | E4 !breath!y/ (3E D E | E2 E2 F3/2 F/ | F4 !breath!y/
+[V:T] (3B, B, B, | A,2 E,2 C3/2 C/ | B,4 !breath!y/ (3B, B, B, | A,2 A,2 =A,3/2 A,/ | B,4 !breath!y/
+[V:B] (3G, F, E, | A,,2 A,,2 A,,3/2 A,,/ | E,4 !breath!y/ (3E, F, G, | A,2 A,2 F,3/2 F,/ | B,4 !breath!y/
+%
+[V:S] (3B c d | e2 G2 F3/2 E/ | c4 !breath!y/ (3A B c | B2 G2 F3/2 E/ | HE4 |]
+w: E- le~é o~A- | mi- go mui fi- | el, Cris- to Je- | sus, o~E- ma- nu- | el.
+[V:C] (3F E A | G2 E2 _D3/2 D/ | E4 !breath!y/ (3E E E | E2 E2 D3/2 B,/ | B,4 |]
+[V:T] (3D C B, | B,2 B,2 G,3/2 G,/ | A,4 !breath!y/ (3C B, A, | G,2 B,2 A,3/2 G,/ | G,4 |]
+[V:B] (3A, G, F, | E,2 E,2 E,3/2 E,/ | A,,4 !breath!y/ (3A,, A,, A,, | B,,2 B,,2 B,,3/2 E,/ | !invertedfermata!E,4 |]`
   },
   13: {
     title: "13. Confiemos em Deus",
@@ -457,7 +815,51 @@ Pela fé nós lutaremos, confiando no Senhor.
 
 2. Do Seu trono glorioso nos contempla o Senhor;
 Deus, o Todo_poderoso, nos conserva em amor.
-    `
+    `,
+    abc: `X: 13
+T: 13. Confiemos em Deus
+C: Stephen Vincent Benet
+Q: 1/4=85
+M: 4/4
+L: 1/8
+%%staves (S C) (T B)
+V:S  clef=treble
+V:C  clef=treble
+V:T  clef=bass
+V:B  clef=bass
+K: Ab
+%
+[V:S] E3/2 A/ | c2 c2 B2 A2 | A2 G4 !breath!y/ F3/2 E/ | d2 d2 c2 =B2 | c6 !breath!y/ c3/2 c/ |
+w: Ó a- | ma- dos, ven- ce- | re- mos es- te | mun- do~en- ga- na- | dor; pe- la
+w: Do Seu | tro- no glo- ri- | o- so nos con- | tem- pla o Se- | nhor; Deus, o
+[V:C] C3/2 C/ | E2 E2 E2 E2 | D2 D4 !breath!y/ D3/2 D/ | E2 G2 E2 F2 | E6 !breath!y/ E3/2 E/ |
+[V:T] E,3/2 E,/ | A,2 A,2 G,2 A,2 | B,2 B,4 !breath!y/ G,3/2 G,/ | G,2 B,2 A,2 G,2 | A,6 !breath!y/ A,3/2 A,/ |
+[V:B] A,,3/2 A,,/ | A,,2 A,,2 B,,2 C,2 | E,2 E,4 !breath!y/ E,3/2 E,/ | E,2 E,2 E,2 E,2 | A,6 !breath!y/ A,,3/2 A,,/ |
+%
+[V:S] c2 G2 c2 B2 | A2 c4 c3/2 c/ | B2 A2 G2 A2 | B6 !breath!y/ || [P:Coro] E3/2 A/ | c4 B2 A2 |
+w: fé nós lu- ta- | re- mos, con- fi- | an- do no Se- | nhor. | Con- fi- | e- mos em
+w: To- do Po- de- | ro- so, nos con- | ser- va em a- | mor.
+[V:C] =E2 E2 E2 G2 | F2 F4 F3/2 E/ | =D2 D2 D2 D2 | E6 !breath!y/ ||          E2 | E4 D2 C2 |
+[V:T] G,2 C2 G,2 C2 | C2 A,4 A,3/2 A,/ | A,2 C2 B,2 F,2 | G,6 !breath!y/ || G,2 | A,4 E,2 E,2 |
+[V:B] C,2 C,2 C,2 =E,2 | F,2 F,4 F,3/2 F,/ | B,,2 B,,2 B,,2 B,,2 | E,2 D,2 C,2 !breath!y/ || B,,2 | A,,4 A,,2 A,,2 |
+%
+[V:S] E6 !breath!y/ E3/2 F/ | E2 C2 E2 =D2 | _D6 !breath!y/ E3/2 G/ | d4 c2 B2 | F6 !breath!y/ F3/2 G/ |
+w: Deus, E- le | é o nos- so | Pai; E- le | ou- ve os | Seus E, ao
+[V:C] C6 !breath!y/ C3/2 D/ | C2 A,2 C2 =B,2 | _B,6 !breath!y/ D3/2 D/ | F4 E2 D2 | D6 !breath!y/ D3/2 D/ |
+[V:T] A,6 !breath!y/ A,3/2 A,/ | A,2 E,2 A,2 F,2 | G,6 !breath!y/ G,3/2 B,/ | G,4 G,2 G,2 | G,6 !breath!y/ G,3/2 B,/ |
+[V:B] A,,6 !breath!y/ A,,3/2 A,,/ | A,,2 A,,2 A,,2 A,,2 | E,6 !breath!y/ E,3/2 E,/ | E,4 E,2 E,2 | E,6 !breath!y/ E,3/2 E,/ |
+%
+[V:S] F2 E2 B2 =B2 | c6 !breath!y/ E3/2 E/ | A2 A2 E2 _G2 | F6 !breath!y/ F3/2 F/ | B2 B2 F2 A2 |
+w: céu, le- vá- los | vai. Pe- lo | Seu i- men- so~a- | mor Nos pro- | te- ge o Se-
+[V:C] D2 E2 G2 G2 | A6 !breath!y/ C3/2 C/ | C2 C2 C2 E2 | D6 !breath!y/ E3/2 E/ | =D2 D2 D2 F2 |
+[V:T] G,2 B,2 D2 D2 | E6 !breath!y/ A,3/2 A,/ | E,2 E,2 A,2 A,2 | A,6 !breath!y/ =A,3/2 A,/ | B,2 F,2 B,2 B,2 |
+[V:B] E,2 G,2 E,2 E,2 | A,,6 !breath!y/ A,,3/2 A,,/ | A,,2 A,,2 A,,2 C,2 | D,6 !breath!y/ C,3/2 C,/ | B,,2 B,,2 B,,2 =D,2 |
+%
+[V:S] G6 !breath!y/ F3/2 E/ | A2 A2 c2 e2 | d4 z A A B | c4 B2 B2 | A6 |]
+w: nhor; Oh! O- | re- mos, com fer- | vor, Ao gran- de | Deus, For- ma- | dor.
+[V:C] E6 !breath!y/ D3/2 D/ | C2 E2 _G2 G2 | F4 z F F _F | E4 D2 D2 | C6 |]
+[V:T] B,6 !breath!y/ B,3/2 B,/ | A,2 C2 E2 A,2 | A,4 z A, D B, | A,4 F,2 G,2 | A,6 |]
+[V:B] E,6 !breath!y/ G,3/2 G,/ | A,2 A,2 A,,2 C,2 | D,4 z D, D, D, | E,4 E,2 E,2 | [E,6A,,6] |]`
   },
   14: {
     title: "14. Manda os Teus dons celestes",
@@ -479,7 +881,62 @@ Faze que todos sintamos o Teu Consolador.
 Sentem, ó bom Redentor, celestial fervor;
 Pacientemente esperamos, sempre, com fé, implorando:
 Vem, ó Senhor, confirmar-nos com o Consolador!
-    `
+    `,
+    abc: `X: 14
+T: 14. Manda os Teus dons celestes
+Q: 1/8=138
+M: 6/8
+L: 1/8
+%%staves (S C) (T B)
+V:S  clef=treble
+V:C  clef=treble
+V:T  clef=bass
+V:B  clef=bass
+K: F
+%
+[V:S] c =B c d c =B | c3 A3 !breath!y/ | c =B c d c =B | c3 B3 !breath!y/ |
+w: Os Teus fi- éis, re- u- | ni- dos | an- te a Tu- a pre- | sen- ça,
+w: Os Teus fi- éis, re- u- | ni- dos, | bus- cam os Teus dons ce- | les- tes;
+w: Os Teus fi- éis, re- u- | ni- dos, | cons- tan- te- men- te cla- | man- do,
+[V:C] C D C F F D | C3 C3 !breath!y/ | C D C F F D | F3 G3 !breath!y/ |
+[V:T] A, ^G, A, B, A, G, | A,3 F,3 !breath!y/ | A, ^G, A, B, A, G, | A,3 C3 !breath!y/ |
+[V:B] F, F, F, F, F, F, | F,3 F,3 !breath!y/ | F, F, F, F, F, F, | F,3 E,3 !breath!y/ |
+%
+[V:S] B A G B A G | B3- B z c | c2 c G2 ^G | A3- A z z |
+w: O san- to Con- so- la- | dor _ es- | pe- ram, ó Se- | nhor. _
+w: Cla- mam com to- do~o fer- | vor: _ a- | ten- de, ó Se- | nhor! _
+w: Sen- tem, ó bom Re- den- | tor, _ ce- | les- ti- al fer- | vor; _
+[V:C] E F E G F E | E3- E z E | G2 G E2 D | C3- C z z |
+[V:T] G, C C E C B, | G,3- G, z B, | B,2 B, B,2 B, | C3- C z z |
+[V:B] C, C, C, C, C, C, | C,3- C, z C, | E,2 E, C,2 E, | F,3- F, z z |
+%
+[V:S] c =B c d c =B | c3 A3 !breath!y/ | A G A c B A | B3 G3 !breath!y/ |
+w: To- dos, con- tri- tos, cla- | ma- mos | com fé e com re- ve- | rên- cia;
+w: Es- pe- ran- ço- sos, a- | guar- dam, | cren- do no que pro- me- | tes- te;
+w: Pa- cien- te- men- te~es- pe- | ra- mos, | sem- pre, com fé, im- plo- | ran- do:
+[V:C] C D C F F D | C3 C3 !breath!y/ | F E F F C C | E3 E3 !breath!y/ |
+[V:T] A, ^G, A, B, A, G, | A,3 F,3 !breath!y/ | C B, C A, G, F, | G,3 B,3 !breath!y/ |
+[V:B] F, F, F, F, F, F, | F,3 F,3 !breath!y/ | F, F, F, F, E, F, | C,3 C,3 !breath!y/ |
+%
+[V:S] B G E G F D | E3 D3 !breath!y/ | C c B A2 G | F3- F z z ||
+w: Cum- pre em nós a pro- | mes- sa | de Deus, o Cri- a- | dor. _
+w: Fa- ze que to- dos sin- | ta- mos | o Teu Con- so- la- | dor. _
+w: Vem, ó Se- nhor, con- fir- | mar- nos | com o Con- so- la- | dor! _
+[V:C] E E C E C C | C3 B,3 !breath!y/ | A, C F F2 E | C3- C z z ||
+[V:T] G, B, B, B, A, F, | G,3 E,3 !breath!y/ | F, F, D C2 B, | A,3- A, z z ||
+[V:B] C, C, C, C, C, C, | C,3 C,3 !breath!y/ | C, A,, B,, C,2 C, | F,,3- F,, z z ||
+%
+[V:S] [P:Coro] C F A A G F | E G2- G2 z | C E G B A G | F A2- A2 z |
+w: Man- da os Teus dons ce- | les- tes _ | pe- lo Es- pí- ri- to | San- to; _
+[V:C]          C C F F E C | E3- E2 z | G, C E E F E | F3- F2 z |
+[V:T] A, A, C C B, A, | G,3- G,2 z | E, G, B, D C B, | C3- C2 z |
+[V:B] F, F, F, F, F, F, | C,3- C,2 z | C, C, C, C, C, C, | F,3- F,2 z |
+%
+[V:S] A F F F G A | B3 D3 !breath!y/ | C c B A2 G | F6 |]
+w: Co- bre~os fi- éis com o | man- to | do Teu Con- so- la- | dor.
+[V:C] F C C F E _E | D3 B,3 !breath!y/ | A, F E F2 E | C6 |]
+[V:T] C A, A, A, B, C | B,3 F,3 !breath!y/ | F, A, G, C2 B, | A,6 |]
+[V:B] F, F, F, F, F, F, | B,,3 B,,3 !breath!y/ | C, C, C, C,2 C, | F,,6 |]`
   },
   15: {
     title: "15. Ó alma que choras",
@@ -498,7 +955,43 @@ Clama por socorro, clama ao teu Senhor.
 Ele te sustenta e te dá vigor;
 Auxílio do alto não falta jamais,
 Em Cristo confia e não chores mais.
-    `
+    `,
+    abc: `X: 15
+T: 15. Ó alma que choras
+C: Philip Paul Bliss
+Q: 1/8=127
+M: 12/8
+L: 1/8
+%%staves (S C) (T B)
+V:S  clef=treble
+V:C  clef=treble
+V:T  clef=bass
+V:B  clef=bass
+K: Bb
+%
+[V:S] B3 B A G G3 F3 !breath!y/ | E3 E G F D6 !breath!y/ | B3 B A G
+w: Ó al- ma que cho- ras | com gran- de~a- mar- gor, | Se que- res a-
+w: A- mi- go sin- ce- ro | é Cris- to Je- sus, | Que sal- va~o per-
+w: Ó al- ma can- sa- da, | re- cor- re~ao Se- nhor, | E- le te sus-
+[V:C] D3 D F E E3 D3 !breath!y/ | C3 C E D B,6 !breath!y/ | D3 D F E
+[V:T] F,3 F, D, E, (G,2 A,) B,3 !breath!y/ | A,3 A, A, F, F,6 !breath!y/ | F,3 F, D, E,
+[V:B] B,,3 B,, B,, B,, B,,3 B,,3 !breath!y/ | F,3 F, F, F, B,,6 !breath!y/ | B,,3 B,, B,, B,,
+%
+[V:S] G3 F3 !breath!y/ | =E3 E F G F6 !breath!y/ | A3 A B c c3 F3 !breath!y/ |
+w: lí- vio, | re- cor- re~ao Se- nhor; | A E- le~im- plo- ran- do,
+w: di- do, | ao céu o con- duz. | Tu- a voz le- van- ta
+w: ten- ta | e te dá vi- gor; | Au- xí- lio do al- to
+[V:C] E3 D3 !breath!y/ | C3 C C C C6 !breath!y/ | C3 C D E E3 E3 !breath!y/ |
+[V:T] (G,2 A,) B,3 !breath!y/ | B,3 G, A, B, A,6 !breath!y/ | C3 C B, A, A,3 A,3 !breath!y/ |
+[V:B] B,,3 B,,3 !breath!y/ | C,3 C, C, C, F,,6 !breath!y/ | F,3 F, F, F, F,3 F,3 !breath!y/ |
+%
+[V:S] F3 F B c d6 !breath!y/ | d3 d c A B3 G3 !breath!y/ | F3 F "^poco rall."F F F6 |]
+w: con- for- to~a- cha- rás; | Gra- ça, e vir- tu- de, | e vi- da te- rás.
+w: ao bom Re- den- tor, | Cla- ma por so- cor- ro, | cla- ma~ao teu Se- nhor.
+w: não fal- ta ja- mais, | Em Cris- to con- fi- a | e não cho- res mais.
+[V:C] D3 C F F F6 !breath!y/ | ^F3 F F F (G2 D) E3 !breath!y/ | D3 C D E D6 |]
+[V:T] B,3 A, B, A, B,6 !breath!y/ | A,3 A, A, C (B,2 _A,) B,3 !breath!y/ | B,3 =A, B, C B,6 |]
+[V:B] F,3 E, D, C, B,,6 !breath!y/ | D,3 D, D, D, (G,2 F,) E,3 !breath!y/ | F,3 F, F, F, B,,6 |]`
   },
   16: {
     title: "16. Promessa excelente",
@@ -522,7 +1015,55 @@ Que faz virtuosos os Teus.
 Em toda verdade, justiça e_amor;
 Por Ele Teu povo_ensinado será;
 Teu Dom aguardamos, Senhor.
-    `
+    `,
+    abc: `X: 16
+T: 16. Promessa excelente
+C: Charles Hutchinson Gabriel
+Q: 1/4=116
+M: 6/4
+L: 1/8
+%%staves (S C) (T B)
+V:S  clef=treble
+V:C  clef=treble
+V:T  clef=bass
+V:B  clef=bass
+K: G
+%
+[V:S] D2 | B2 B2 B2 c2 B2 A2 | A2 G2 E2 D4 !breath!y/ D2 | F2 F2 F2 F2 E2
+w: Pro- | mes- sa~ex- ce- len- te fi- | zes- te, ó Deus, Fi- | el cum- pri- men- to~a
+w: Oh! | Vem des- per- tar- nos, a- | ma- do Se- nhor; O~Es- | pí- ri- to San- to
+w: O | Teu San- to~Es- pí- ri- to | nos gui- a- rá Em | to- da ver- da- de,
+[V:C] B,2 | D2 D2 D2 E2 D2 ^D2 | E2 E2 C2 B,4 !breath!y/ B,2 | D2 C2 C2 C2 C2
+[V:T] G,2 | G,2 G,2 G,2 G,2 G,2 F,2 | E,2 E,2 G,2 G,4 !breath!y/ G,2 | C2 A,2 A,2 A,2 G,2
+[V:B] G,,2 | G,,2 G,,2 G,,2 G,,2 G,,2 B,,2 | C,2 C,2 C,2 G,,4 !breath!y/ G,,2 | A,,2 D,2 D,2 D,2 D,2
+%
+[V:S] F2 | G2 A2 B2 HA4 !breath!y/ D2 | B2 B2 B2 c2 B2 A2 | G2 A2 B2 Hc4 !breath!y/
+w: Pa- | la- vra te- rá; Sen- | tir Teu Es- pí- ri- to | que- rem os Teus;
+w: en- | vi- a dos céus; Com | fé a- guar- da- mos o | Con- so- la- dor,
+w: jus- | ti- ça e~a- mor; Por | E- le Teu po- vo~en- si- | na- do se- rá;
+[V:C] D2 | D2 D2 D2 D4 !breath!y/ D2 | D2 D2 D2 E2 D2 C2 | D2 D2 D2 E4 !breath!y/
+[V:T] A,2 | G,2 F,2 G,2 F,4 !breath!y/ F,2 | G,2 G,2 G,2 G,2 G,2 G,2 | G,2 F,2 G,2 G,4 !breath!y/
+[V:B] C,2 | B,,2 A,,2 G,,2 !invertedfermata!D,4 !breath!y/ D,2 | G,,2 G,,2 G,,2 G,,2 G,,2 G,,2 | B,,2 A,,2 G,,2 !invertedfermata!C,4 !breath!y/
+%
+[V:S] c2 | B2 D2 G2 A2 B3 A | G6- G4 !breath!y/ || [P:Coro] B2 | D2 E2 F2 G2 A3 G |
+w: Teu | po- vo cla- man- do es- | tá. _ | En- | vi- a, ó Deus, por a-
+w: Que | faz vir- tu- o- sos os | Teus. _
+w: Teu | Dom a- guar- da- mos, Se- | nhor. _
+[V:C] E2 | D2 B,2 B,2 C2 D3 C | B,6- B,4 !breath!y/ ||       D2 | B,2 B,2 B,2 B,2 C3 B, |
+[V:T] G,2 | G,2 G,2 G,2 F,2 G,3 F, | G,6- G,4 !breath!y/ || G,2 | G,2 G,2 G,2 G,2 G,3 G, |
+[V:B] C,2 | D,2 D,2 D,2 D,2 D,3 D, | G,,6- G,,4 !breath!y/ || G,,2 | G,,2 G,,2 G,,2 G,,2 G,,3 G,, |
+%
+[V:S] B6- B4 !breath!y/ d2 | A2 A2 A2 A2 B3 c | B6- B4 !breath!y/ B2 | d2 e2 d2 B4
+w: mor, _ Teus | dons pe- lo Con- so- la- | dor. _ Vem | nos re- ves- tir
+[V:C] D2 G3 E D4 !breath!y/ F2 | D2 D2 D2 F2 G3 F | D2 G3 E D4 !breath!y/ D2 | G2 G2 G2 G4
+[V:T] G,2 D3 C B,4 !breath!y/ A,2 | F,2 F,2 F,2 A,2 G,3 A, | G,2 D3 C B,4 !breath!y/ G,2 | B,2 C2 B,2 D4
+[V:B] G,,2 G,,3 G,, G,,4 !breath!y/ D,2 | D,2 D,2 D,2 D,2 D,3 D, | G,,2 G,,3 G,, G,,4 !breath!y/ G,2 | G,2 G,2 G,2 G,4
+%
+[V:S] A B | G2 A2 B2 Hc4 !breath!y/ c2 | B2 D2 G2 A2 B3 A | G6- G4 |]
+w: de po- | der di- vi- nal; Vi- | si- ta- nos, Pai e- ter- | nal. _
+[V:C] F F | E2 F2 =F2 E4 !breath!y/ E2 | D2 B,2 B,2 C2 D3 C | B,6- B,4 |]
+[V:T] C C | B,2 C2 D2 C4 !breath!y/ G,2 | G,2 G,2 G,2 F,2 G,3 F, | D,6- D,4 |]
+[V:B] D, D, | E,2 D,2 G,2 !invertedfermata!C,4 !breath!y/ C,2 | D,2 D,2 D,2 D,2 D,3 D, | G,,6- G,,4 |]`
   },
   17: {
     title: "17. Ó Senhor, vem visitar-me",
@@ -541,7 +1082,52 @@ Faz-me firme, faz-me forte pela Tua santa_unção.
 
 3. E ao fim serei ditoso, pois Contigo estarei;
 No Teu reino glorioso, face_a face Te verei.
-    `
+    `,
+    abc: `X: 17
+T: 17. Ó Senhor, vem visitar-me
+Q: 1/4=73
+M: 3/4
+L: 1/8
+%%staves (S C) (T B)
+V:S  clef=treble
+V:C  clef=treble
+V:T  clef=bass
+V:B  clef=bass
+K: G
+%
+[V:S] D D | G3 F A G | B2 B2 !breath!y/ B c | A3 D A B | G4 !breath!y/
+w: Ó Se- | nhor, vem vi- si- | tar- me e~a- len- | tar a mi- nha | fé;
+w: Ó Je- | sus, és mi- nha | Sor- te, és a | mi- nha Sal- va- | ção;
+w: E ao | fim se- rei di- | to- so, pois Con- | ti- go es- ta- | rei;
+[V:C] D D | D3 D F G | G2 G2 !breath!y/ G G | F3 D F F | D4 !breath!y/
+[V:T] D, D, | B,3 A, C B, | D2 D2 !breath!y/ D E | D3 A, C D | B,4 !breath!y/
+[V:B] D, D, | D,3 D, D, D, | G,,2 G,,2 !breath!y/ G, G, | D,3 F, D, D, | G,4 !breath!y/
+%
+[V:S] D D | G3 F A G | B2 B2 !breath!y/ B B | A3 A B ^c | d4 !breath!y/ ||
+w: Eu de- | se- jo con- sa- | grar- me e~al- can- | çar, de Ti, mer- | cê.
+w: Faz- me | fir- me, faz- me | for- te pe- la | Tu- a san- ta~un- | ção.
+w: No Teu | rei- no glo- ri- | o- so, fa- ce~a | fa- ce Te ve- | rei.
+[V:C] C C | D3 D D D | G2 G2 !breath!y/ D D | D3 D D G | F4 !breath!y/ ||
+[V:T] A, A, | B,3 A, C B, | D2 D2 !breath!y/ G, G, | F,3 F, G, A, | A,4 !breath!y/ ||
+[V:B] F, F, | G,3 A, F, G, | G,2 G,2 !breath!y/ G,, G,, | A,,3 A,, A,, A,, | D,4 !breath!y/ ||
+%
+[V:S] [P:Coro] d d | e3 d c B | c2 c2 !breath!y/ c c | d3 c B A | B6 !breath!y/ |
+w: Com o~Es- | pí- ri- to di- | vi- no Vem, Je- | sus, me ba- ti- | zar;
+[V:C]          G G | G3 G F G | E2 E2 !breath!y/ E E | F3 D D D | D6 !breath!y/ |
+[V:T] B, B, | C3 D D D | C2 C2 !breath!y/ A, G, | A,3 F, F, F, | G,6 !breath!y/ |
+[V:B] G, G, | C3 B, A, G, | A,2 G,2 !breath!y/ F, E, | D,3 D, D, D, | G,6 !breath!y/ |
+%
+[V:S] d3 c B A | G F E2 =D2 !breath!y/ | D G G3 F |
+w: Aos Teus pés eu | me in- cli- no | E Te ro- go
+[V:C] G3 F G F | E ^D C2 B,2 !breath!y/ | D D D3 D |
+[V:T] D3 D D C | B, A, G,2 G,2 !breath!y/ | G, B, B,3 A, |
+[V:B] B,3 A, G, D, | E, B,, C,2 G,,2 !breath!y/ | B,, G,, D,3 D, |
+%
+[V:S] A G B4 !breath!y/ | d2 c4 | c2 B4 !breath!y/ | B A ^G A c B | HG4 |]
+w: sem ces- sar: | Oh! Vem, | Se- nhor, | com Teu Dom me con- so- | lar.
+[V:C] F G G4 !breath!y/ | =F2 E4 | _E2 D4 !breath!y/ | D F ^E F F F | D4 |]
+[V:T] C B, D4 !breath!y/ | G,2 G,4 | A,2 G,4 !breath!y/ | F, A, B, C A, C | B,4 |]
+[V:B] D, D, G,,4 !breath!y/ | B,,2 C,4 | C,2 G,,4 !breath!y/ | D, D, D, D, D, D, | !invertedfermata!G,,4 |]`
   },
   18: {
     title: "18. É Jesus meu Refúgio",
@@ -565,7 +1151,75 @@ Mais força_e coragem, a fim de vencer.
 Mesmo que fortemente ela se levantar;
 Com Jesus, a vitória eu irei alcançar,
 Pois Suas promessas não podem falhar.
-    `
+    `,
+    abc: `X: 18
+T: 18. É Jesus meu Refúgio
+C: Charles Austin Miles
+Q: 1/4=89
+M: 3/4
+L: 1/8
+%%staves (S C) (T B)
+V:S  clef=treble
+V:C  clef=treble
+V:T  clef=bass
+V:B  clef=bass
+K: G
+%
+[V:S] D3/2 E/ | D2 B2 c2 | B2 A2 !breath!y/ D3/2 E/ | D2 A2 B2 | G4 !breath!y/
+w: Gran- de | é a tor- | men- ta e a | tri- bu- la- | ção,
+w: Ao Se- | nhor, mais u- | ni- do eu al- | me- jo vi- | ver
+w: Vou, com | fé no meu | Mes- tre, a tor- | men- ta~en- fren- | tar,
+[V:C] B,3/2 C/ | B,2 D2 E2 | D2 D2 !breath!y/ C3/2 C/ | C2 C2 C2 | B,4 !breath!y/
+[V:T] G,3/2 G,/ | G,2 G,2 G,2 | G,2 F,2 !breath!y/ F,3/2 G,/ | F,2 F,2 F,2 | G,4 !breath!y/
+[V:B] G,,3/2 G,,/ | G,,2 G,,2 C,2 | D,2 D,2 !breath!y/ D,3/2 D,/ | D,2 D,2 D,2 | G,,4 !breath!y/
+%
+[V:S] B3/2 c/ | d2 e2 d2 | d2 B2 !breath!y/ B3/2 c/ | d2 B2 G2 | A4 !breath!y/
+w: Mui- tos | são os com- | ba- tes, gran- de, | a ten- ta- | ção;
+w: E cum- | prir, nes- te | mun- do, Seu glo- | rio- so que- | rer;
+w: Mes- mo | que for- te- | men- te e- la | se le- van- | tar,
+[V:C] G3/2 E/ | D2 G2 B2 | B2 G2 !breath!y/ G3/2 F/ | G2 D2 ^C2 | D4 !breath!y/
+[V:T] D3/2 C/ | B,2 C2 D2 | D2 D2 !breath!y/ D3/2 D/ | D2 D2 A,2 | F,4 !breath!y/
+[V:B] G,3/2 G,/ | G,2 G,2 G,2 | G,2 G,2 !breath!y/ G,3/2 A,/ | B,2 G,2 E,2 | D,4 !breath!y/
+%
+[V:S] D3/2 E/ | D2 B2 c2 | B2 A2 !breath!y/ D3/2 E/ | D2 A2 B2 | G4 !breath!y/
+w: Mas Je- | sus, meu Ro- | che- do e fi- | el Guar- di- | ão,
+w: Os Seus | pas- sos se- | guin- do, eu i- | rei re- ce- | ber
+w: Com Je- | sus, a vi- | tó- ria eu i- | rei al- can- | çar,
+[V:C] C3/2 C/ | B,2 D2 E2 | D2 D2 !breath!y/ C3/2 C/ | C2 C2 C2 | B,4 !breath!y/
+[V:T] F,3/2 F,/ | G,2 G,2 G,2 | G,2 F,2 !breath!y/ F,3/2 G,/ | F,2 F,2 F,2 | G,4 !breath!y/
+[V:B] D,3/2 D,/ | G,2 G,,2 C,2 | D,2 D,2 !breath!y/ D,3/2 D,/ | D,2 D,2 D,2 | G,,4 !breath!y/
+%
+[V:S] D2 | E2 G2 A2 | B2 Hd2 !breath!y/ c2 | B2 G2 A2 | G4 !breath!y/ ||
+w: É | a For- ta- | le- za que | dá pro- te- | ção.
+w: Mais | for- ça~e co- | ra- gem, a | fim de ven- | cer.
+w: Pois | Su- as pro- | mes- sas não | po- dem fa- | lhar.
+[V:C] B,2 | C2 E2 _E2 | D2 D2 !breath!y/ E2 | D2 G2 F2 | D4 !breath!y/ ||
+[V:T] G,2 | G,2 G,2 F,2 | G,2 B,2 !breath!y/ G,2 | G,2 B,2 C2 | B,4 !breath!y/ ||
+[V:B] G,,2 | C,2 C,2 C,2 | G,,2 !invertedfermata!G,,2 !breath!y/ C,2 | D,2 D,2 D,2 | G,4 !breath!y/ ||
+%
+[V:S] [P:Coro] d3/2 c/ | B2 B2 F2 | A2 G2 !breath!y/ D3/2 D/ | E2 G2 G2 | D4 !breath!y/
+w: É Je- | sus meu Re- | fú- gio, meu fi- | el Pro- te- | tor,
+[V:C]          A3/2 A/ | G2 G2 D2 | D2 D2 !breath!y/ B,3/2 B,/ | C2 E2 C2 | D4 !breath!y/
+[V:T] D3/2 D/ | D2 D2 C2 | C2 B,2 !breath!y/ G,3/2 G,/ | G,2 G,2 C2 | B,4 !breath!y/
+[V:B] F,3/2 F,/ | G,2 G,2 A,2 | F,2 G,2 !breath!y/ G,,3/2 G,,/ | C,2 C,2 E,2 | G,4 !breath!y/
+%
+[V:S] D2 | E2 G2 G3/2 E/ | D2 G2 !breath!y/ B2 | A2 E2 B2 | A4 !breath!y/
+w: E | n'E- le a- bri- | ga- do te- | rei Seu vi- | gor;
+[V:C] B,2 | C2 E2 C3/2 C/ | D2 D2 !breath!y/ D2 | ^C2 C2 C2 | D4 !breath!y/
+[V:T] G,2 | G,2 G,2 C3/2 C/ | B,2 B,2 !breath!y/ G,2 | E,2 A,2 G,2 | F,4 !breath!y/
+[V:B] G,,2 | C,2 C,2 E,3/2 E,/ | G,2 G,2 !breath!y/ G,,2 | A,,2 A,,2 A,,2 | D,4 !breath!y/
+%
+[V:S] d3/2 c/ | B2 B2 F2 | A2 G2 !breath!y/ D3/2 D/ | E2 G2 G2 | D4 !breath!y/
+w: Ca- da | di- a que | pas- sa, sin- to | mais Seu a- | mor
+[V:C] F3/2 A/ | G2 G2 D2 | D2 D2 !breath!y/ B,3/2 B,/ | C2 E2 C2 | D4 !breath!y/
+[V:T] A,3/2 D/ | D2 D2 C2 | C2 B,2 !breath!y/ G,3/2 G,/ | G,2 G,2 C2 | B,4 !breath!y/
+[V:B] D,3/2 F,/ | G,2 G,2 A,2 | F,2 G,2 !breath!y/ G,,3/2 G,,/ | C,2 C,2 E,2 | G,4 !breath!y/
+%
+[V:S] D2 | E2 G2 A2 | B2 Hd2 !breath!y/ c2 | B2 G2 A2 | HG4 |]
+w: E~a | vi- da ce- | les- te do | meu Sal- va- | dor.
+[V:C] D2 | C2 C2 _E2 | D2 D2 !breath!y/ E2 | D2 G2 F2 | D4 |]
+[V:T] G,2 | G,2 G,2 C2 | D2 B,2 !breath!y/ G,2 | G,2 B,2 C2 | B,4 |]
+[V:B] B,,2 | C,2 E,2 F,2 | G,2 !invertedfermata!G,2 !breath!y/ C,2 | D,2 D,2 D,2 | !invertedfermata!G,,4 |]`
   },
   19: {
     title: "19. Manda-nos Teu Poder",
@@ -589,7 +1243,61 @@ Manda-nos Teu Poder.
 Manda-nos Teu Poder;
 Em constante comunhão, esperamos Tua_unção;
 Manda-nos Teu Poder.
-    `
+    `,
+    abc: `X: 19
+T: 19. Manda-nos Teu Poder
+C: Barney Elliott Warren
+Q: 1/4=77
+M: 4/4
+L: 1/8
+%%staves (S C) (T B)
+V:S  clef=treble
+V:C  clef=treble
+V:T  clef=bass
+V:B  clef=bass
+K: Ab
+%
+[V:S] E3/2 A/ | c3/2 c/ d3/2 d/ c2 B3/2 A/ | F3/2 G/ A3/2 F/ E2 !breath!y/
+w: Man- da, | ó Se- nhor, do céu, fo- go | san- to~ao po- vo Teu;
+w: Vem as | bên- çãos der- ra- mar e,~os que | dor- mem, des- per- tar;
+w: Vem nos | dar as o- ra- ções, vi- si- | tan- do~os co- ra- ções;
+[V:C] C3/2 C/ | E3/2 E/ F3/2 F/ E2 E3/2 E/ | D3/2 D/ D3/2 D/ C2 !breath!y/
+[V:T] A,3/2 A,/ | A,3/2 A,/ A,3/2 A,/ A,2 G,3/2 A,/ | A,3/2 A,/ A,3/2 A,/ A,2 !breath!y/
+[V:B] A,,3/2 A,,/ | A,,3/2 A,,/ A,,3/2 A,,/ A,,2 B,,3/2 C,/ | D,3/2 E,/ F,3/2 D,/ A,,2 !breath!y/
+%
+[V:S] E3/2 A/ | G6 E3/2 B/ | A6 !breath!y/ E3/2 A/ | c3/2 c/ d3/2 d/ c2
+w: Man- da- | nos Teu Po- | der; Fo- go | que des- trói o mal,
+w: Man- da- | nos Teu Po- | der, E das | nos- sas vi- das faz
+w: Man- da- | nos Teu Po- | der, Em cons- | tan- te co- mu- nhão,
+[V:C] C3/2 D/ | E2 D3/2 E/ D2 E3/2 D/ | C2 C3/2 D/ C2 !breath!y/ C3/2 C/ | E3/2 E/ F3/2 F/ E2
+[V:T] z2 | z2 B,3/2 C/ B,2 z2 | z2 A,3/2 F,/ E,2 !breath!y/ A,3/2 A,/ | A,3/2 A,/ A,3/2 A,/ A,2
+[V:B] z2 | z2 E,3/2 E,/ E,2 z2 | z2 A,,3/2 A,,/ A,,2 !breath!y/ A,,3/2 A,,/ | A,,3/2 A,,/ D,3/2 D,/ A,,2
+%
+[V:S] B3/2 A/ | F3/2 G/ A3/2 F/ E2 !breath!y/ E3/2 A/ | G6 E3/2 B/ | A6 !breath!y/ ||
+w: fo- go | san- to, ce- les- tial; Man- da- | nos Teu Po- | der.
+w: tes- te- | mu- nho e- fi- caz; Man- da- | nos Teu Po- | der.
+w: es- pe- | ra- mos Tu- a~un- ção; Man- da- | nos Teu Po- | der.
+[V:C] E3/2 E/ | D3/2 D/ D3/2 D/ C2 !breath!y/ C3/2 D/ | E2 D3/2 E/ D2 E3/2 D/ | C2 C3/2 F/ E2 !breath!y/ ||
+[V:T] G,3/2 A,/ | A,3/2 A,/ A,3/2 A,/ A,2 !breath!y/ z2 | z2 B,3/2 C/ B,2 z2 | z2 A,3/2 D/ C2 !breath!y/ ||
+[V:B] B,,3/2 C,/ | D,3/2 E,/ F,3/2 D,/ A,,2 !breath!y/ z2 | z2 E,3/2 E,/ E,2 z2 | z2 A,,3/2 A,,/ A,,2 !breath!y/ ||
+%
+[V:S] [P:Coro] e3/2 d/ | c4- c3/2 B/ A3/2 F/ | E6 !breath!y/ d3/2 c/ | B3/2 c/ d3/2 c/
+w: Man- da- | nos _ o Teu Po- | der, O Po- | der re- no- va-
+[V:C]          B2 | A4- A3/2 E/ A3/2 D/ | E2 D3/2 D/ C2 !breath!y/ G3/2 A/ | E3/2 E/ G3/2 ^F/
+[V:T] E2 | E2 E3/2 D/ C2 D2 | C2 B,3/2 B,/ A,2 !breath!y/ B,3/2 A,/ | G,3/2 A,/ B,3/2 =A,/
+[V:B] G,,2 | A,,4 E,2 F,2 | A,2 G,3/2 G,/ A,2 !breath!y/ E,3/2 E,/ | E,3/2 E,/ E,3/2 E,/
+%
+[V:S] d2 e3/2 d/ | c3/2 d/ e3/2 =d/ e2 !breath!y/ E3/2 A/ | c4- c3/2 d/ F3/2 A/ |
+w: dor, pe- lo | Teu i- men- so~a- mor; Vem, Se- | nhor, _ se- lar Teu
+[V:C] G2 E2 | E3/2 G/ A3/2 A/ A2 !breath!y/ C3/2 E/ | A4- A3/2 F/ D3/2 F/ |
+[V:T] B,2 B,2 | A,3/2 B,/ C3/2 =B,/ C2 !breath!y/ A,3/2 C/ | E4- E3/2 A,/ A,3/2 A,/ |
+[V:B] E,2 G,,2 | A,,3/2 A,,/ A,,3/2 A,,/ A,,2 !breath!y/ z2 | z2 C,3/2 D,/ E,2 D,2 |
+%
+[V:S] E4 A2 !breath!y/ c3/2 e/ | E4- E3/2 B/ A3/2 G/ | HA6 |]
+w: po- vo Com o | bom _ Con- so- la- | dor.
+[V:C] E2 D3/2 D/ C2 !breath!y/ E3/2 A/ | C4- C3/2 E/ E3/2 E/ | E2 F3/2 F/ !invertedfermata!E2 |]
+[V:T] A,2 G,3/2 G,/ A,2 !breath!y/ A,3/2 C/ | A,4- A,3/2 G,/ C3/2 B,/ | C2 D3/2 D/ HC2 |]
+[V:B] C,2 B,,3/2 B,,/ A,,2 !breath!y/ z2 | z2 E,3/2 E,/ E,3/2 E,/ E,3/2 E,/ | !invertedfermata!A,,6 |]`
   },
   20: {
     title: "20. Teu Espírito derrama",
@@ -611,7 +1319,47 @@ As virtudes lá dos céus.
 Revestindo-nos de_amor;
 Dos Teus dons maravilhosos,
 Enriquece-nos, Senhor.
-    `
+    `,
+    abc: `X: 20
+T: 20. Teu Espírito derrama
+C: Charles Davis Tillman
+Q: 1/4=82
+M: 4/4
+L: 1/8
+%%staves (S C) (T B)
+V:S  clef=treble
+V:C  clef=treble
+V:T  clef=bass
+V:B  clef=bass
+K: F
+%
+[V:S] c c | d2 c2 A2 G2 | F2 A4 !breath!y/ c c | c2 B2 G2 A2 | F6 !breath!y/
+w: Teu Es- | pí- ri- to der- | ra- ma So- bre | Teus fi- éis, Se- | nhor,
+w: Teu Es- | pí- ri- to der- | ra- ma, A pro- | mes- sa cum- pre,~ó | Deus,
+w: Teu Es- | pí- ri- to der- | ra- ma, Re- ves- | tin- do- nos de~a- | mor;
+[V:C] F F | F2 F2 F2 C2 | C6 !breath!y/ F F | E2 E2 E2 E2 | F6 !breath!y/
+[V:T] A, A, | B,2 A,2 C2 B,2 | A,2 C4 !breath!y/ A, A, | G,2 G,2 B,2 B,2 | A,6 !breath!y/
+[V:B] F, F, | F,2 F,2 F,2 E,2 | F,6 !breath!y/ F, F, | C,2 C,2 C,2 C,2 | F,6 !breath!y/
+%
+[V:S] c c | d2 c2 A2 G2 | F2 A4 !breath!y/ c c | c2 B2 G2 A2 | F6 z2 ||
+w: Que, hu- | mil- des e con- | tri- tos, Bus- cam | o Con- so- la- | dor.
+w: En- vi- | an- do aos Teus | fi- lhos As vir- | tu- des lá dos | céus.
+w: Dos Teus | dons ma- ra- vi- | lho- sos, En- ri- | que- ce- nos, Se- | nhor.
+[V:C] F F | F2 F2 F2 C2 | C6 !breath!y/ F F | E2 E2 E2 E2 | F2 D2 C2 z2 ||
+[V:T] A, A, | B,2 A,2 C2 B,2 | A,2 C4 !breath!y/ A, A, | G,2 G,2 B,2 C2 | A,2 B,2 A,2 z2 ||
+[V:B] F, F, | F,2 F,2 F,2 E,2 | F,6 !breath!y/ F, F, | C,2 C,2 C,2 C,2 | F,6 z2 ||
+%
+[V:S] [P:Coro] c4 d2 c A | F2 F2 F4 !breath!y/ | G4 G2 F G | A2 c2 c4 !breath!y/ |
+w: Vem com Teu Po- | der, Se- nhor, | Teu po- vo for- | ti- fi- car;
+[V:C]          F4 F2 F F | C2 D2 C4 !breath!y/ | E4 E2 F E | F2 E2 F4 !breath!y/ |
+[V:T] A,4 B,2 A, C | A,2 B,2 A,4 !breath!y/ | C4 C2 C C | C2 B,2 C4 !breath!y/ |
+[V:B] F,4 F,2 F, F, | F,2 F,2 F,4 !breath!y/ | C,4 B,,2 A,, G,, | F,,2 G,,2 A,,4 !breath!y/ |
+%
+[V:S] c4 d2 c A | F2 F2 F2 !breath!y/ G2 | A A3 G2 G2 | F6 |]
+w: Com o bom Con- | so- la- dor, vem, | oh! vem ba- ti- | zar.
+[V:C] F4 F2 F F | C2 D2 C2 !breath!y/ F2 | F4 F2 E2 | F6 |]
+[V:T] A,4 B,2 A, C | A,2 B,2 A,2 !breath!y/ =B,2 | C4 _B,2 B,2 | A,6 |]
+[V:B] F,4 F,2 F, F, | F,2 F,2 F,2 !breath!y/ D,2 | C,4 C,2 C,2 | F,,6 |]`
   },
   21: {
     title: "21. Não mais oprimidos seremos",
@@ -642,7 +1390,84 @@ Teremos de Deus, Criador.
     Desfrutar a herança_eternal,
     Pois Jesus nos dará a coroa real,
     No ditoso lar celestial.
-    `
+    `,
+    abc: `X: 21
+T: 21. Não mais oprimidos seremos
+C: Frederick Martin Lehman
+Q: 1/8=134
+M: 6/8
+L: 1/8
+%%staves (S C) (T B)
+V:S  clef=treble
+V:C  clef=treble
+V:T  clef=bass
+V:B  clef=bass
+K: Eb
+%
+[V:S] |: E | G3/2 G/ G G F G | F E2- E z G | B3/2 B/ B
+w: Não mais o- pri- mi- dos se- re- mos _ Na vol- ta do
+w: Não mais per- se- gui- dos se- re- mos _ Na vol- ta do
+[V:C] |: B, | E3/2 E/ E D D D | D B,2- B, z E | E3/2 E/ E
+[V:T] |: G, | B,3/2 B,/ B, B, A, B, | A, G,2- G, z B, | G,3/2 G,/ _G,
+[V:B] |: E, | E,3/2 E,/ E, B,, B,, B,, | E, E,2- E, z E, | E,3/2 E,/ E,
+%
+[V:S] B F A | G3- G z E | G3/2 G/ G G F G | F E2- E z B |
+w: nos- so Se- nhor; _ A voz es- pe- ra- da~ou- vi- re- mos: _ "Oh!
+w: nos- so Se- nhor; _ Dei- xan- do~es- te mun- do, i- re- mos _ Ao
+[V:C] D D F | E3- E z B, | E3/2 E/ E D D D | D B,2- B, z G |
+[V:T] F, B, B, | B,3- B, z G, | B,3/2 B,/ B, B, A, B, | A, G,2- G, z B, |
+[V:B] B,, B,, D, | E,3- E, z E, | E,3/2 E,/ E, B,, B,, B,, | E, E,2- E, z E, |
+%
+[V:S] B3/2 A/ G F E F | E3- E z B | e3/2 e/ e e d c |
+w: Vin- de!", di- rá~o Sal- va- dor; _ A vi- da e- ter- na com
+w: céu, nos- sa Pá- tria de~a- mor; _ Na- que- la ci- da- de glo-
+[V:C] G3/2 E/ E D E D | B,3- B, z G | G3/2 G/ G A A A |
+[V:T] E3/2 C/ B, A, G, A, | G,3- G, z B, | B,3/2 B,/ B, C D E |
+[V:B] E,3/2 E,/ E, B,, B,, B,, | E,3- E, z E, | E,3/2 E,/ E, A, A, A, |
+%
+[V:S] B G2- G z B | B3/2 A/ G F E F | G3- G z B | e3/2 e/ e
+w: gló- ria _ Te- re- mos, por Cris- to, nos céus; _ Com- ple- ta se-
+w: rio- sa, _ Lu- gar de e- ter- no~es- plen- dor, _ A~he- ran- ça di-
+[V:C] G E2- E z G | G3/2 E/ E D C D | E3- E z E | E3/2 E/ E
+[V:T] E B,2- B, z B, | B,3/2 C/ B, B, B, B, | B,3- B, z B, | C3/2 C/ C
+[V:B] E, E,2- E, z E, | E,3/2 E,/ E, B,, B,, B,, | E,3- E, z G, | A,3/2 A,/ A,
+%
+[V:S] e d c | B G2- G z B | B3/2 A/ G F E F | [1 E3- HE2 !breath!y/ :| [2 E3 !breath!y/ ||
+w: rá a vi- tó- ria _ Ao ver- mos a fa- ce de Deus. _
+w: vi- na, pre- cio- sa, _ Te- re- mos de Deus, Cri- a- * * dor.
+[V:C] A A A | G E2- E z G | G3/2 E/ E D E D | [1 B,3- B,2 !breath!y/ :| [2 B,3 !breath!y/ ||
+[V:T] C D E | E B,2- B, z B, | E3/2 C/ B, A, G, A, | [1 G,3- G,2 !breath!y/ :| [2 G,3 !breath!y/ ||
+[V:B] A, A, A, | E, E,2- E, z E, | E,3/2 E,/ E, B,, B,, B,, | [1 E,3- !invertedfermata!E,2 !breath!y/ :| [2 E,3 !breath!y/ ||
+%
+[V:S] [P:Final] B3 | G3/2 G/ G G G G | G G2- G z G | G3/2 G/ G
+w: A vol- ta de Cris- to glo- rio- so _ Se- rá com po-
+[V:C] D3 | E2 B, C D C | B,3- B, z B, | E2 D
+[V:T] B,2 F, | B,3 A, B, A, | B,3- B, z G, | B,3
+[V:B] A,3/2 G,/ F, | E,3 E, E, E, | E,3- E, z E, | E,3
+%
+[V:S] G G G | A3- A z A | A3/2 A/ A A A A | A A2- A z A |
+w: der e~es- plen- dor, _ De- ve- mos es- tar re- ves- ti- dos _ De
+[V:C] E B, C | D3- D z D | F3/2 E/ D C B, C | D3- D z B, |
+[V:T] B, E, C | B,3- B, z F, | B,3 F,2 F, | F,3- F, z F, |
+[V:B] E, E, E, | F,3- F, z B,, | D,3/2 E,/ F, B,,2 B,, | B,,3- B,, z B,, |
+%
+[V:S] A3/2 A/ A A A A | G3 !breath!y/ B3 | G3/2 G/ G G G G |
+w: gra- ça, jus- ti- ça e~a- mor. I- re- mos en- tão, ó que-
+[V:C] F3/2 E/ D C D C | B,3 !breath!y/ D3 | E2 B, C D C |
+[V:T] D3/2 C/ B, F,2 B, | B,3 !breath!y/ B,2 F, | B,3 A, B, A, |
+[V:B] B,,3 D,2 B,, | E,3 !breath!y/ A,3/2 G,/ F, | E,3 E, E, E, |
+%
+[V:S] G G2- G z G/ G/ | G3/2 G/ G G A B | c3- c z c/ c/ | e d c
+w: ri- dos, _ Des- fru- tar a he- ran- ça~e- ter- nal, _ Pois Je- sus nos da-
+[V:C] B,3- B, z B,/ B,/ | E2 F E D E | E3- E z E/ E/ | E E E
+[V:T] B,3- B, z B,/ B,/ | B,3 B, B, B, | A,3- A, z A,/ A,/ | C B, A,
+[V:B] E,3- E, z E,/ E,/ | E,3 E, F, G, | A,3- A, z A,,/ A,,/ | A,, A,, A,,
+%
+[V:S] B G F | E G B Hc2 !breath!y/ c/ c/ | B E A G G3/2 F/ | E3- E2 |]
+w: rá a co- ro- a re- al, No di- to- so lar ce- les- ti- al. _
+[V:C] E E D | E E G A2 !breath!y/ E/ E/ | E C E E D2 | B,3- B,2 |]
+[V:T] G, B, A, | G, B, E E2 !breath!y/ A,/ A,/ | G, G, C B, B,3/2 A,/ | G,3- G,2 |]
+[V:B] E, E, E, | E, E, E, !invertedfermata!A,2 !breath!y/ A,,/ A,,/ | B,, C, A,, B,, B,,2 | [E,3E,,3]- [E,2E,,2] |]`
   },
   22: {
     title: "22. Guia-me, ó Senhor",
@@ -658,7 +1483,47 @@ Rege-me pela luz que vem de Ti, meu Rei.
 
 3. Guia-me, Salvador, na Tua santa lei;
 Guarda-me em amor, Teu Nome bendirei.
-    `
+    `,
+    abc: `X: 22
+T: 22. Guia-me, ó Senhor
+C: William James Kirkpatrick
+Q: 1/8=126
+M: 6/8
+L: 1/8
+%%staves (S C) (T B)
+V:S  clef=treble
+V:C  clef=treble
+V:T  clef=bass
+V:B  clef=bass
+K: A
+%
+[V:S] E2 E E3 | A2 A A3 !breath!y/ | B B B A2 B | c3- c2 z |
+w: Gui- a- me, ó Se- nhor, na ful- gu- ran- te luz; _
+w: Gui- a- me, bom Je- sus, des- can- so eu te- rei; _
+w: Gui- a- me, Sal- va- dor, na Tu- a san- ta lei; _
+[V:C] C2 C C3 | E2 E E3 !breath!y/ | E G G F2 E | E3- E2 z |
+[V:T] A,2 A, A,3 | C2 C C3 !breath!y/ | G, E D C2 B, | A,3- A,2 z |
+[V:B] A,,2 A,, A,,3 | A,2 A, A,3 !breath!y/ | E, E, E, F,2 G, | A,3- A,2 z |
+%
+[V:S] E2 E E3 | A2 A A3 !breath!y/ | B c d c2 B | A3- A2 z ||
+w: Dá- me mais do a- mor, que~à gló- ria me con- duz. _
+w: Re- ge- me pe- la luz que vem de Ti, meu Rei. _
+w: Guar- da- me em a- mor, Teu No- me ben- di- rei. _
+[V:C] C2 B, A,3 | E2 D C3 !breath!y/ | E A G E2 D | C3- C2 z ||
+[V:T] A,2 G, A,3 | A,2 F, A,3 !breath!y/ | G, A, B, A,2 G, | E,3- E,2 z ||
+[V:B] A,,2 B,, C,3 | C,2 D, E,3 !breath!y/ | E, E, E, E,2 E, | A,,3- A,,2 z ||
+%
+[V:S] [P:Coro] c2 B A3 | A2 G F3 !breath!y/ | E E E A2 c | B3- B2 z |
+w: Gui- a- me, gui- a- me com Tu- a mão, Se- nhor; _
+[V:C] E2 E E3 | D2 D D3 !breath!y/ | E E D C2 E | E3- E2 z |
+[V:T] A,2 G, A,3 | F,2 B, A,3 !breath!y/ | A, A, G, E,2 A, | G,3- G,2 z |
+[V:B] A,,2 B,, C,3 | D,2 D, D,3 !breath!y/ | C, C, B,, A,,2 A,, | E,3- E,2 z |
+%
+[V:S] c2 B A3 | A2 G F3 !breath!y/ | E E E F2 G | A6 |]
+w: Guar- da- me, guar- da- me do mun- do~en- ga- na- dor.
+[V:C] E2 E E3 | D2 D D3 !breath!y/ | C C C D2 D | C6 |]
+[V:T] A,2 G, A,3 | F,2 B, A,3 !breath!y/ | A, A, A, G,2 E, | E,6 |]
+[V:B] A,,2 B,, C,3 | D,2 D, D,3 !breath!y/ | E, E, E, E,2 E, | A,,6 |]`
   },
   23: {
     title: "23. O Senhor é o meu Pastor",
@@ -677,7 +1542,51 @@ Teu cajado divinal traz conforto_e consolação.
 Com Teu óleo vens me_ungir, fazes meu cálix transbordar;
 A bondade, a mercê sobre mim contemplarei;
 Nas moradas do meu Deus para sempre habitarei.
-    `
+    `,
+    abc: `X: 23
+T: 23. O Senhor é o meu Pastor
+C: Ira David Sankey
+Q: 1/4=115
+M: 6/4
+L: 1/4
+%%staves (S C) (T B)
+V:S  clef=treble
+V:C  clef=treble
+V:T  clef=bass
+V:B  clef=bass
+K: G
+%
+[V:S] B2 A c2 B | B2 A G3 !breath!y/ | G2 E G2 E | D G B A3 !breath!y/ |
+w: O Se- nhor é~o meu Pas- tor, na- da dei- xa- rá me fal- tar;
+w: Se~eu ti- ves- se que an- dar pe- lo va- le da mor- te,~ó Deus,
+w: U- ma me- sa pa- ra mim, ó Se- nhor, Tu vens pre- pa- rar;
+[V:C] D2 C E2 D | D2 C B,3 !breath!y/ | E2 C C2 C | B,2 D D3 !breath!y/ |
+[V:T] G,2 G, G,2 G, | F,2 F, G,3 !breath!y/ | G,2 G, G,2 G, | G,2 G, F,3 !breath!y/ |
+[V:B] G,,2 G,, G,,2 G,, | D,2 D, G,,3 !breath!y/ | C,2 C, E,2 C, | G,,2 G,, D,3 !breath!y/ |
+%
+[V:S] B2 A c2 B | A2 G E3 !breath!y/ | D G B d2 B | B2 A G3 !breath!y/ |
+w: Com a Su- a man- si- dão, em ver- des pas- tos faz- me~an- dar;
+w: Eu não te- me- ri- a~o mal, por- quan- to~es- tou nos bra- ços Teus;
+w: Com Teu ó- leo vens me~un- gir, fa- zes meu cá- lix trans- bor- dar;
+[V:C] D2 C E2 D | C2 C C3 !breath!y/ | B,2 D G2 D | D2 C B,3 !breath!y/ |
+[V:T] G,2 G, G,2 G, | E,2 E, G,3 !breath!y/ | G, D, G, B,2 G, | F,2 F, G,3 !breath!y/ |
+[V:B] G,,2 G,, G,,2 G,, | C,2 C, C,3 !breath!y/ | G,,2 G,, G,2 G, | D,2 D, G,,3 !breath!y/ |
+%
+[V:S] d2 B d2 B | B2 A A3 !breath!y/ | B2 F G2 G | A2 E F3 !breath!y/ |
+w: Re- fri- gé- rio, fé e paz mi- nha al- ma n'E- le~a- chou,
+w: Tu- a va- ra, ó Se- nhor, me con- ser- va~em re- ti- dão,
+w: A bon- da- de, a mer- cê so- bre mim con- tem- pla- rei;
+[V:C] G2 D G2 D | D2 D D3 !breath!y/ | ^D2 D E2 =D | ^C2 E D3 !breath!y/ |
+[V:T] B,2 G, B,2 G, | G,2 F, F,3 !breath!y/ | F,2 B, B,2 B, | A,2 A, A,3 !breath!y/ |
+[V:B] G,2 G, G,2 G,, | D,2 D, D,3 !breath!y/ | B,,2 B,, E,2 E, | A,,2 ^C, D,2 =C, !breath!y/ |
+%
+[V:S] G2 G A2 A | B2 B c3 !breath!y/ | d2 e d B G | B2 A HG3 |]
+w: Nas ve- re- das ce- les- tiais, os meus pas- sos Je- sus fir- mou.
+w: Teu ca- ja- do di- vi- nal traz con- for- to~e con- so- la- ção.
+w: Nas mo- ra- das do meu Deus pa- ra sem- pre ha- bi- ta- rei.
+[V:C] D2 B, D2 D | D2 =F E3 !breath!y/ | D2 G G2 E | G2 F D3 |]
+[V:T] G,2 D, F,2 F, | G,2 G, G,3 !breath!y/ | G,2 G, B, D B, | D2 C B,3 |]
+[V:B] B,,2 G,, D,2 D, | G,2 G,, C,3 !breath!y/ | B,,2 C, D,2 E, | D,2 D, !invertedfermata!G,,3 |]`
   },
   24: {
     title: "24. Dá-me graça, Senhor",
@@ -701,7 +1610,54 @@ Me ensina_ao Teu Nome_exaltar.
 Quanto_amaste minh'alma, Senhor;
 Quero sempre sentir, cultivar esse_amor,
 Aguardando, com fé, Teu voltar.
-    `
+    `,
+    abc: `X: 24
+T: 24. Dá-me graça, Senhor
+Q: 1/4=98
+M: 6/4
+L: 1/8
+%%staves (S C) (T B)
+V:S  clef=treble
+V:C  clef=treble
+V:T  clef=bass
+V:B  clef=bass
+K: G
+%
+[V:S] D3/2 D/ | B4 A G D4 F3/2 G/ | A4 G A B4 !breath!y/ B3/2 B/ | c4 A G
+w: Dá- me gra- ça, Se- nhor, pa- ra sem- pre Te~a- mar Com in- ten- so~e pro-
+w: Com di- vi- na~a- fei- ção que- ro sem- pre Te~hon- rar E tam- bém ser fi-
+w: Es- se e- lo de~a- mor sem- pre me faz lem- brar Quan- to~a- mas- te mi-
+[V:C] D3/2 D/ | D4 D D B,4 C3/2 B,/ | D4 D D D4 !breath!y/ E3/2 E/ | E4 E D
+[V:T] D,3/2 D,/ | D,4 F, G, G,4 A,3/2 G,/ | F,4 E, F, G,4 !breath!y/ E,3/2 E,/ | E,4 C B,
+[V:B] D,3/2 D,/ | G,,4 A,, B,, G,,4 D,3/2 D,/ | D,4 D, D, G,,4 !breath!y/ ^G,,3/2 G,,/ | A,,4 A,, A,,
+%
+[V:S] F2 G2 E2 | D6- D4 !breath!y/ D3/2 D/ | B4 A G D4 F3/2 G/ | A4 G A
+w: fun- do a- mor _ Que pro- ce- de de Ti, glo- ri- o- so Se-
+w: el, ser- vi- dor; _ Es- se~i- men- so a- mor que de Ti vem, Se-
+w: nh'al- ma, Se- nhor; _ Que- ro sem- pre sen- tir, cul- ti- var es- se~a-
+[V:C] D2 ^C2 C2 | D2 B,2 G,2 A,4 !breath!y/ D3/2 D/ | D4 D D B,4 C3/2 B,/ | C2 D2 D C
+[V:T] A,2 E,2 G,2 | F,2 G,2 E,2 F,4 !breath!y/ D,3/2 F,/ | G,4 F, G, G,4 A,3/2 G,/ | F,4 G, F,
+[V:B] A,,6 | D,6- D,4 !breath!y/ D,3/2 D,/ | G,,4 A,, B,, G,,4 D,3/2 D,/ | D,2 C,2 B,, A,,
+%
+[V:S] B4 !breath!y/ G3/2 G/ | c4 B A G2 A2 F2 | G6- G4 !breath!y/ || [P:Coro] F3/2 F/ | G4 G G
+w: nhor, E me faz Teus con- se- lhos guar- dar. _
+w: nhor, Me en- si- na~ao Teu No- me~e- xal- tar. _ Que- ro~a- mar- Te com
+w: mor, A- guar- dan- do, com fé, Teu vol- tar. _
+[V:C] D4 !breath!y/ =F3/2 F/ | E4 D E B,2 C2 C2 | B,4 E2 D4 !breath!y/ || ^D3/2 D/ | E4 E E
+[V:T] G,4 !breath!y/ D3/2 D/ | G,4 G, E, G,2 F,2 A,2 | G,6- G,4 !breath!y/ || A,3/2 A,/ | B,4 B, B,
+[V:B] G,,4 !breath!y/ B,,3/2 B,,/ | C,4 D, C, D,6 | G,,2 D,2 C,2 B,,4 !breath!y/ || B,,3/2 B,,/ | [E,4E,,4] E, E,
+%
+[V:S] A2 G2 A2 | B6- B4 !breath!y/ B3/2 B/ | c4 c B A2 B2 G2 | d6- d4 !breath!y/ d3/2 c/ |
+w: to- do~o fer- vor, _ A- do- rar- Te, meu bom Sal- va- dor; _ Vem, com
+[V:C] F2 E2 D2 | D2 ^D2 E2 =F4 !breath!y/ F3/2 F/ | E4 E =F E2 D2 E2 | ^F2 G2 E2 F4 !breath!y/ D2 |
+[V:T] C2 B,2 A,2 | G,2 A,2 B,2 D4 !breath!y/ D3/2 D/ | C4 C D C2 =G,2 B,2 | A,2 B,2 G,2 A,4 !breath!y/ F,2 |
+[V:B] D,2 E,2 F,2 | G,2 F,2 G,2 ^G,4 !breath!y/ G,3/2 G,/ | A,4 A, ^G, A,2 E,2 ^C,2 | D,6- D,4 !breath!y/ A,,2 |
+%
+[V:S] B4 G A B2 A2 G2 | E6- E4 !breath!y/ A3/2 B/ | c4 B A B2 D2 F2 | G6- G4 |]
+w: Tu- as vir- tu- des, cin- gir _ O Teu ser- vo, que quer Te ser- vir. _
+[V:C] D4 D D D2 D2 ^D2 | E4 =D2 C4 !breath!y/ E3/2 D/ | E4 G E D2 A,2 C2 | B,2 D2 C2 B,4 |]
+[V:T] G,4 G, F, G,2 F,2 G,2 | G,4 ^G,2 A,4 !breath!y/ A,3/2 G,/ | A,4 D =G, G,2 F,2 A,2 | G,2 F,2 E,2 D,4 |]
+[V:B] G,,4 B,, A,, G,,2 A,,2 B,,2 | C,4 B,,2 A,,4 !breath!y/ C,3/2 B,,/ | A,,4 B,, C, D,4 D,2 | G,,6- G,,4 |]`
   },
   25: {
     title: "25. Um grande bem, precioso bem",
@@ -723,7 +1679,59 @@ Participar, com os fiéis, dos eternais tesouros Seus;
 Sou mui feliz, pois alcancei lugar nos céus, por Cristo,_o Rei;
 A Deus, o Pai, e a Jesus exaltarei com todo_o_amor;
 O galardão receberei das santas mãos do Redentor.
-    `
+    `,
+    abc: `X: 25
+T: 25. Um grande bem, precioso bem
+C: Edward Francis Rimbault
+Q: 1/4=68
+M: 3/4
+L: 1/8
+%%staves (S C) (T B)
+V:S  clef=treble
+V:C  clef=treble
+V:T  clef=bass
+V:B  clef=bass
+K: G
+%
+[V:S] D G A | B3 D G A | B3 !breath!y/ B c B | A3 G B A | G3 !breath!y/
+w: Um gran- de bem, pre- cio- so bem, eu re- ce- bi do Cri- a- dor
+w: Que gran- de bem, pre- cio- so bem! Eu sir- vo~a Deus, o For- ma- dor,
+w: É gran- de bem, pre- cio- so bem, vi- ver na fé, ter paz com Deus,
+[V:C] A, D D | D3 A, D D | D3 !breath!y/ D E D | C3 D G F | D3 !breath!y/
+[V:T] F, G, F, | G,3 F, G, F, | G,3 !breath!y/ G, G, G, | F,3 B, D C | B,3 !breath!y/
+[V:B] D, B,, A,, | G,,3 C, B,, A,, | G,,3 !breath!y/ G, C, G, | D,3 D, D, D, | G,3 !breath!y/
+%
+[V:S] D G A | B3 D G A | B3 !breath!y/ B c B | A3 G B A | G3 !breath!y/
+w: Que me cha- mou e re- ve- lou, por com- pai- xão, o Re- den- tor;
+w: Que pa- ra Si me se- pa- rou; re- mi- do sou do Sal- va- dor;
+w: Par- ti- ci- par, com os fi- éis, dos e- ter- nais te- sou- ros Seus;
+[V:C] C B, D | D3 A, D D | D3 !breath!y/ D E D | F3 D G F | D3 !breath!y/
+[V:T] A, G, F, | G,3 F, G, F, | G,3 !breath!y/ G, G, G, | C3 B, D C | B,3 !breath!y/
+[V:B] F, G, D, | G,,3 C, B,, D, | G,3 !breath!y/ G, C, G, | D,3 D, D, D, | G,3 !breath!y/
+%
+[V:S] B B c | d3 G G A | B3 !breath!y/ B c B | A3 G B A | G3 !breath!y/
+w: O Seu que- rer eu com- preen- di e pe- ca- dor eu me sen- ti;
+w: Pu- ri- fi- cou meu co- ra- ção, me con- ce- deu o Seu per- dão;
+w: Sou mui fe- liz, pois al- can- cei lu- gar nos céus, por Cris- to,~o Rei;
+[V:C] D D D | D3 D E F | G3 !breath!y/ G F G | E3 E F F | G3 !breath!y/
+[V:T] G, G, A, | B,3 B, B, C | D3 !breath!y/ D D D | E3 E D =C | B,3 !breath!y/
+[V:B] G, D, F, | G,3 G, E, D, | G,3 !breath!y/ G,, A,, B,, | C,3 ^C, D, D, | G,3 !breath!y/
+%
+[V:S] d d d | d3 d e d | B3 !breath!y/ d d d | d3 d e d | B3 !breath!y/
+w: Meu co- ra- ção se que- bran- tou, to- do~o meu ser se trans- for- mou;
+w: A- té o fim do meu vi- ver, Seu san- to~a- mor a- nun- cia- rei;
+w: A Deus, o Pai, e a Je- sus e- xal- ta- rei com to- do~o~a- mor;
+[V:C] G F A | G3 G G F | D3 !breath!y/ G F A | G3 G G F | D3 !breath!y/
+[V:T] B, D C | B,3 D C A, | G,3 !breath!y/ B, D C | B,3 D C A, | G,3 !breath!y/
+[V:B] G, A, F, | G,3 B,, C, D, | G,3 !breath!y/ G, A, F, | G,3 B,, C, D, | G,3 !breath!y/
+%
+[V:S] B B c | d3 G G A | B3 !breath!y/ B c B | A3 G B A | HG3 |]
+w: Eu sou fe- liz, ben- di- go~a Deus; com sal- va- ção me~a- gra- ci- ou.
+w: Com a un- ção do Cri- a- dor, de to- do~o mal me~a- fas- ta- rei.
+w: O ga- lar- dão re- ce- be- rei das san- tas mãos do Re- den- tor.
+[V:C] D D D | D3 D E F | G3 !breath!y/ G F G | E3 E F F | D3 |]
+[V:T] G, G, A, | B,3 B, B, C | D3 !breath!y/ D D D | E3 E D =C | B,3 |]
+[V:B] G, D, F, | G,3 G, E, D, | G,3 !breath!y/ G,, A,, B,, | C,3 ^C, D, D, | !invertedfermata!G,,3 |]`
   },
   26: {
     title: "26. Julga-me, Senhor",
@@ -748,7 +1756,75 @@ Vem, com a Palavra, me purificar.
 No caminho que conduz à salvação;
 Nas congregações, ó Deus, contarei os feitos Teus,
 Pois Tu cancelaste os pecados meus.
-    `
+    `,
+    abc: `X: 26
+T: 26. Julga-me, Senhor
+C: William James Kirkpatrick
+Q: 1/4=84
+M: 4/4
+L: 1/8
+%%staves (S C) (T B)
+V:S  clef=treble
+V:C  clef=treble
+V:T  clef=bass
+V:B  clef=bass
+K: Ab
+%
+[V:S] c3/2 B/ A3/2 B/ c2 E2 | F3/2 =E/ F3/2 G/ A4 !breath!y/ |
+w: Jul- ga- me, Se- nhor, pois a- mo Tu- a lei;
+w: Dian- te dos meus o- lhos Teu fa- vor es- tá:
+w: Em ca- mi- nho pla- no os meus pés es- tão,
+[V:C] E3/2 D/ C3/2 D/ E2 C2 | D3/2 D/ D3/2 D/ _E4 !breath!y/ |
+[V:T] A,3/2 A,/ A,3/2 A,/ A,2 A,2 | A,3/2 G,/ A,3/2 D/ C4 !breath!y/ |
+[V:B] A,,3/2 A,,/ A,,3/2 A,,/ A,,2 A,,2 | D,3/2 D,/ D,3/2 D,/ A,,4 !breath!y/ |
+%
+[V:S] G3/2 A/ B3/2 c/ d3/2 c/ B3/2 A/ | G2 A2 B4 !breath!y/ |
+w: Con- fi- an- do~em Ti, ja- mais va- ci- la- rei;
+w: Bem- a- ven- tu- ran- ça que i- gual não há;
+w: No ca- mi- nho que con- duz à sal- va- ção;
+[V:C] E3/2 E/ G3/2 A/ G3/2 E/ E3/2 E/ | E2 E2 G4 !breath!y/ |
+[V:T] B,3/2 C/ D3/2 A,/ B,3/2 A,/ G,3/2 C/ | B,2 C2 D4 !breath!y/ |
+[V:B] E,3/2 E,/ E,3/2 E,/ E,3/2 E,/ E,3/2 E,/ | E,2 E,2 E,4 !breath!y/ |
+%
+[V:S] c3/2 d/ c3/2 B/ A3/2 G/ F2 !breath!y/ | B3/2 c/ B3/2 A/ G3/2 F/ E2 !breath!y/ |
+w: Vem, ó Deus, com Teu fa- lar, mi- nha al- ma sus- ten- tar,
+w: Que- ro,~ó Deus, Te a- gra- dar e Teu rei- no al- can- çar;
+w: Nas con- gre- ga- ções, ó Deus, con- ta- rei os fei- tos Teus,
+[V:C] E3/2 F/ E3/2 D/ C3/2 E/ D2 !breath!y/ | =D3/2 D/ D3/2 D/ D3/2 D/ E2 !breath!y/ |
+[V:T] A,3/2 A,/ A,3/2 A,/ A,3/2 A,/ A,2 !breath!y/ | A,3/2 G,/ F,3/2 C/ B,3/2 A,/ G,2 !breath!y/ |
+[V:B] A,,3/2 A,,/ A,,3/2 A,,/ A,,3/2 A,,/ D,2 !breath!y/ | B,,3/2 B,,/ B,,3/2 B,,/ B,,3/2 B,,/ E,2 !breath!y/ |
+%
+[V:S] E3/2 F/ G3/2 A/ B2 He2 !breath!y/ | c3/2 d/ c3/2 B/ A4 !breath!y/ ||
+w: Que- ro em jus- ti- ça sem- pre ca- mi- nhar.
+w: Vem, com a Pa- la- vra, me pu- ri- fi- car.
+w: Pois Tu can- ce- las- te os pe- ca- dos meus.
+[V:C] B,3/2 B,/ E3/2 =D/ E2 G2 !breath!y/ | E3/2 F/ G3/2 G/ E4 !breath!y/ ||
+[V:T] G,3/2 A,/ B,3/2 B,/ B,2 B,2 !breath!y/ | A,3/2 A,/ D3/2 D/ C4 !breath!y/ ||
+[V:B] E,3/2 E,/ E,3/2 F,/ G,2 !invertedfermata!E,2 !breath!y/ | A,3/2 A,/ E,3/2 E,/ A,4 !breath!y/ ||
+%
+[V:S] [P:Coro] e6 c2 | A3/2 A/ A3/2 B/ c4 !breath!y/ |
+w: Teu Es- pí- ri- to,~ó Se- nhor,
+[V:C] E3/2 D/ C3/2 D/ E2 _G2 | F3/2 =E/ F3/2 G/ A4 !breath!y/ |
+[V:T] C3/2 B,/ A,3/2 B,/ C2 E2 | D3/2 D/ A,3/2 D/ E4 !breath!y/ |
+[V:B] A,,6 A,,2 | D,3/2 D,/ D,3/2 B,,/ A,,4 !breath!y/ |
+%
+[V:S] B6 e2 | =d3/2 d/ c3/2 d/ e4 !breath!y/ |
+w: Tu- do po- de~in- ves- ti- gar;
+[V:C] G3/2 F/ G3/2 A/ G2 G2 | A3/2 A/ A3/2 A/ G4 !breath!y/ |
+[V:T] G,3/2 A,/ B,3/2 C/ B,2 B,2 | B,3/2 B,/ B,3/2 B,/ B,4 !breath!y/ |
+[V:B] E,6 E,2 | F,3/2 F,/ B,,3/2 B,,/ E,4 !breath!y/ |
+%
+[V:S] e3/2 d/ c3/2 B/ A3/2 G/ F2 | d3/2 c/ B3/2 A/ G3/2 F/ E2 !breath!y/ |
+w: Na- da pos- so Te~o- cul- tar, Pois, com Teu di- vi- no~o- lhar,
+[V:C] A3/2 E/ E3/2 E/ C3/2 C/ F2 | F3/2 E/ F3/2 F/ E3/2 B,/ E2 !breath!y/ |
+[V:T] C3/2 G,/ A,3/2 G,/ A,3/2 B,/ A,2 | B,3/2 =A,/ B,3/2 B,/ B,3/2 _A,/ G,2 !breath!y/ |
+[V:B] A,,3/2 B,,/ C,3/2 D,/ E,3/2 =E,/ F,2 | B,,3/2 C,/ D,3/2 =D,/ E,3/2 D,/ E,2 !breath!y/ |
+%
+[V:S] E3/2 F/ G3/2 A/ B2 He2 !breath!y/ | c3/2 d/ c3/2 B/ HA4 |]
+w: Vês os céus e~a ter- ra, sá- bio Cri- a- dor.
+[V:C] B,3/2 B,/ E3/2 =D/ E2 G2 !breath!y/ | E3/2 F/ G3/2 G/ E4 |]
+[V:T] G,3/2 A,/ B,3/2 B,/ B,2 B,2 !breath!y/ | A,3/2 A,/ D3/2 D/ C4 |]
+[V:B] E,3/2 E,/ E,3/2 F,/ G,2 !invertedfermata!E,2 !breath!y/ | A,3/2 A,/ E,3/2 E,/ !invertedfermata!A,,4 |]`
   },
   27: {
     title: "27. O Senhor é minha Luz",
@@ -767,7 +1843,50 @@ Pequenino_e fraco sou, mas meu Refúgio é Deus, meu Senhor.
 Pois assim contemplarei a formosura do meu Criador.
 Ele me esconderá quando vier a tentação;
 Protegido estarei sempre debaixo do Seu pavilhão.
-    `
+    `,
+    abc: `X: 27
+T: 27. O Senhor é minha Luz
+Q: 1/8=138
+M: 6/8
+L: 1/8
+%%staves (S C) (T B)
+V:S  clef=treble
+V:C  clef=treble
+V:T  clef=bass
+V:B  clef=bass
+K: Eb
+%
+[V:S] G A | B2 B d2 c | B3 !breath!y/ G G A | B2 B c2 B | F3 z G A |
+w: O Se- nhor é mi- nha Luz e mi- nha~e- ter- na Sal- va- ção. Na- da
+w: Se vi- er me cir- cun- dar to- do~o e- xér- ci- to do mal, O Se-
+w: Meu de- se- jo é mo- rar sem- pre na ca- sa do Se- nhor, Pois as-
+[V:C] E F | E2 E E2 E | E3 !breath!y/ E E F | G2 E E2 E | D3 z E F |
+[V:T] B, A, | G,2 G, B,2 A, | G,3 !breath!y/ B, B, B, | B,2 G, A,2 B, | B,3 z B, A, |
+[V:B] E, E, | E,2 E, A,,2 A,, | E,3 !breath!y/ E, E, E, | E,2 E, E,2 G, | B,3 z E, E, |
+%
+[V:S] B2 B d2 c | B3 !breath!y/ G G A | B d c A c B | G3 z B A |
+w: de- vo eu te- mer, pois E- le é meu fi- el Guar- di- ão. O Se-
+w: nhor en- vi- a- rá Seu gran- de~e- xér- ci- to ce- les- ti- al. Com o
+w: sim con- tem- pla- rei a for- mo- su- ra do meu Cri- a- dor. E- le
+[V:C] E2 E E2 E | E3 !breath!y/ E E F | E F D D2 F | E3 z G F |
+[V:T] G,2 G, B,2 A, | G,3 !breath!y/ B, B, A, | G, F, A, F, A, A, | B,3 z B, B, |
+[V:B] E,2 E, A,,2 A,, | E,3 !breath!y/ E, E, E, | B,,2 B,, B,,2 D, | E,3 z E, D, |
+%
+[V:S] G2 G G2 G | G3 !breath!y/ e e e | d2 d c2 c | B3 z G A |
+w: nhor é o meu Deus, na- da a- qui re- ce- a- rei; Pa- ra
+w: co- ra- ção em paz, sir- vo ao san- to Cri- a- dor; Pe- que-
+w: me es- con- de- rá quan- do vi- er a ten- ta- ção; Pro- te-
+[V:C] E2 E F2 F | E3 !breath!y/ G E C | F2 F E2 E | D3 z E F |
+[V:T] B,2 B, =B,2 B, | C3 !breath!y/ C G, C | B,2 B, =A,2 A, | B,3 z B, A, |
+[V:B] E,2 E, D,2 D, | C,3 !breath!y/ C, C, E, | F,2 F, F,,2 F,, | B,,3 z E, E, |
+%
+[V:S] B2 B d2 c | B3 !breath!y/ G G A | B d c A c B | G3- HG |]
+w: sem- pre sen- ti- rei a pro- vi- dên- cia do meu gran- de Rei. _
+w: ni- no~e fra- co sou, mas meu Re- fú- gio é Deus meu Se- nhor. _
+w: gi- do es- ta- rei sem- pre de- bai- xo do Seu pa- vi- lhão. _
+[V:C] E2 E E2 E | E3 !breath!y/ E E F | E F D D2 F | E3- E |]
+[V:T] G,2 G, B,2 A, | G,3 !breath!y/ B, B, A, | G, F, A, F, A, A, | B,3- B, |]
+[V:B] E,2 E, A,,2 A,, | E,3 !breath!y/ E, E, E, | B,,2 B,, B,,2 D, | E,3- !invertedfermata!E, |]`
   },
   28: {
     title: "28. Para o céu marchemos",
@@ -791,7 +1910,55 @@ Para_a_eterna glória, a celeste Sião.
 Pela fé, podemos todo_o mal vencer;
 Cristo fortalece nosso coração;
 No_eternal repouso nos dará galardão.
-    `
+    `,
+    abc: `X: 28
+T: 28. Para o céu marchemos
+C: John Robson Sweney
+Q: 1/4=78
+M: 4/4
+L: 1/8
+%%staves (S C) (T B)
+V:S  clef=treble
+V:C  clef=treble
+V:T  clef=bass
+V:B  clef=bass
+K: C
+%
+[V:S] G G G G A2 G2 | c E F E D4 !breath!y/ | F F F F B2 A2 | A G
+w: Pa- ra~o céu mar- che- mos, fir- mes, sem te- mer, Na- da nes- ta mar- cha po- de
+w: Pa- ra~o céu mar- che- mos, chei- os de a- mor, Do a- mor de Cris- to, nos- so
+w: Pa- ra~o céu mar- che- mos, sem es- mo- re- cer, Pe- la fé, po- de- mos to- do~o
+[V:C] E E E E F2 E2 | E C D C B,4 !breath!y/ | D D D D F2 F2 | F E
+[V:T] C C C C C2 C2 | G, G, G, G, G,4 !breath!y/ | B, B, B, B, D2 B,2 | C C
+[V:B] C, C, C, C, C,2 C,2 | C, C, B,, C, G,,4 !breath!y/ | G, G, G, G, G,2 G,2 | C, C,
+%
+[V:S] ^F G E4 !breath!y/ | c c c B B2 A2 | d d d c B4 !breath!y/ | c E F G
+w: nos de- ter; Com va- lor mar- che- mos, quem im- pe- di- rá? Cris- to, nos- sa
+w: Con- du- tor; Com va- lor an- de- mos, sem- pre~em u- ni- ão, Pa- ra~a~e- ter- na
+w: mal ven- cer; Cris- to for- ta- le- ce nos- so co- ra- ção; No~e- ter- nal re-
+[V:C] ^D E C4 !breath!y/ | E E E G G2 F2 | ^F F F A (G2 =F2 !breath!y/ | E) C C C
+[V:T] A, G, G,4 !breath!y/ | G, G, G, C C2 C2 | D A, A, D D4 !breath!y/ | C G, A, E,
+[V:B] C, C, C,4 !breath!y/ | C, C, C, E, F,2 F,2 | D, D, D, ^F, G,4 !breath!y/ | C, C, C, C,
+%
+[V:S] B A d c | B2 A B c3 !breath!y/ || [P:Coro] G | G E G c G3 G | A F
+w: For- ça, Seu po- der nos da- rá.
+w: gló- ria, a ce- les- te Si- ão. Mar- che- mos pa- ra~o céu, mo- ra- da
+w: pou- so nos da- rá ga- lar- dão.
+[V:C] C C D D | D2 F2 E3 !breath!y/ || E | E C E E E3 E | F C
+[V:T] F, F, A, A, | G,2 G,2 G,3 !breath!y/ || C | C G, C G, C3 C | C A,
+[V:B] F, F, ^F, F, | G,2 G,,2 C,3 !breath!y/ || C, | C, C, C, C, C,3 C, | F, F,
+%
+[V:S] A d A3 !breath!y/ A | B B B c d B A B | c2 c2 G3 !breath!y/ G | G E
+w: do Se- nhor, O- lhan- do bem a- ten- tos pa- ra~o Re- den- tor; Mar- che- mos
+[V:C] F F F3 !breath!y/ F | F F F E F F F F | E2 E2 E3 !breath!y/ E | E C
+[V:T] C A, C3 !breath!y/ D | D D D C B, D C D | C2 G,2 C3 !breath!y/ C | C G,
+[V:B] F, F, F,3 !breath!y/ F, | G, G, G, G, G, G, G, G, | C,2 C,2 C,3 !breath!y/ C, | C, C,
+%
+[V:S] G c G3 G | A F A d A4 !breath!y/ | B B A B c G e c | d2 B2 c4 |]
+w: com va- lor à pá- tria ce- les- tial; Lá des- fru- ta- re- mos vi- da e- ter- nal.
+[V:C] E E E3 E | F C F F F4 !breath!y/ | F F F F E E G E | D2 F2 E4 |]
+[V:T] C G, C3 C | C A, C A, (C2 D2) y/ | D D C D C C C G, | A,2 G,2 G,4 |]
+[V:B] C, C, C,3 C, | F, F, F, F, F,4 y/ | G, G, G, G, C, C, C, C, | F,2 G,2 C,4 |]`
   },
   29: {
     title: "29. Senhor Jesus, Tu és o meu Rochedo",
@@ -815,7 +1982,61 @@ E Te glorificarei, ó meu Senhor.
 Meu Refúgio, meu Escudo_e Defensor;
 Ao coração dá firme confiança
 Para sempre ser fiel e vencedor.
-    `
+    `,
+    abc: `X: 29
+T: 29. Senhor Jesus, Tu és o meu Rochedo
+C: Peter Philip Bilhorn
+Q: 1/4=80
+M: 4/4
+L: 1/8
+%%staves (S C) (T B)
+V:S  clef=treble
+V:C  clef=treble
+V:T  clef=bass
+V:B  clef=bass
+K: Ab
+%
+[V:S] E | E3/2 A/ A3/2 B/ c3/2 A/ d3/2 B/ | c4 A2 !breath!y/ A3/2 G/ | F3/2 F/
+w: Se- nhor Je- sus, Tu és o meu Ro- che- do, Só em Ti de-
+w: Se- nhor Je- sus, a Tu- a mão po- ten- te Me fa- rá ven-
+w: Se- nhor Je- sus, és mi- nha Es- pe- ran- ça, Meu Re- fú- gio,
+[V:C] C | C3/2 C/ C3/2 D/ E3/2 C/ F3/2 D/ | E4 C2 !breath!y/ E3/2 E/ | D3/2 D/
+[V:T] A, | A,3/2 E,/ E,3/2 G,/ A,3/2 E,/ F,3/2 G,/ | A,4 E,2 !breath!y/ A,3/2 A,/ | A,3/2 A,/
+[V:B] A,, | A,,3/2 A,,/ A,,3/2 A,,/ A,,3/2 A,,/ A,,3/2 A,,/ | A,,4 A,,2 !breath!y/ C,3/2 C,/ | D,3/2 D,/
+%
+[V:S] F3/2 F/ B3/2 B/ B3/2 c/ | B6 z E | E3/2 A/ A3/2 B/ c3/2 A/
+w: se- jo sem- pre con- fi- ar; De- fen- de- me de to- do~o
+w: cer o mun- do~en- ga- na- dor; Es- te- ja Tu- a for- ça~em
+w: meu Es- cu- do~e De- fen- sor, Ao co- ra- ção dá fir- me
+[V:C] D3/2 E/ =D3/2 D/ D3/2 D/ | E6 z D | C3/2 C/ C3/2 D/ E3/2 C/
+[V:T] A,3/2 =A,/ B,3/2 F,/ F,3/2 _A,/ | G,6 z G, | A,3/2 E,/ E,3/2 G,/ A,3/2 E,/
+[V:B] D,3/2 C,/ B,,3/2 B,,/ B,,3/2 B,,/ | E,6 z E, | A,,3/2 A,,/ A,,3/2 A,,/ A,,3/2 A,,/
+%
+[V:S] d3/2 B/ | c4 A2 !breath!y/ A3/2 F/ | E3/2 c/ c3/2 c/ B3/2 F/ G3/2 B/ | A6 !breath!y/ ||
+w: mal e me- do, Pois so- men- te Tu me po- des a- ju- dar.
+w: mim pre- sen- te E Te glo- ri- fi- ca- rei, ó meu Se- nhor.
+w: con- fi- an- ça Pa- ra sem- pre ser fi- el e ven- ce- dor.
+[V:C] F3/2 D/ | E4 C2 !breath!y/ E3/2 D/ | C3/2 E/ E3/2 E/ D3/2 D/ D3/2 D/ | C6 !breath!y/ ||
+[V:T] F,3/2 G,/ | A,4 E,2 !breath!y/ A,3/2 A,/ | A,3/2 A,/ A,3/2 A,/ G,3/2 G,/ B,3/2 G,/ | A,6 !breath!y/ ||
+[V:B] A,,3/2 A,,/ | A,,4 A,,2 !breath!y/ C,3/2 D,/ | E,3/2 E,/ E,3/2 E,/ E,3/2 E,/ E,3/2 E,/ | A,,6 !breath!y/ ||
+%
+[V:S] [P:Coro] A3/2 A/ | G4 d2 d3/2 G/ | A4 c2 !breath!y/
+w: Ó Se- nhor, vem con- du- zir- me
+[V:C] C3/2 C/ | D3/2 D/ D3/2 D/ E2 E3/2 D/ | C3/2 C/ C3/2 C/ E2 !breath!y/
+[V:T] E,3/2 E,/ | E,3/2 E,/ E,3/2 E,/ G,2 G,3/2 E,/ | E,3/2 E,/ E,3/2 E,/ A,2 !breath!y/
+[V:B] A,,3/2 A,,/ | B,,3/2 B,,/ B,,3/2 B,,/ E,2 E,3/2 E,/ | A,,3/2 A,,/ A,,3/2 A,,/ A,,2 !breath!y/
+%
+[V:S] c3/2 c/ | B3/2 F/ F3/2 F/ G3/2 A/ B3/2 c/ | B6 !breath!y/ c3/2 d/ | e4 A2
+w: Pe- lo~Es- pí- ri- to à pá- tria e- ter- nal; Da ver- da- de
+[V:C] E3/2 E/ | =D3/2 D/ D3/2 D/ E3/2 D/ D3/2 D/ | E6 !breath!y/ E3/2 E/ | E3/2 E/ E3/2 E/ C2
+[V:T] A,3/2 A,/ | F,3/2 B,/ B,3/2 B,/ B,3/2 B,/ A,3/2 A,/ | G,6 !breath!y/ A,3/2 B,/ | C3/2 C/ C3/2 C/ A,2
+[V:B] A,,3/2 A,,/ | B,,3/2 B,,/ B,,3/2 B,,/ B,,3/2 B,,/ B,,3/2 B,,/ | E,6 !breath!y/ E,3/2 G,/ | A,3/2 A,/ A,3/2 A,/ A,2
+%
+[V:S] A3/2 G/ | F4 Hd2 !breath!y/ G3/2 F/ | E3/2 c/ c3/2 c/ B3/2 F/ G3/2 B/ | A6 z |]
+w: vem cin- gir- me E de to- da~a ar- ma- du- ra ce- les- tial.
+[V:C] E3/2 E/ | D3/2 D/ D3/2 E/ F2 !breath!y/ E3/2 D/ | C3/2 E/ E3/2 E/ D3/2 D/ D3/2 D/ | C6 z |]
+[V:T] A,3/2 A,/ | A,3/2 A,/ A,3/2 =A,/ B,2 !breath!y/ B,3/2 _A,/ | A,3/2 A,/ A,3/2 A,/ G,3/2 G,/ B,3/2 G,/ | A,6 z |]
+[V:B] C,3/2 C,/ | D,3/2 D,/ D,3/2 C,/ !invertedfermata!B,,2 !breath!y/ C,3/2 D,/ | E,3/2 E,/ E,3/2 E,/ E,3/2 E,/ E,3/2 E,/ | [E,6A,,6] z |]`
   },
   30: {
     title: "30. Confiarei sempre no Senhor",
@@ -831,7 +2052,46 @@ Mesmo estando_em angústia, n'Ele eu confiarei.
 
 3. Nas minhas provas, confiarei em Cristo, Libertador;
 N'Ele eu tenho firmeza, pois é fiel Protetor.
-    `
+    `,
+    abc: `X: 30
+T: 30. Confiarei sempre no Senhor
+Q: 1/8=126
+M: 6/8
+L: 1/8
+%%staves (S C) (T B)
+V:S  clef=treble
+V:C  clef=treble
+V:T  clef=bass
+V:B  clef=bass
+K: F
+%
+[V:S] c =B d c F G | A2 F C3 !breath!y/ | G ^F G A c A | (G3 c3) !breath!y/ |
+w: Con- fi- a- rei sem- pre no Se- nhor, no Seu su- bli- me a- mor; _
+w: Em Je- sus Cris- to eu te- nho fé, só n'E- le es- pe- ra- rei; _
+w: Nas mi- nhas pro- vas, con- fi- a- rei em Cris- to, Li- ber- ta- dor; _
+[V:C] F D =B, C C E | F2 C C3 !breath!y/ | C C C =F F F | E6 !breath!y/ |
+[V:T] A, ^G, G, A, A, _B, | C2 A, A,3 !breath!y/ | B, B, B, C A, C | (C3 G,3) !breath!y/ |
+[V:B] F, F, F, F, F, F, | F,3 F,3 !breath!y/ | E, E, E, F, F, F, | C,6 !breath!y/ |
+%
+[V:S] c =B d c F G | A3 A3 !breath!y/ | G A c =B d G | c6 !breath!y/ |
+w: Nun- ca se- rei con- fun- di- do na a- fli- ção ou na dor.
+w: Mes- mo es- tan- do~em an- gús- tia, n'E- le eu con- fi- a- rei.
+w: N'E- le eu te- nho fir- me- za, pois é fi- el Pro- te- tor.
+[V:C] F D =B, C C E | F3 F3 !breath!y/ | G F F F F F | E6 !breath!y/ |
+[V:T] A, ^G, G, A, A, _B, | C3 C3 !breath!y/ | C C D D =B, G, | G,6 !breath!y/ |
+[V:B] F, F, F, F, F, F, | F,3 F,3 !breath!y/ | E, F, D, G, G, =B,, | C,6 !breath!y/ |
+%
+[V:S] [P:Coro] B G A B d c | (c2 A) c3 !breath!y/ | B G A B d c | (c3 A3) !breath!y/ |
+w: Cris- to é bom e cle- men- _ te, bál- sa- mo a to- da dor; _
+[V:C] E E F E E G | F3 F3 !breath!y/ | E E F E E G | F6 !breath!y/ |
+[V:T] G, B, A, G, B, B, | (A,2 C) A,3 !breath!y/ | G, B, A, G, B, B, | (A,3 C3) !breath!y/ |
+[V:B] C, C, C, C, C, E, | F,3 F,3 !breath!y/ | C, C, C, C, C, E, | F,6 !breath!y/ |
+%
+[V:S] c =B d c F G | A3 A3 !breath!y/ | c3 B2 G | HF6 |]
+w: Paz di- vi- nal e~ex- ce- len- te vem do Se- nhor.
+[V:C] F D =B, C C E | F3 F3 !breath!y/ | E G F E2 E | C2 D !invertedfermata!C3 |]
+[V:T] A, ^G, G, A, A, _B, | C3 C3 !breath!y/ | C B, A, G,2 B, | A,2 B, HA,3 |]
+[V:B] F, F, F, F, F, F, | F,3 F,3 !breath!y/ | C, C, C, C,2 C, | !invertedfermata!F,,6 |]`
   },
   31: {
     title: "31. Forte Rocha",
@@ -859,7 +2119,67 @@ Que não pode ser abalada.
 O mal virá tentar a fim de despojar os resgatados,
 Mas teremos vitória,
 Pois é nosso_o reino e_a glória.
-    `
+    `,
+    abc: `X: 31
+T: 31. Forte Rocha
+C: Martin Luther
+Q: 1/2=73
+M: 2/2
+L: 1/8
+%%staves (S C) (T B)
+V:S  clef=treble
+V:C  clef=treble
+V:T  clef=bass
+V:B  clef=bass
+K: D
+%
+[V:S] d4 d4 | d4 A2 B2 | c4 d2 c2 | B8 | A8 !breath!y/ | d4 c4 |
+w: For- te Ro- cha é Deus Sem- pi- ter- no; Nos- sa
+w: Es- ta- rá pa- ra sem- pre per- di- do Quem em
+w: A Pa- la- vra, que é nos- sa Vi- da, De- ve
+[V:C] F4 D4 | F4 E4 | A4 D4 | (E4 D4) | C8 !breath!y/ | F4 F4 |
+[V:T] A,4 A,4 | A,4 E4 | C4 B,2 F,2 | ^G,8 | A,8 !breath!y/ | F,4 A,4 |
+[V:B] D,4 F,4 | D,4 C,4 | F,4 B,,4 | E,8 | A,,8 !breath!y/ | B,,4 F,4 |
+%
+[V:S] B4 A4 | B4 G2 F2 | E8 | D8 !breath!y/ | d4 d4 | d4 A2 B2 |
+w: fé só n'E- le se fun- da; Seu a- mor ce- les-
+w: si so- men- te con- fi- a, Mas se- rá lá do
+w: ser por nós e- xal- ta- da; É, tam- bém, nos- sa
+[V:C] D4 D4 | D4 E2 D2 | (D4 C4) | D8 !breath!y/ | F4 D4 | F4 E4 |
+[V:T] G,4 F,4 | F,4 G,4 | (A,6 G,2) | F,8 !breath!y/ | A,4 A,4 | A,4 E4 |
+[V:B] G,4 D,4 | B,,4 E,4 | A,,8 | D,8 !breath!y/ | D,4 F,4 | D,4 C,4 |
+%
+[V:S] c4 d2 c2 | B8 | A8 !breath!y/ | d4 c4 | B4 A4 | B4 G2 F2 |
+w: tial e pa- ter- no, Na tri- bu- la- ção nos cir-
+w: céu so- cor- ri- do, Cren- do em Je- sus, nos- so
+w: fir- me Gua- ri- da Que não po- de ser a- ba-
+[V:C] A4 D4 | (E4 D4) | C8 !breath!y/ | F4 F4 | D4 D4 | D4 E2 D2 |
+[V:T] C4 B,2 F,2 | ^G,8 | A,8 !breath!y/ | F,4 A,4 | G,4 F,4 | F,4 G,4 |
+[V:B] F,4 B,,4 | E,8 | A,,8 !breath!y/ | B,,4 F,4 | G,4 D,4 | B,,4 E,4 |
+%
+[V:S] E8 | D4 !breath!y/ D4 | A4 A4 | (B2 A2) ^G4 | A4 !breath!y/ D4 | A4 A4 |
+w: cun- da. Do~as- tu- to ten- _ ta- dor nos li- vra~o
+w: Gui- a. O Fi- lho do _ bom Deus é De- fen-
+w: la- da. O mal vi- rá _ ten- tar a fim de
+[V:C] (D4 C4) | D4 !breath!y/ D4 | F4 E4 | (F2 E2) (E2 D2) | C4 !breath!y/ D4 | E4 F4 |
+[V:T] (A,6 G,2) | F,4 !breath!y/ A,4 | A,4 A,4 | (D2 C2) B,4 | A,4 !breath!y/ F,4 | A,4 A,4 |
+[V:B] A,,8 | D,4 !breath!y/ F,4 | D,4 C,4 | (B,,2 C,2) E,4 | A,,4 !breath!y/ B,,4 | C,4 D,4 |
+%
+[V:S] B4 c4 | d4 c4 | d4 c4 | B8 | A8 !breath!y/ | B4 B4 | A4 B2 A2 |
+w: Cri- a- dor e nos pro- te- ge; Na- da nós te- me-
+w: sor dos Seus, é Rei da gló- ria; D'E- le vir- tu- de
+w: des- po- jar os res- ga- ta- dos, Mas te- re- mos vi-
+[V:C] D4 E4 | F4 F4 | F4 F4 | F4 (E2 D2) | C8 !breath!y/ | D4 G4 | F4 F4 |
+[V:T] G,4 G,4 | F,4 C4 | B,4 ^A,4 | B,4 ^G,4 | A,8 !breath!y/ | D4 D4 | (D2 =C2) B,4 |
+[V:B] G,4 E,4 | B,,4 ^A,,4 | B,,4 C,4 | D,4 E,4 | A,,8 !breath!y/ | G,,4 B,,4 | D,4 ^D,4 |
+%
+[V:S] G8 | F8 !breath!y/ | d4 c4 | B4 A4 | B4 G2 F2 | E8 | HD8 |]
+w: re- mos, Pois o In- ven- cí- vel nós te- mos.
+w: te- mos, E vi- tó- ria al- can- ça- re- mos.
+w: tó- ria, Pois é nos- so~o rei- no e~a gló- ria.
+[V:C] E8 | C8 !breath!y/ | D4 F4 | D4 D4 | D4 E2 D2 | (D4 C4) | !invertedfermata!A,8 |]
+[V:T] B,8 | ^A,8 !breath!y/ | F,4 =A,4 | G,4 F,4 | F,4 G,4 | (A,6 G,2) | HF,8 |]
+[V:B] E,8 | F,8 !breath!y/ | B,,4 F,4 | G,4 D,4 | B,,4 E,4 | A,,8 | !invertedfermata![D,8D,,8] |]`
   },
   32: {
     title: "32. Eu me escondo em Ti, Senhor",
@@ -878,7 +2198,43 @@ Cuidas de mim com zelo divinal.
 Quando está sem paz meu coração,
 Clamo a Ti, meu Redentor amado;
 De Ti espero a libertação.
-    `
+    `,
+    abc: `X: 32
+T: 32. Eu me escondo em Ti, Senhor
+C: Hubert Platt Main
+Q: 1/4=68
+M: 2/4
+L: 1/8
+%%staves (S C) (T B)
+V:S  clef=treble
+V:C  clef=treble
+V:T  clef=bass
+V:B  clef=bass
+K: Ab
+%
+[V:S] E2 =D E | F3 E | E c B A | A2 G2 !breath!y/ | B2 G A |
+w: Eu me es- con- do~em Ti, Se- nhor e- ter- no, Em Ti me~a-
+w: Bus- co de Ti a pro- te- ção ce- les- te Quan- do es-
+w: Quan- do a- qui es- tou a- tri- bu- la- do, Quan- do es-
+[V:C] C2 =B, C | D3 C | C E E E | E2 E2 !breath!y/ | E2 E E |
+[V:T] A,2 F, E, | D,3 E, | A, A, G, A, | C2 B,2 !breath!y/ | G,2 B, C |
+[V:B] A,,2 A,, A,, | A,,3 A,, | A,, A,, B,, C, | E,2 E,2 !breath!y/ | E,2 E, E, |
+%
+[V:S] B2 c2 | E E G3/2 F/ | E4 !breath!y/ | E2 =D E | F3 E |
+w: bri- go, ó meu Sal- va- dor; Sin- to em mim o
+w: tou cer- ca- do pe- lo mal, Pois Tu, Je- sus, és
+w: tá sem paz meu co- ra- ção, Cla- mo a Ti, meu
+[V:C] E2 E2 | E E =D3/2 D/ | (E2 _D2 !breath!y/ | C2) =B, C | D3 C |
+[V:T] G,2 A,2 | G, G, B,3/2 A,/ | G,4 !breath!y/ | A,2 F, E, | D,3 E, |
+[V:B] E,2 A,,2 | B,, B,, B,,3/2 B,,/ | E,4 !breath!y/ | A,,2 A,, A,, | A,,3 A,, |
+%
+[V:S] A c e d | c2 B2 !breath!y/ | e2 d c | F2 B2 | A G c3/2 B/ | HA4 |]
+w: Teu a- mor su- per- no; Vi- vo se- gu- ro; és meu De- fen- sor.
+w: meu a- ma- do Mes- tre; Cui- das de mim com ze- lo di- vi- nal.
+w: Re- den- tor a- ma- do; De Ti es- pe- ro a li- ber- ta- ção.
+[V:C] E E E F | E2 E2 !breath!y/ | E2 E E | D2 F2 | E E G3/2 G/ | E4 |]
+[V:T] E, A, A, A, | A,2 G,2 !breath!y/ | A,2 G, A, | A,2 D2 | C B, E3/2 D/ | C4 |]
+[V:B] C, A,, C, D, | E,2 E,2 !breath!y/ | C,2 B,, A,, | D,2 B,,2 | E, E, E,3/2 E,/ | !invertedfermata!A,,4 |]`
   },
   33: {
     title: "33. Jesus é o nosso Guia",
@@ -899,7 +2255,66 @@ Ele nos ilumina com Sua_eterna luz;
 É ele Quem nos envia virtude, graça_e poder,
 E, neste mundo de trevas, nos fará resplandecer;
 Findando a jornada, Sua face_iremos ver.
-    `
+    `,
+    abc: `X: 33
+T: 33. Jesus é o nosso Guia
+C: Charles Hutchinson Gabriel
+Q: 1/8=128
+M: 6/8
+L: 1/8
+%%staves (S C) (T B)
+V:S  clef=treble
+V:C  clef=treble
+V:T  clef=bass
+V:B  clef=bass
+K: C
+%
+[V:S] G A G E2 C | D E2- E3 !breath!y/ | F G A c2 c | G6 !breath!y/ |
+w: Quem po- de con- so- lar- nos _ nes- te pe- re- gri- nar?
+w: Por um ca- mi- nho pla- no _ nos gui- a- rá Je- sus,
+[V:C] C3 C2 G, | B, C2- C3 !breath!y/ | C3 C2 C | C2 D E3 !breath!y/ |
+[V:T] E, F, E, G,2 E, | F, G,2 G, A, _B, y/ | A, G, F, F,2 F, | E,2 F, G,3 !breath!y/ |
+[V:B] C,3 C,3 | G,, C,2 C, A,, G,, y/ | F,,3 A,,2 A,, | C,6 !breath!y/ |
+%
+[V:S] G F E A2 E | G F2- F3 !breath!y/ | F E D G2 G | E3- E2 !breath!y/
+w: Quem po- de con- du- zir- nos _ ao nos- so~e- ter- no lar? _
+w: E- le nos i- lu- mi- na _ com Su- a~e- ter- na luz; _
+[V:C] E D ^C E3 | D3- D3 !breath!y/ | D3 D3 | C3- C2 !breath!y/
+[V:T] A,2 G, G,3 | A,3 (_A,3 y/ | G,3) B,3 | G,3- G,2 !breath!y/
+[V:B] A,,3 ^C,3 | D,3 (C,3 y/ | B,,3) G,,3 | C,3- C,2 !breath!y/
+%
+[V:S] G | c2 B d c E | G G2- G2 !breath!y/ G | c2 B d c G | A3- A2 !breath!y/
+w: Quem po- de dar- nos mais for- ças? _ Quem po- de nos so- cor- rer? _
+w: É E- le Quem nos en- vi- a _ vir- tu- de, gra- ça~e po- der, _
+[V:C] E | E2 D F E C | E2 E F2 !breath!y/ D | C2 D F E E | F2 G F2 !breath!y/
+[V:T] C | G,3 G,3 | G,2 ^A, B,2 !breath!y/ B, | G,3 C3 | C2 ^C D2 !breath!y/
+[V:B] C, | C,3 C,3 | C,2 ^C, D,2 !breath!y/ F, | E,3 C,3 | F,2 E, D,2 !breath!y/
+%
+[V:S] A | B2 B B A B | c G2- G2 !breath!y/ E/ E/ | G2 A G2 A | G3- G2 !breath!y/
+w: A- que- le que, por pie- da- de, _ foi na cruz, por nós, mor- rer; _
+w: E, nes- te mun- do de tre- vas, _ nos fa- rá res- plan- de- cer; _
+[V:C] F | G3 D3 | C2 C E2 !breath!y/ E/ E/ | F3 F3 | E C D E2 !breath!y/
+[V:T] D | D3 G,3 | G,2 C (^A,3 y/ | B,3) B,3 | C E, F, G,2 !breath!y/
+[V:B] D, | G,3 F,3 | E,3 (^C,3 y/ | D,3) G,,3 | C,3- C,2 !breath!y/
+%
+[V:S] G | c2 c c2 c | c C2- C2 !breath!y/ C/ C/ | G2 E E2 D | C3- C2 !breath!y/ ||
+w: Je- sus que, so- bre tu- do, _ re- ce- beu de Deus po- der. _
+w: Fin- dan- do a jor- na- da, _ Su- a fa- ce~i- re- mos ver. _
+[V:C] E | E3 E3 | C C2- C2 !breath!y/ C/ C/ | C2 C B,2 B, | G,2 A, G,2 !breath!y/ ||
+[V:T] C | G,3 G,3 | F,3 (F,3 y/ | E,2) G, G,2 F, | E,2 F, E,2 !breath!y/ ||
+[V:B] C, | _B,,3 B,,3 | A,,3 (_A,,3 y/ | G,,3) G,,3 | C,3- C,2 !breath!y/ ||
+%
+[V:S] [P:Coro] G | G2 B d2 G | G c2- c2 !breath!y/ G | G2 B d2 G | e3- e2 !breath!y/
+w: Je- sus é~o nos- so Gui- a, _ Per- fei- to e fi- el; _
+[V:C] E | D2 G F2 F | E2 F E2 !breath!y/ E | D2 G F2 F | G2 F E2 !breath!y/
+[V:T] C | B,2 D B,2 B, | C2 A, G,2 !breath!y/ C | B,2 D B,2 B, | C2 A, G,2 !breath!y/
+[V:B] C, | G,2 G, G,2 G, | C,2 C, C,2 !breath!y/ C, | D,2 D, G,,2 G, | C,2 C, C,2 !breath!y/
+%
+[V:S] c/ c/ | c2 c c2 c | c C2- C2 !breath!y/ C/ C/ | G2 E E2 D | HC6 |]
+w: Es- pe- re- mos noi- te~e di- a _ Só em Cris- to,~o~E- ma- nu- el.
+[V:C] E/ E/ | E2 E E2 E | C C2- C2 !breath!y/ C/ C/ | C2 C B,2 B, | G,2 A, !invertedfermata!G,3 |]
+[V:T] G,/ G,/ | G,2 G, G,2 G, | F,3- F,2 !breath!y/ F,/ F,/ | E,2 G, G,2 F, | E,2 F, HE,3 |]
+[V:B] C,/ C,/ | _B,,2 B,, B,,2 B,, | A,,3- _A,,2 !breath!y/ A,,/ A,,/ | G,,2 G,, G,,2 G,, | !invertedfermata![C,6C,,6] |]`
   },
   34: {
     title: "34. O Mestre que desceu dos céus",
@@ -923,7 +2338,37 @@ Salvou a todos nós.
 Que Deus quer conceder;
 Por nós, Jesus, o Salvador,
 Irá interceder.
-    `
+    `,
+    abc: `X: 34
+T: 34. O Mestre que desceu dos céus
+C: William Vincent Wallace
+Q: 1/4=58
+M: 3/4
+L: 1/8
+%%staves (S C) (T B)
+V:S  clef=treble
+V:C  clef=treble
+V:T  clef=bass
+V:B  clef=bass
+K: Eb
+%
+[V:S] G2 | G3 G A G | G3/2 F/ F3 !breath!y/ F | B3 F G A | G4 !breath!y/
+w: O Mes- tre que des- ceu dos céus, Je- sus, o Re- den- tor,
+w: Cur- va- do, lhes la- vou os pés E~as- sim Se hu- mi- lhou;
+w: "A- mai- vos", dis- se~o Re- den- tor Que te- ve mor- te~a- troz;
+w: Bus- que- mos o su- bli- me~a- mor Que Deus quer con- ce- der;
+[V:C] E2 | E3 E E E | E3/2 E/ E3 !breath!y/ E | D3 D D D | E4 !breath!y/
+[V:T] B,2 | B,3 =B, C _B, | =A,3/2 A,/ A,3 !breath!y/ A, | A,3 A, B, B, | B,4 !breath!y/
+[V:B] E,2 | E,3 E, E, E, | C,3/2 C,/ C,3 !breath!y/ C, | B,,3 B,, B,, B,, | E,4 !breath!y/
+%
+[V:S] B2 | B3 B e d | d3/2 c/ c3 !breath!y/ c | B3 E G F | E4 |]
+w: Dei- xou e- xem- plo~aos san- tos Seus, E- xem- plo de a- mor:
+w: Com es- sa o- bra que~E- le fez, O~a- mor nos en- si- nou.
+w: Je- sus, por Seu di- vi- no~a- mor, Sal- vou a to- dos nós.
+w: Por nós, Je- sus, o Sal- va- dor, I- rá in- ter- ce- der.
+[V:C] D2 | E3 E E F | F3/2 E/ E3 !breath!y/ E | E3 E D D | B,4 |]
+[V:T] A,2 | B,3 B, B, =B, | =B,3/2 C/ C3 !breath!y/ F, | G,3 G, B, A, | G,4 |]
+[V:B] F,2 | G,3 G, G, G, | A,3/2 A,/ A,3 !breath!y/ A,, | B,,3 B,, B,, B,, | E,4 |]`
   },
   35: {
     title: "35. Eis que multidão mui grande",
@@ -942,7 +2387,59 @@ Ações de graças davam, em santa adoração.
 Mostraram valor com Cristo, o Senhor, na grande tribulação.
 Às fontes das águas vivas, Jesus guia os seus destinos;
 Com grande regozijo, no céu resplandecerão.
-    `
+    `,
+    abc: `X: 35
+T: 35. Eis que multidão mui grande
+C: Thoro Harris
+Q: 1/8=118
+M: 6/8
+L: 1/8
+%%staves (S C) (T B)
+V:S  clef=treble
+V:C  clef=treble
+V:T  clef=bass
+V:B  clef=bass
+K: Eb
+%
+[V:S] G | G3/2 F/ E B2 c | G3 G2 !breath!y/ G | G3/2 F/ E B2 c |
+w: Eis que mul- ti- dão mui gran- de, de to- das na- ções e
+w: Di- zi- am, pe- ran- te~o tro- no de Deus e do Seu Cor-
+w: Com an- jos, na~e- ter- na gló- ria, a- le- gres, can- ta- vam
+[V:C] E | E3/2 D/ B, E2 E | E3 E2 !breath!y/ E | E3/2 D/ B, E2 E |
+[V:T] B, | B,3/2 A,/ G, G,2 A, | B,3 B,2 !breath!y/ B, | B,3/2 A,/ G, B,2 B, |
+[V:B] E, | E,3 E,3 | z B,, C, D, C, !breath!y/ B,, | E,3 G,2 _G, |
+%
+[V:S] A3 A2 !breath!y/ A | A3/2 G/ F A2 A | A3/2 G/ F A2 !breath!y/ A |
+w: tri- bos, Foi vis- ta nos céus e da- va lou- vor pe-
+w: dei- ro, Que~a Deus, o Se- nhor, fi- el Cri- a- dor, per-
+w: hi- nos; Mos- tra- ram va- lor com Cris- to,~o Se- nhor, na
+[V:C] D3 D2 !breath!y/ D | D3/2 E/ D D2 F | D3/2 E/ D D2 !breath!y/ F |
+[V:T] B,3 F,2 !breath!y/ F, | F,3/2 G,/ A, B,2 B, | F,3/2 G,/ A, B,2 !breath!y/ B, |
+[V:B] F,3 B,,2 !breath!y/ B,, | B,,3 F,3/2 E,/ D, | B,,3 F,3/2 E,/ !breath!y/ D, |
+%
+[V:S] A3/2 G/ F B2 c | G3- G2 !breath!y/ G | G3/2 F/ E B2 c |
+w: ran- te o Sal- va- dor. _ Tra- ja- vam ves- ti- dos
+w: ten- ce a sal- va- ção. _ Pros- tra- dos, com re- ve-
+w: gran- de tri- bu- la- ção. _ Às fon- tes das á- guas
+[V:C] D3/2 E/ D D2 D | E3- E2 !breath!y/ E | E3/2 D/ B, E2 E |
+[V:T] F,3/2 G,/ A, A,2 A, | B, G, C B,2 !breath!y/ B, | B,3/2 A,/ G, G,2 A, |
+[V:B] B,,3 F,2 B,, | E,3- E, G, !breath!y/ F, | E,3 E,3 |
+%
+[V:S] G3 G2 !breath!y/ G | G3/2 F/ E e2 d | c3 c2 !breath!y/ c |
+w: bran- cos, la- va- dos por Je- sus Cris- to; Nas
+w: rên- cia, hon- ra- vam ao Ver- da- dei- ro; A-
+w: vi- vas, Je- sus gui- a~os seus des- ti- nos; Com
+[V:C] E3 E2 !breath!y/ E | E3/2 D/ B, G2 G | E3 =E2 !breath!y/ G |
+[V:T] B,3 B,2 !breath!y/ B, | B,3/2 A,/ G, B,2 B, | A,3 G,2 !breath!y/ B, |
+[V:B] z B,, C, D, C, !breath!y/ B,, | E,3 E,3 | A,,3 C,2 !breath!y/ =E, |
+%
+[V:S] c2 c d2 e | e3 B2 !breath!y/ A | G3/2 F/ G A2 D | E3- E2 |]
+w: mãos le- va- vam pal- mas, lou- van- do ao Cri- a- dor. _
+w: ções de gra- ças da- vam, em san- ta a- do- ra- ção. _
+w: gran- de re- go- zi- jo, no céu res- plan- de- ce- rão. _
+[V:C] F2 F ^F2 F | G3 G2 !breath!y/ F | E3/2 D/ E D2 B, | B,3- B,2 |]
+[V:T] A,2 A, =A,2 A, | B,3 B,2 !breath!y/ _C | B,3 C B, A, | G,3- G,2 |]
+[V:B] F,2 F, E,2 E, | E,3 E,2 !breath!y/ E, | B,,3 B,,3 | [E,3E,,3]- [E,2E,,2] |]`
   },
   36: {
     title: "36. A fiel proteção",
@@ -966,7 +2463,55 @@ Teu poder, virtuoso me faz.
 Preciosos são os planos Teus;
 De valor em valor quero aqui terminar
 A carreira proposta por Deus.
-    `
+    `,
+    abc: `X: 36
+T: 36. A fiel proteção
+C: Joseph Lincoln Hall
+Q: 1/4=97
+M: 6/4
+L: 1/8
+%%staves (S C) (T B)
+V:S  clef=treble
+V:C  clef=treble
+V:T  clef=bass
+V:B  clef=bass
+K: G
+%
+[V:S] D G | B2 c2 B2 G4 F G | A2 G2 E2 G4 !breath!y/ F E | D2 G2 B2
+w: A fi- el pro- te- ção do Teu man- to de~a- mor Se- gu- ran- ça me
+w: Meu des- ti- no de luz ve- jo~ao lon- ge, Se- nhor, E ja- mais o- lha-
+w: Teu in- ten- to, Se- nhor, vem em mim re- ve- lar; Pre- ci- o- sos são
+[V:C] B, B, | D2 E2 D2 D4 D D | E2 E2 C2 E4 !breath!y/ D C | B,2 B,2 D2
+[V:T] D, D, | G,2 G,2 G,2 B,4 A, G, | C2 C2 G,2 C4 !breath!y/ G, G, | G,2 D,2 G,2
+[V:B] G,, G,, | G,,2 G,,2 G,,2 G,,4 A,, B,, | C,2 C,2 C,2 C,4 !breath!y/ C, C, | G,,2 G,,2 G,,2
+%
+[V:S] B2 A2 E2 | A6- A4 !breath!y/ D G | B2 c2 B2 G4 F G | A2 G2 E2 G4 !breath!y/
+w: traz, bom Je- sus; _ A- bri- ga- do es- tou, te- nho for- ça~e va- lor;
+w: rei pa- ra trás; _ Mi- nha cren- ça em Ti guar- da- rei, Re- den- tor;
+w: os pla- nos Teus; _ De va- lor em va- lor que- ro~a- qui ter- mi- nar
+[V:C] ^C2 D2 E2 | D2 F2 E2 D4 !breath!y/ C B, | D2 E2 D2 D4 D D | E2 E2 C2 E4 !breath!y/
+[V:T] G,2 F,2 G,2 | F,2 A,2 G,2 F,4 !breath!y/ F, G, | G,2 G,2 G,2 B,4 A, G, | C2 C2 G,2 C4 !breath!y/
+[V:B] A,,2 A,,2 ^C,2 | D,6- D,4 !breath!y/ D, D, | G,,2 G,,2 G,,2 G,,4 A,, B,, | C,2 C,2 C,2 C,4 !breath!y/
+%
+[V:S] F E | D2 c2 B2 A2 E2 F2 | G6- G4 !breath!y/ || [P:Coro] d d | d2 c2 B2 A4 B A |
+w: Tri- lha- rei Tu- a sen- da de luz. _
+w: Teu po- der, vir- tu- o- so me faz. _ O Teu man- to de~a- mor sin- to~es-
+w: A car- rei- ra pro- pos- ta por Deus. _
+[V:C] D C | B,2 E2 D2 ^C2 C2 =C2 | B,2 D2 C2 B,4 !breath!y/ || G G | F2 G2 F2 E4 F E |
+[V:T] G, G, | G,2 G,2 G,2 E,2 G,2 A,2 | G,2 F,2 E,2 D,4 !breath!y/ || B, B, | A,2 E2 D2 C4 D C |
+[V:B] C, C, | G,,2 G,,2 G,,2 A,,2 A,,2 D,2 | G,,6- G,,4 !breath!y/ || G, G, | D,2 D,2 D,2 D,4 D, D, |
+%
+[V:S] G2 A2 c2 B4 !breath!y/ B B | B2 A2 G2 E2 F2 G2 | A6- A4 !breath!y/ D G | B2 c2 B2
+w: tar so- bre mim; Mi- nha vi- da Te~en- tre- go, Se- nhor; _ Vi- ve- rei pe- la
+[V:C] D2 D2 G2 G4 !breath!y/ D D | ^C2 D2 C2 C2 D2 C2 | D2 F2 E2 D4 !breath!y/ C B, | D2 E2 D2
+[V:T] B,2 C2 E2 D4 !breath!y/ G, G, | G,2 F,2 E,2 G,2 A,2 E,2 | F,2 A,2 G,2 F,4 !breath!y/ F, G, | G,2 G,2 F,2
+[V:B] G,2 G,2 G,2 G,4 !breath!y/ G,, G,, | A,,2 A,,2 A,,2 A,,2 A,,2 A,,2 | D,6- D,4 !breath!y/ D, D, | G,,2 C,2 D,2
+%
+[V:S] G4 F G | A2 G2 E2 G4 !breath!y/ F E | D2 c2 B2 A2 E2 F2 | G6- G4 |]
+w: fé, pro- te- gi- do as- sim, Na pre- sen- ça de Deus, Cri- a- dor. _
+[V:C] D4 D D | E2 E2 C2 E4 !breath!y/ D C | B,2 C2 D2 E2 ^C2 =C2 | B,2 D2 C2 B,4 |]
+[V:T] B,4 A, G, | C2 C2 G,2 C4 !breath!y/ G, G, | G,2 G,2 G,2 G,2 G,2 A,2 | G,2 F,2 E,2 D,4 |]
+[V:B] G,,4 A,, B,, | C,2 C,2 C,2 C,4 !breath!y/ C, C, | D,2 E,2 D,2 ^C,2 A,,2 D,2 | G,,6- G,,4 |]`
   },
   37: {
     title: "37. Se a nossa vida entregarmos a Jesus",
@@ -997,7 +2542,67 @@ Glória ao nosso Redentor,
 Que do mal nos libertou;
 Sobre a cruz foi morto, mas voltou à vida;
 Do sepulcro triunfou!
-    `
+    `,
+    abc: `X: 37
+T: 37. Se a nossa vida entregarmos a Jesus
+C: Thoro Harris
+Q: 1/4=84
+M: 4/4
+L: 1/8
+%%staves (S C) (T B)
+V:S  clef=treble
+V:C  clef=treble
+V:T  clef=bass
+V:B  clef=bass
+K: D
+%
+[V:S] A3/2 ^G/ A3/2 B/ =G3/2 F/ G3/2 A/ | F3/2 D/ F3/2 G/ A4 !breath!y/ |
+w: Se a nos- sa vi- da en- tre- gar- mos a Je- sus,
+w: Se a nos- sa vi- da en- tre- gar- mos a Je- sus,
+w: Nos- sa vi- da já per- ten- ce ao Se- nhor Je- sus,
+[V:C] F3/2 ^E/ F3/2 F/ =E3/2 ^D/ E3/2 E/ | D3/2 A,/ D3/2 E/ F2 D2 !breath!y/ |
+[V:T] A,3/2 B,/ A,3/2 D/ C3/2 A,/ A,3/2 A,/ | A,3/2 F,/ A,3/2 E/ D2 =C2 y/ |
+[V:B] D,4 A,,2 C,2 | D,2 D,2 D,2 F,2 y/ |
+%
+[V:S] B3/2 d/ c3/2 B/ A2 F2 | E2 B2 E4 !breath!y/ | A3/2 ^G/ A3/2 B/
+w: Mal ne- nhum de- ve- mos nós te- mer; Nun- ca pe- re-
+w: Tu- do po- de- re- mos su- por- tar; N'E- le con- fi-
+w: Pro- cla- me- mos to- dos: d'E- le sou! Ó ir- mãos, de-
+[V:C] D3/2 D/ A3/2 G/ F2 D2 | D2 D2 C2 A,2 y/ | A,3/2 B,/ D3/2 F/
+[V:T] B,3/2 B,/ D3/2 D/ D2 A,2 | ^G,2 E,2 E,2 =G,2 y/ | F,3/2 ^E,/ F,3/2 D/
+[V:B] G,4 D,2 D,2 | E,2 ^G,,2 A,,2 C,2 y/ | D,4
+%
+[V:S] =G3/2 F/ G3/2 A/ | F3/2 D/ F3/2 G/ A4 !breath!y/ | ^G3/2 F/ G3/2 A/ B2 e2 |
+w: ceu quem a Je- sus se en- tre- gou De sin- ce- ro co- ra-
+w: e- mos e~es- pe- re- mos pe- la fé, Pois bem per- to E- le~es-
+w: ve- mos ca- mi- nhar em Seu te- mor, Pois Seu san- gue nos la-
+[V:C] E3/2 ^D/ E3/2 E/ | D3/2 A,/ D3/2 E/ F4 !breath!y/ | E2 E3/2 F/ ^G2 G2 |
+[V:T] C3/2 A,/ A,3/2 A,/ | A,3/2 F,/ A,3/2 C/ D2 =C2 y/ | B,2 B,2 E2 D2 |
+[V:B] A,,2 C,2 | D,2 D,2 D,2 ^D,2 y/ | E,2 E,2 E,2 E,2 |
+%
+[V:S] e6 z2 | d3/2 c/ B3/2 A/ B2 d2 | c6 z2 |
+w: ção; Ce- les- tial a- mor pro- vou
+w: tá; Pe- lo Seu i- men- so~a- mor,
+w: vou; Gló- ria~ao nos- so Re- den- tor,
+[V:C] =G6 z2 | A2 F2 F2 F2 | G3/2 F/ G3/2 A/ G2 z2 |
+[V:T] C6 z2 | D2 D2 B,2 A,2 | A,6 C2 |
+[V:B] A,3/2 A,,/ C,3/2 E,/ A,3/2 G,/ F,3/2 E,/ | F,3/2 E,/ D,3/2 D,/ D,2 D,2 | E,3/2 ^D,/ E,3/2 F,/ E,2 A,2 |
+%
+[V:S] e3/2 A/ ^G3/2 A/ B2 =G2 | F6 z2 | E3/2 ^D/ E3/2 G/ c2 B2 |
+w: Quem sen- tiu, de Deus, per- dão; Jun- tos ca- mi- nhe- mos,
+w: Ao fi- el a- ju- da- rá. Se, nas nos- sas pro- vas,
+w: Que do mal nos li- ber- tou; So- bre~a cruz foi mor- to,
+[V:C] G2 E2 =G2 E2 | D6 z2 | B,2 E2 E4 |
+[V:T] C2 C2 C2 A,2 | A,3/2 F,/ A,3/2 B,/ =C2 D2 | G,3/2 F,/ G,2 G,4 |
+[V:B] A,,2 A,,2 E,2 C,2 | D,6 D,2 | E,2 E,3/2 B,,/ E,4 |
+%
+[V:S] D3/2 C/ D3/2 F/ B2 A2 !breath!y/ | B3/2 e/ c3/2 B/ A2 e2 | d8 |]
+w: fir- mes e cons- tan- tes, Ru- mo~à ce- les- tial Si- ão.
+w: nós O in- vo- car- mos, A vi- tó- ria nos da- rá.
+w: mas vol- tou à vi- da; Do se- pul- cro tri- un- fou!
+[V:C] A,2 D2 D4 !breath!y/ | D2 G2 G2 G2 | F3/2 B/ A3/2 G/ F4 |]
+[V:T] F,3/2 E,/ F,2 F,4 !breath!y/ | G,2 A,2 A,2 C2 | D3/2 A,/ C3/2 B,/ A,4 |]
+[V:B] D,2 D,3/2 A,,/ D,4 !breath!y/ | G,,2 E,3/2 D,/ C,2 A,,2 | D,8 |]`
   },
   38: {
     title: "38. Ó Senhor, és minha Vida",
@@ -1013,7 +2618,37 @@ Sobre_o mal terei vitória, por servir-Te_até o fim.
 
 4. Fome_e sede de justiça minha alma tem, Senhor;
 Vem falar-lhe das delícias do Teu reino de_esplendor.
-    `
+    `,
+    abc: `X: 38
+T: 38. Ó Senhor, és minha Vida
+C: George Mursell Garrett
+Q: 1/4=69
+M: 4/4
+L: 1/8
+%%staves (S C) (T B)
+V:S  clef=treble
+V:C  clef=treble
+V:T  clef=bass
+V:B  clef=bass
+K: Eb
+%
+[V:S] G2 c2 B3 F | G2 A2 G2 G2 !breath!y/ | B2 e2 d3 =A | B2 c2 B4 !breath!y/ |
+w: Ó Se- nhor, és mi- nha Vi- da, com pra- zer Te vou lou- var;
+w: Só em Ti, ó Deus, a- do- ro, e lou- vo- res Te da- rei
+w: Meu Se- nhor, a Tu- a gló- ria faz res- plan- de- cer em mim;
+w: Fo- me~e se- de de jus- ti- ça mi- nha al- ma tem, Se- nhor;
+[V:C] E2 E2 D3 D | E2 F2 E2 E2 !breath!y/ | E2 G2 ^F3 F | G2 =A2 G4 !breath!y/ |
+[V:T] B,2 A,2 A,3 C | B,2 B,2 B,2 B,2 !breath!y/ | G,2 C2 =A,3 D | D2 D2 D4 !breath!y/ |
+[V:B] E,2 A,,2 B,,3 B,, | B,,2 D,2 E,2 E,2 !breath!y/ | E,2 C,2 D,3 D, | D,2 ^F,2 G,4 !breath!y/ |
+%
+[V:S] B2 _d2 c3 G | B2 A2 F2 F2 !breath!y/ | E2 F2 A3 G | F2 F2 HE4 |]
+w: És A- ju- da mui que- ri- da, que na luz me faz an- dar.
+w: Com os san- tos, num só co- ro, pois Tu és o~ex- cel- so Rei.
+w: So- bre~o mal te- rei vi- tó- ria, por ser- vir- Te~a- té o fim.
+w: Vem fa- lar- lhe das de- lí- cias do Teu rei- no de~es- plen- dor.
+[V:C] G2 G2 G3 G | G2 F2 D2 D2 !breath!y/ | E2 E2 D3 E | E2 D2 B,4 |]
+[V:T] E2 B,2 G,3 C | C2 C2 B,2 A,2 !breath!y/ | G,2 A,2 B,3 B, | C2 B,2 HG,4 |]
+[V:B] E,2 E,2 =E,3 E, | F,2 F,2 B,,2 B,,2 !breath!y/ | C,2 C,2 F,,3 G,, | A,,2 B,,2 !invertedfermata![E,4E,,4] |]`
   },
   39: {
     title: "39. Eu desejo, Senhor",
@@ -1035,7 +2670,49 @@ Faz-me_andar sempre na retidão.
 E cingir a coroa nos céus;
 Seja_em lutas ou paz, quero sempre dizer:
 Meu Descanso és Tu, ó meu Deus.
-    `
+    `,
+    abc: `X: 39
+T: 39. Eu desejo, Senhor
+C: Daniel Brink Towner
+Q: 1/4=70
+M: 3/4
+L: 1/8
+%%staves (S C) (T B)
+V:S  clef=treble
+V:C  clef=treble
+V:T  clef=bass
+V:B  clef=bass
+K: F
+%
+[V:S] F G | A2 A2 G2 | F4 !breath!y/ F A | c2 c2 B2 | A4 !breath!y/ A A |
+w: Eu de- se- jo, Se- nhor, só em Ti des- can- sar E a-
+w: Eu de- se- jo, Se- nhor, com fer- vor sem- pre~es- tar Aos Teus
+w: Eu de- se- jo, Se- nhor, por Ti sem- pre vi- ver E cin-
+[V:C] C E | F2 F2 E2 | C4 !breath!y/ C C | E2 E2 G2 | F4 !breath!y/ F F |
+[V:T] A, B, | C2 C2 B,2 | A,4 !breath!y/ A, F, | G,2 G,2 C2 | C4 !breath!y/ C C |
+[V:B] F, F, | F,2 F,2 C,2 | F,4 !breath!y/ F, F, | C,2 C,2 E,2 | F,4 !breath!y/ F, F, |
+%
+[V:S] B2 d2 B2 | A2 c2 A2 | G4 !breath!y/ F G | A2 A2 G2 | F4 !breath!y/ F A |
+w: qui ca- mi- nhar em a- mor; Se por tri- bu- la- ção eu ti-
+w: pés, em cons- tan- te~o- ra- ção; Guar- da meu co- ra- ção pa- ra
+w: gir a co- ro- a nos céus; Se- ja~em lu- tas ou paz, que- ro
+[V:C] F2 F2 F2 | F2 F2 F2 | E4 !breath!y/ C C | C2 F2 E2 | C4 !breath!y/ C C |
+[V:T] D2 B,2 D2 | C2 A,2 C2 | C4 !breath!y/ A, B, | C2 C2 B,2 | A,4 !breath!y/ A, F, |
+[V:B] B,,2 B,,2 B,,2 | F,2 F,2 F,2 | C,4 !breath!y/ C, E, | F,2 F,2 C,2 | F,4 !breath!y/ F, F, |
+%
+[V:S] c2 c2 B2 | A4 !breath!y/ A A | B2 d2 B2 | A2 F2 G2 | F6 !breath!y/ || [P:Coro] c2 G2 c2 | A4 !breath!y/
+w: ver que pas- sar, Me pro- te- ge, ó bom Cri- a- dor.
+w: nun- ca pe- car; Faz- me~an- dar sem- pre na re- ti- dão. Que- ro, ó Deus,
+w: sem- pre di- zer: Meu Des- can- so és Tu, ó meu Deus.
+[V:C] E2 E2 G2 | F4 !breath!y/ F F | F2 F2 F2 | F2 C2 E2 | C6 !breath!y/ || C2 E2 G2 | F4 !breath!y/
+[V:T] G,2 G,2 C2 | C4 !breath!y/ C C | D2 B,2 D2 | C2 A,2 B,2 | A,6 !breath!y/ || G,2 C2 C2 | C4 !breath!y/
+[V:B] C,2 C,2 E,2 | F,4 !breath!y/ F, F, | B,,2 B,,2 B,,2 | C,2 C,2 C,2 | F,6 !breath!y/ || E,2 C,2 E,2 | F,4 !breath!y/
+%
+[V:S] A A | d2 A2 c2 | B4 !breath!y/ B B | B2 A2 G2 | A2 c2 !breath!y/ F G | A2 F2 G2 | HF4 |]
+w: con- sa- grar- Te meu ser; Mi- nha al- ma de- se- ja em Teu rei- no vi- ver.
+[V:C] F F | ^F2 F2 A2 | G4 !breath!y/ G =F | E2 F2 E2 | F2 F2 !breath!y/ F F | F2 C2 E2 | C4 |]
+[V:T] C C | A,2 D2 D2 | D4 !breath!y/ C G, | G,2 C2 C2 | C2 A,2 !breath!y/ C D | C2 A,2 B,2 | A,4 |]
+[V:B] F, _E, | D,2 D,2 ^F,2 | G,4 !breath!y/ E, D, | C,2 C,2 C,2 | F,2 F,2 !breath!y/ A,, B,, | C,2 C,2 C,2 | !invertedfermata!F,,4 |]`
   },
   40: {
     title: "40. Quanto em mim Tu operaste",
@@ -1059,7 +2736,47 @@ Sempre mais fiel me faça,
 Faz-me sempre seguidor,
 Quero_andar em santidade,
 Imitando_a Ti, Senhor.
-    `
+    `,
+    abc: `X: 40
+T: 40. Quanto em mim Tu operaste
+C: George Stark Schuler
+Q: 1/4=85
+M: 4/4
+L: 1/8
+%%staves (S C) (T B)
+V:S  clef=treble
+V:C  clef=treble
+V:T  clef=bass
+V:B  clef=bass
+K: Ab
+%
+[V:S] C3/2 D/ | E2 A2 d2 c2 | F2 B4 !breath!y/ B3/2 A/ | G2 F2 E2 F2 | E6 !breath!y/
+w: Quan- to~em mim Tu o- pe- ras- te Pe- lo Teu i- men- so~a- mor!
+w: O Es- pí- ri- to da gra- ça, Que pro- vém de Ti, Se- nhor,
+w: Da e- ter- na~e sã ver- da- de Faz- me sem- pre se- gui- dor,
+[V:C] A,3/2 B,/ | C2 E2 F2 E2 | D2 F4 !breath!y/ F3/2 F/ | E2 D2 D2 D2 | C6 !breath!y/
+[V:T] E,3/2 E,/ | A,2 C2 A,2 A,2 | A,2 D4 !breath!y/ B,3/2 B,/ | B,2 A,2 G,2 G,2 | A,6 !breath!y/
+[V:B] A,,3/2 A,,/ | A,,2 A,,2 A,,2 A,,2 | D,2 B,,4 !breath!y/ D,3/2 D,/ | E,2 E,2 E,2 E,2 | A,,6 !breath!y/
+%
+[V:S] C3/2 D/ | E2 A2 c2 e2 | e2 d4 !breath!y/ A3/2 B/ | c2 c2 B3 A | A6 !breath!y/ ||
+w: Gra- ça~e for- ça en- vi- as- te À mi- nh'al- ma, ó Se- nhor.
+w: Sem- pre mais fi- el me fa- ça, Ó Je- sus, meu Re- den- tor.
+w: Que- ro~an- dar em san- ti- da- de, I- mi- tan- do~a Ti, Se- nhor.
+[V:C] A,3/2 B,/ | C2 E2 E2 _G2 | _G2 F4 !breath!y/ F3/2 _F/ | E2 E2 D3 C | C6 !breath!y/ ||
+[V:T] E,3/2 E,/ | A,2 C2 A,2 A,2 | A,2 A,4 !breath!y/ A,3/2 A,/ | A,2 A,2 G,3 E, | E,6 !breath!y/ ||
+[V:B] A,,3/2 A,,/ | A,,2 A,,2 A,,2 C,2 | D,2 D,4 !breath!y/ D,3/2 D,/ | E,2 E,2 E,3 A,, | A,,6 !breath!y/ ||
+%
+[V:S] [P:Coro] A3/2 F/ | A3/2 G/ G4 B3/2 c/ | B3/2 A/ A4 !breath!y/ A G | F2 F3/2 F/ A2 B2 | c6 !breath!y/
+w: Vem, Se- nhor Je- sus, com vir- tu- de~e fé, E com gra- ça, for- ti- fi- car
+[V:C] E3/2 E/ | D3/2 D/ D4 D3/2 E/ | D3/2 C/ C4 !breath!y/ E E | D2 D3/2 D/ F2 F2 | =E6 !breath!y/
+[V:T] A,3/2 A,/ | F,3/2 E,/ E,4 G,3/2 G,/ | E,3/2 E,/ E,4 !breath!y/ C A, | A,2 A,3/2 A,/ A,2 F,2 | G,6 !breath!y/
+[V:B] C,3/2 C,/ | B,,3/2 B,,/ B,,4 E,3/2 E,/ | A,,3/2 A,,/ A,,4 !breath!y/ A,, C, | D,2 D,3/2 D,/ D,2 D,2 | C,6 !breath!y/
+%
+[V:S] c3/2 c/ | c3/2 B/ F4 B3/2 B/ | B3/2 A/ E4 !breath!y/ A3/2 A/ | A2 G3/2 F/ E2 B2 | A6 |]
+w: O meu co- ra- ção, que Teu tem- plo é; Que- ro sem- pre Te e- xal- tar.
+[V:C] =E3/2 E/ | F3/2 F/ D4 B,3/2 B,/ | C3/2 C/ C4 !breath!y/ E3/2 E/ | =D2 D3/2 D/ _D2 D2 | C6 |]
+[V:T] B,3/2 B,/ | A,3/2 A,/ A,4 F,3/2 F,/ | E,3/2 E,/ A,4 !breath!y/ C3/2 C/ | B,2 B,3/2 A,/ G,2 G,2 | A,6 |]
+[V:B] C,3/2 C,/ | D,3/2 D,/ D,4 D,3/2 D,/ | E,3/2 E,/ E,4 !breath!y/ E,3/2 E,/ | F,2 B,,3/2 B,,/ E,2 [E,2E,,2] | [E,6A,,6] |]`
   },
   41: {
     title: "41. O teu coração vem a Cristo entregar",
@@ -1083,7 +2800,75 @@ E te_enriquecer dos eternos Seus bens.
     Rejeita o mal e, do mundo,_a_ilusão;
     A paz e_o perdão só Jesus pode dar,
     E_a vida_eternal na celeste Sião.
-    `
+    `,
+    abc: `X: 41
+T: 41. O teu coração vem a Cristo entregar
+C: Philip Paul Bliss
+Q: 1/8=139
+M: 9/8
+L: 1/8
+%%staves (S C) (T B)
+V:S  clef=treble
+V:C  clef=treble
+V:T  clef=bass
+V:B  clef=bass
+K: A
+%
+[V:S] |: E E E E | c3- c c c c B A | B3- B2 !breath!y/
+w: Quem seu co- ra- ção _ a Je- sus en- tre- gar, _
+w: A vi- da~e- ter- nal _ só em Cris- to~a- cha- rás; _
+w: A- cei- ta~o per- dão _ que Je- sus quer te dar, _
+[V:C] |: E B, C D | E3- E E E A E E | G3- G2 !breath!y/
+[V:T] |: E, G, A, G, | A,3- A, A, C E D C | E3- E2 !breath!y/
+[V:B] |: E, D, C, B,, | A,,3- A,, A,, A,, A,, G,, A,, | E,3- E,2 !breath!y/
+%
+[V:S] E E E E | B3- B B B B A G | A3- A2 !breath!y/
+w: Par- ti- ci- pa- rá _ das pro- mes- sas de Deus; _
+w: Há n'E- le po- der _ con- ce- di- do por Deus; _
+w: Con- fes- sa~ao Se- nhor _ os pe- ca- dos que tens; _
+[V:C] E B, C B, | D3- D D D D C E | E3- E2 !breath!y/
+[V:T] E, G, A, G, | G,3- G, G, G, G, A, B, | C3- C2 !breath!y/
+[V:B] E, E, E, E, | E,3- E, E, E, E, E, E, | A,3- A,2 !breath!y/
+%
+[V:S] E E A c | e3- e c c c B A | F3- F2 !breath!y/
+w: Ve- raz sal- va- ção _ n'E- le en- con- tra- rá _
+w: Os Seus ri- cos dons _ a- qui re- ce- be- rás _
+w: O teu Re- den- tor _ quer do mal te li- vrar _
+[V:C] D C E A | A3- A E E E D E | D3- D2 !breath!y/
+[V:T] B, A, C E | C3- C A, A, A, G, A, | A,3- A,2 !breath!y/
+[V:B] G, A, E, C, | A,,3- A,, A,, A,, A,, B,, C, | D,3- D,2 !breath!y/
+%
+[V:S] F d c B | A3- A A A B A G | [1,2 A3- HA2 !breath!y/ :| [3 A3- A2 !breath!y/ ||
+w: E re- ce- be- rá _ a he- ran- ça nos céus. _
+w: E o ga- lar- dão _ lá na gló- ria dos céus. _
+w: E te~en- ri- que- cer _ dos e- ter- nos Seus * * bens. _
+[V:C] E F E F | E3- E E A G E E | [1,2 E3- E2 !breath!y/ :| [3 E2 F E2 !breath!y/ ||
+[V:T] ^A, B, A, B, | C3- C C C D C B, | [1,2 C3- C2 !breath!y/ :| [3 C2 D C2 !breath!y/ ||
+[V:B] C, B,, C, D, | E,3- E, E, E, E, E, E, | [1,2 A,,3- !invertedfermata!A,,2 !breath!y/ :| [3 A,,2 A,, A,,2 !breath!y/ ||
+%
+[V:S] [P:Final] E E E E | A3- A A A A G A | B3- B2 !breath!y/
+w: O teu co- ra- ção _ vem a Cris- to~en- tre- gar, _
+[V:C] z z3 | E2 D C E E E E E | G2 F E2 !breath!y/
+[V:T] z z3 | C2 B, A, C C E D C | B,2 A, G,2 !breath!y/
+[V:B] z z3 | A,,2 A,, A,, A,, A,, C, B,, A,, | E,2 E, E,2 !breath!y/
+%
+[V:S] E E E E | B3- B B B B A B | c3- c2 !breath!y/
+w: Re- jei- ta o mal _ e, do mun- do,~a~i- lu- são; _
+[V:C] z z3 | G2 F E E E E E E | E2 F E2 !breath!y/
+[V:T] z z3 | B,2 A, G, G, G, G, A, G, | A,2 A, A,2 !breath!y/
+[V:B] z z3 | E,2 E, E, E, E, E, C, E, | A,2 A, A,2 !breath!y/
+%
+[V:S] E E A c | e3- e c c c B A | F3- F2 !breath!y/
+w: A paz e~o per- dão _ só Je- sus po- de dar, _
+[V:C] C C E A | E D C E E E E D E | D2 E D2 !breath!y/
+[V:T] A, A, C E | C B, A, C A, A, A, G, A, | A,2 ^A, B,2 !breath!y/
+[V:B] z z3 | A,,2 A,, A,, A,, A,, A,, B,, C, | D,2 C, B,,2 !breath!y/
+%
+[V:S] F d c B | A3- A A A B A G | A3- HA2 |]
+w: E~a vi- da~e- ter- nal _ na ce- les- te Si- ão. _
+[V:C] E F E F | E2 F E E E F E D | E2 F !invertedfermata!E2 |]
+[V:T] ^A, B, A, B, | C2 D E A, A, D C B, | C2 D HC2 |]
+[V:B] C, B,, C, D, | E,2 D, C,2 C, D, E, E, | A,,3- !invertedfermata!A,,2 |]`
   },
   42: {
     title: "42. Ó minha alma, por que te abates?",
@@ -1107,7 +2892,74 @@ Sê, minha alma, a Deus, fiel.
     Dará conforto em toda a lida;
     Ao Seu descanso Deus te convida;
     Ó minha alma, confia em Deus.
-    `
+    `,
+    abc: `X: 42
+T: 42. Ó minha alma, por que te abates?
+Q: 3/8=58
+M: 12/8
+L: 1/8
+%%staves (S C) (T B)
+V:S  clef=treble
+V:C  clef=treble
+V:T  clef=bass
+V:B  clef=bass
+K: F
+%
+[V:S] |: C F2 G | A3 A3- A2 !breath!y/ F A2 d | c3 c3- c2 !breath!y/
+w: Ó mi- nha al- ma, _ por que te~a- ba- tes? _
+w: Por que, mi- nh'al- ma, _ es- tás a- fli- ta? _
+w: Vi- gor e gra- ça _ só Deus con- ce- de, _
+[V:C] |: C C2 C | F3 F3- F2 !breath!y/ C F2 F | F3 F3- F2 !breath!y/
+[V:T] |: A, A,2 B, | C3 C3- C2 !breath!y/ A, C2 B, | A,3 A,3- A,2 !breath!y/
+[V:B] |: F, F,2 E, | F,3 F,3- F,2 !breath!y/ F, F,2 F, | F,3 F,3- F,2 !breath!y/
+%
+[V:S] F A2 c | B3 G3- G2 !breath!y/ E G2 B | A3 F3- F2 !breath!y/
+w: Em Deus es- pe- ra _ nos teus com- ba- tes; _
+w: Deus te con- so- la, _ te e- di- fi- ca; _
+w: Com fé su- pli- ca, _ a E- le pe- de; _
+[V:C] C F2 F | G3 E3- E2 !breath!y/ C E2 C | C3 C3- C2 !breath!y/
+[V:T] A, C2 A, | C3 B,3- B,2 !breath!y/ B, B,2 G, | F,3 A,3- A,2 !breath!y/
+[V:B] F, F,2 F, | E,3 C,3- C,2 !breath!y/ C, C,2 E, | F,3 F,3- F,2 !breath!y/
+%
+[V:S] C F2 G | A3 A3- A2 !breath!y/ F A2 d | c3 c3- c2 !breath!y/
+w: Se en- tre ma- les _ tu te de- ba- tes, _
+w: Só E- le guar- da _ e san- ti- fi- ca; _
+w: Je- sus, o Jus- to, _ por ti~in- ter- ce- de; _
+[V:C] C C2 C | F3 F3- F2 !breath!y/ C F2 F | F3 F3- F2 !breath!y/
+[V:T] A, A,2 B, | C3 C3- C2 !breath!y/ A, C2 B, | A,3 A,3- A,2 !breath!y/
+[V:B] F, F,2 E, | F,3 F,3- F,2 !breath!y/ F, F,2 F, | F,3 F,3- F,2 !breath!y/
+%
+[V:S] F A2 c | B3 G3- G2 !breath!y/ E D2 E | [1,2 F6- HF2 !breath!y/ :| [3 F6- F2 !breath!y/ ||
+w: Em Deus con- fi- a, _ E- le~é fi- el. _
+w: Sê fir- me n'E- le, _ que é fi- el. _
+w: Sê, mi- nha al- ma, _ a Deus, fi- * * el. _
+[V:C] C C2 F | G3 E3- E2 !breath!y/ C B,2 C | [1,2 C6- C2 !breath!y/ :| [3 C2 C D2 D C2 !breath!y/ ||
+[V:T] A, A,2 A, | C3 B,3- B,2 !breath!y/ B, G,2 B, | [1,2 A,6- A,2 !breath!y/ :| [3 A,2 A, B,2 B, A,2 !breath!y/ ||
+[V:B] F, E,2 D, | E,3 C,3- C,2 !breath!y/ C, C,2 C, | [1,2 F,6- !invertedfermata!F,2 !breath!y/ :| [3 F,6- F,2 !breath!y/ ||
+%
+[V:S] [P:Final] F A2 c | B3 B3- B2 !breath!y/ E G2 B | A3 A3- A2 !breath!y/
+w: Deus é~o Sus- ten- to _ da mi- nha vi- da, _
+[V:C] C C2 F | E2 E E2 D C2 !breath!y/ C E3 | F2 C C2 B, A,2 !breath!y/
+[V:T] A, F,2 A, | G,2 G, G,2 F, E,2 !breath!y/ G, B,2 C | C2 A, A,2 G, F,2 !breath!y/
+[V:B] F, F,3 | C,2 C, C,2 C, C,3 y/ C,3 | F,,3 F,,3- F,,2 !breath!y/
+%
+[V:S] F A2 c | B3 G3- G2 !breath!y/ E G2 B | A3 F3- F2 !breath!y/
+w: Da- rá con- for- to _ em to- da~a li- da; _
+[V:C] A, C2 F | E2 E E2 ^D E2 !breath!y/ C E3 | F2 A, C2 D C2 !breath!y/
+[V:T] F, F,2 A, | G,2 G, B,2 A, B,2 !breath!y/ G, B,2 C | C2 F, A,2 B, A,2 !breath!y/
+[V:B] F, F,3 | C,2 C, C,2 C, C,3 y/ C,3 | F,2 C, F,3 _E,2 !breath!y/
+%
+[V:S] A c2 f | d3 d3- d2 !breath!y/ G B2 d | c3 c3- c2 !breath!y/
+w: Ao Seu des- can- so _ Deus te con- vi- da; _
+[V:C] D _E3 | F2 D F2 B (F3 y/ =E3) | F2 E F2 G A2 !breath!y/
+[V:T] F, F, G, A, | B,2 F, B,2 D (B,3 y/ G,2) B, | A,2 G, A,2 B, C2 !breath!y/
+[V:B] D, C,3 | B,,3 B,,3 (B,,3 y/ C,3) | C,3 (C,3 F,2) !breath!y/
+%
+[V:S] F A2 c | B3 G3- G2 !breath!y/ E =D2 E | F6- HF2 |]
+w: Ó mi- nha al- ma, _ con- fi- a~em Deus. _
+[V:C] F ^F3 | G3 D2 _D C2 !breath!y/ C C3 | C2 C C2 D !invertedfermata!C2 |]
+[V:T] A, C3 | D3 B,3- B,2 !breath!y/ G, B,3 | A,2 A, A,2 B, A,2 |]
+[V:B] _E, D,3 | G,2 D, G,2 F, (E,3 y/ C,3) | F,2 F,, F,,2 B,, !invertedfermata!F,,2 |]`
   },
   43: {
     title: "43. Trema o céu, a terra, o mar",
@@ -1131,7 +2983,47 @@ Pão mandou-lhes desde_os céus.
 De_operar a Seu prazer;
 Ele é o Deus vivente,
 Sempiterno_é Seu poder.
-    `
+    `,
+    abc: `X: 43
+T: 43. Trema o céu, a terra, o mar
+C: John Robson Sweney
+Q: 1/4=76
+M: 3/4
+L: 1/8
+%%staves (S C) (T B)
+V:S  clef=treble
+V:C  clef=treble
+V:T  clef=bass
+V:B  clef=bass
+K: Eb
+%
+[V:S] G3/2 A/ | B3 G e3/2 c/ | B2 G2 !breath!y/ c3/2 B/ | F3 G B3/2 A/ | G4 !breath!y/
+w: Eis que~os mon- tes se~a- ba- la- ram An- te Deus, o Cri- a- dor;
+w: O Se- nhor fez, do ro- che- do, Fon- te de~á- guas pa- ra~os Seus;
+w: Na- da~im- pe- de~o~O- ni- po- ten- te De~o- pe- rar a Seu pra- zer;
+[V:C] E3/2 D/ | E3 E E3/2 F/ | G2 E2 !breath!y/ E3/2 E/ | D3 E D3/2 D/ | E4 !breath!y/
+[V:T] B,3/2 B,/ | B,4 A,2 | B,4 !breath!y/ B,2 | B,3 B, B,2 | B,4 y/
+[V:B] E,3/2 F,/ | G,2 E,2 C,3/2 D,/ | E,4 !breath!y/ G,2 | A,3 G, F,2 | E,4 y/
+%
+[V:S] G3/2 A/ | B3 G e3/2 c/ | B2 G2 !breath!y/ e3/2 e/ | d3 c B3/2 =A/ | B4 !breath!y/ ||
+w: Rio e mar tam- bém pa- ra- ram Pe- la or- dem do Se- nhor.
+w: Quan- do~a fo- me trou- xe~o me- do, Pão man- dou- lhes des- de~os céus.
+w: E- le é o Deus vi- ven- te, Sem- pi- ter- no~é Seu po- der.
+[V:C] E3/2 D/ | E3 E E3/2 F/ | G2 E2 !breath!y/ E3/2 E/ | F2 G2 F3/2 E/ | D4 !breath!y/ ||
+[V:T] B,3/2 B,/ | B,4 A,2 | B,4 !breath!y/ B,2 | B,2 E2 D3/2 C/ | B,4 !breath!y/ ||
+[V:B] E,3/2 F,/ | G,2 E,2 C,3/2 D,/ | E,3 F, !breath!y/ G,2 | F,4 F,2 | B,,4 !breath!y/ ||
+%
+[V:S] [P:Coro] B3/2 B/ | B2- B3/2 A/ G3/2 F/ | G4 !breath!y/ e3/2 d/ | c2- c3/2 e/ d3/2 c/ | B4 !breath!y/
+w: Tre- ma~o céu, _ a ter- ra,~o mar, Na pre- sen- _ ça do Se- nhor,
+[V:C] E3/2 E/ | D3/2 E/ F2 D2 | E4 !breath!y/ B2 | A3/2 G/ A2 E2 | E4 !breath!y/
+[V:T] B,2 | A,4 A,2 | B,4 !breath!y/ E2 | E4 A,2 | G,4 !breath!y/
+[V:B] G,2 | F,3/2 E,/ D,2 B,,2 | E,3/2 F,/ G,3/2 A,/ !breath!y/ G,2 | A,3/2 B,/ C2 C,2 | E,3/2 D,/ E,3/2 F,/ !breath!y/
+%
+[V:S] B3/2 B/ | e2- e3/2 G/ A3/2 B/ | d2 Hc2 !breath!y/ A3/2 F/ | E2 G2 G3/2 F/ | HE4 |]
+w: E, do mun- _ do,~os mo- ra- do- res, Deem- Lhe gló- ria e lou- vor.
+[V:C] E3/2 D/ | E3/2 F/ G3/2 E/ E3/2 G/ | !invertedfermata!E4 !breath!y/ E3/2 C/ | B,2 E2 D3/2 D/ | B,4 |]
+[V:T] B,3/2 B,/ | B,4 C3/2 B,/ | A,4 !breath!y/ C3/2 A,/ | G,2 B,2 B,3/2 A,/ | HG,4 |]
+[V:B] G,3/2 A,/ | G,3/2 F,/ E,2 E,2 | !invertedfermata!A,,4 !breath!y/ A,,3/2 A,,/ | B,,2 B,,2 B,,3/2 B,,/ | !invertedfermata![E,4E,,4] |]`
   },
   44: {
     title: "44. Sol da justiça",
@@ -1155,7 +3047,55 @@ Vigia sempre e o conduz.
 É dissipado o seu poder,
 Pois é só Cristo Quem prevalece;
 Seu reino_avança para vencer.
-    `
+    `,
+    abc: `X: 44
+T: 44. Sol da justiça
+C: George Harrison Cook
+Q: 1/8=138
+M: 9/8
+L: 1/8
+%%staves (S C) (T B)
+V:S  clef=treble
+V:C  clef=treble
+V:T  clef=bass
+V:B  clef=bass
+K: F
+%
+[V:S] C D E | F3 F3 A G F | G3 c3 !breath!y/ c d c | A3 F3 A G F |
+w: Do Pai das lu- zes, o Deus vi- ven- te, Vei- o com gló- ria Cris- to Je-
+w: O po- vo san- to, i- lu- mi- na- do, É di- ri- gi- do por es- sa
+w: Do mal, a for- ça se en- fra- que- ce, É dis- si- pa- do o seu po-
+[V:C] C B, C | C3 C3 F C C | E3 E3 !breath!y/ F F F | F3 C3 F D =B, |
+[V:T] A, F, B, | A,3 A,3 C B, A, | C3 G,3 !breath!y/ A, B, A, | C3 C3 =B, B, G, |
+[V:B] F,, B,, G,, | F,,3 F,,3 F, E, F, | C,3 C,3 !breath!y/ F, F, F, | F,3 A,3 G, F, D, |
+%
+[V:S] G6 !breath!y/ C D E | F3 F3 A G F | G3 c3 !breath!y/ c d c |
+w: sus; O san- to Fi- lho do~O- ni- po- ten- te É, pa- ra~o
+w: Luz, Pois, do Seu tro- no, o Rei a- ma- do Vi- gi- a
+w: der, Pois é só Cris- to Quem pre- va- le- ce; Seu rei- no~a-
+[V:C] C6 !breath!y/ C B, C | C3 C3 F C C | E3 E3 !breath!y/ F F F |
+[V:T] (C3 _B,3) !breath!y/ A, B, B, | A,3 A,3 C B, A, | C3 G,3 !breath!y/ A, B, A, |
+[V:B] E,6 !breath!y/ F, F, G, | F,3 F,3 F, E, F, | C,3 C,3 !breath!y/ F, F, F, |
+%
+[V:S] A3 F3 G A G | F6 !breath!y/ || [P:Coro] c c c | d3 B3 B c d | c3 A3 !breath!y/
+w: mun- do, Vi- da e Luz.
+w: sem- pre e o con- duz. Sol da jus- ti- ça, Sol da jus- ti- ça,
+w: van- ça pa- ra ven- cer.
+[V:C] F3 C3 E F E | C6 !breath!y/ || F E F | F3 D3 F F F | F3 F3 !breath!y/
+[V:T] C3 A,3 B, C B, | A,6 !breath!y/ || A, G, F, | F,3 F,3 B, A, B, | C3 C3 !breath!y/
+[V:B] F,3 F,3 C, C, C, | F,6 !breath!y/ || F,, G,, A,, | B,,3 B,,3 D, C, B,, | A,,3 F,,3 !breath!y/
+%
+[V:S] c c c | c3 A3 A G F | (G3 c3) !breath!y/ C D E |
+w: Te- mos a- go- ra Teu res- plen- dor; _ Gra- ça trou-
+[V:C] E F E | F3 F3 F F D | E6 !breath!y/ C B, C |
+[V:T] B, C G, | A,3 A,3 =B, B, B, | (C3 G,3) !breath!y/ F, F, G, |
+[V:B] G,, A,, B,, | C,3 D,3 G,, G,, G,, | C,6 !breath!y/ A,, B,, G,, |
+%
+[V:S] F3 F3 A G F | G3 c3 !breath!y/ c d c | A3 F3 G A G | F6 |]
+w: xes- te do Pai E- ter- no, Mi- se- ri- cór- dia ao pe- ca- dor.
+[V:C] C3 C3 F C C | E3 E3 !breath!y/ F F F | F3 C3 E F E | C6 |]
+[V:T] A,3 A,3 C B, A, | C3 G,3 !breath!y/ A, B, A, | C3 A,3 B, C B, | A,6 |]
+[V:B] F,,3 F,,3 F, E, F, | C,3 C,3 !breath!y/ F, F, F, | F,3 F,3 C, C, C, | F,,6 |]`
   },
   45: {
     title: "45. Oh! Quanto nos amaste!",
@@ -1177,7 +3117,48 @@ Teu divino e santo querer.
 Nossas mentes Tu podes iluminar
 Para que nós possamos vencer
 E, ao fim, galardão receber.
-    `
+    `,
+    abc: `X: 45
+T: 45. Oh! Quanto nos amaste!
+Q: 1/4=115
+M: 9/4
+L: 1/4
+%%staves (S C) (T B)
+V:S  clef=treble
+V:C  clef=treble
+V:T  clef=bass
+V:B  clef=bass
+K: C
+%
+[V:S] E2 G F E D C D E | F3 G3 A3 !breath!y/ | c2 B A G A
+w: Man- da- nos, ó Se- nhor, bên- çãos lá dos céus, Que con- for- to nos
+w: Man- da Tu- a Pa- la- vra, ó For- ma- dor, Pe- lo~Es- pí- ri- to
+w: Con- ti- nu- a, Se- nhor, a nos en- si- nar; Nos- sas men- tes Tu
+[V:C] C2 E D C B, A, D C | B,3 E3 F3 !breath!y/ | G2 G F G F
+[V:T] G,2 G, G, G, F, E, G, G, | G,3 C3 C3 !breath!y/ | C2 C C C C
+[V:B] C,2 C, B,, C, G,, A,, B,, C, | D,3 C,3 F,3 !breath!y/ | E,2 E, F, E, F,
+%
+[V:S] B A G | D3 E3 C3 !breath!y/ | E2 F F E D C F F | E3 !breath!y/ c2 B
+w: dão, ó e- ter- no Deus, Pa- ra Teus fei- tos a- nun- ci- ar E o
+w: San- to Con- so- la- dor; De- se- ja- mos me- lhor com- preen- der Teu di-
+w: po- des i- lu- mi- nar Pa- ra que nós pos- sa- mos ven- cer E, ao
+[V:C] D B, C | A,3 B,3 C3 !breath!y/ | C2 C D C B, C D C | B,3 !breath!y/ E2 E
+[V:T] G, G, G, | F,3 F,3 E,3 !breath!y/ | G,2 A, G, G, G, G, A, A, | ^G,3 !breath!y/ A,2 G,
+[V:B] G, F, E, | D,3 G,,3 C,3 !breath!y/ | C,2 A,, B,, C, D, E, D, D, | E,3 !breath!y/ E,2 D,
+%
+[V:S] A G F | G F D G3- G2 z || [P:Coro] G G G c2 c c B2 | G G G
+w: Teu san- to No- me lou- var. _
+w: vi- no e san- to que- rer. _ Oh! Quan- to nos a- mas- te, bon- do- so
+w: fim, ga- lar- dão re- ce- ber. _
+[V:C] E E D | ^C D =C B,3- B,2 z || G G F E2 C D3 | D E F
+[V:T] A, A, A, | A, A, A, G,3- G,2 z || C2 B, G,2 G, G,3 | B, C B,
+[V:B] C, ^C, D, | E, D, F, G,3- G,2 z || E,2 D, C,2 E, G,3 | G,2 G,
+%
+[V:S] d2 d c3 !breath!y/ | c2 B A G A B A G | D3 E3 HC3 |]
+w: Cri- a- dor! Dá- nos mais do Teu san- to e pu- ro~a- mor.
+[V:C] F2 G G3 !breath!y/ | G2 G F G F F E C | C3 B,3 !invertedfermata!C3 |]
+[V:T] B,2 B, C3 !breath!y/ | E2 C C2 C D C C | A,3 G,2 F, E,3 |]
+[V:B] G,2 F, E,3 !breath!y/ | C,2 E, F, E, D, G, A, E, | F, E, D, G,2 G,, !invertedfermata!C,3 |]`
   },
   46: {
     title: "46. Grandioso é o nosso Deus",
@@ -1201,7 +3182,47 @@ Pois é de tudo_o Senhor.
 Sempre conosco está;
 "Deus dos Exércitos" Ele_é chamado,
 Ele_é Quem vida nos dá.
-    `
+    `,
+    abc: `X: 46
+T: 46. Grandioso é o nosso Deus
+C: Will Lamartine Thompson
+Q: 1/8=119
+M: 6/8
+L: 1/8
+%%staves (S C) (T B)
+V:S  clef=treble
+V:C  clef=treble
+V:T  clef=bass
+V:B  clef=bass
+K: Ab
+%
+[V:S] c3/2 B/ A A G A | B A F F E2 !breath!y/ | A A A c3/2 B/ A | B3- B2 z |
+w: A For- ta- le- za de to- do o cren- te É Deus, que tu- do cri- ou; _
+w: Mes- mo mu- dan- do- se~os mon- tes e~a ter- ra, Não sen- ti- re- mos te- mor; _
+w: Gran- de é~o Deus que nos tem a- gre- ga- do, Sem- pre co- nos- co es- tá; _
+[V:C] E3/2 D/ C E D C | D2 D C3 !breath!y/ | E E E =D3/2 D/ D | E3- E2 z |
+[V:T] A,3/2 A,/ A, A, E, E, | F,2 A, A,3 !breath!y/ | C C C A,3/2 A,/ B, | G,3- G,2 z |
+[V:B] A,,3/2 A,,/ A,, C, B,, A,, | D,2 D, A,,3 !breath!y/ | A, A, A, F,3/2 F,/ F, | E,3- E,2 z |
+%
+[V:S] c3/2 B/ A A G A | B A F F E2 !breath!y/ | A A d c3/2 A/ B | A3- A2 !breath!y/ ||
+w: É, na an- gús- tia, So- cor- ro pre- sen- te, É Quem do pó nos for- mou. _
+w: Tu- do de- bai- xo das mãos Deus en- cer- ra, Pois é de tu- do~o Se- nhor. _
+w: "Deus dos E- xér- ci- tos" E- le~é cha- ma- do, E- le~é Quem vi- da nos dá. _
+[V:C] E3/2 D/ C E D C | D2 D C3 !breath!y/ | E E F E3/2 C/ D | C3- C2 !breath!y/ ||
+[V:T] A,3/2 A,/ A, A, E, E, | F,2 A, A,3 !breath!y/ | A, A, A, A,3/2 A,/ G, | A,3- A,2 !breath!y/ ||
+[V:B] A,,3/2 A,,/ A,, C, B,, A,, | D,2 D, A,,3 !breath!y/ | C, C, D, E,3/2 E,/ E, | A,,3- A,,2 !breath!y/ ||
+%
+[V:S] [P:Coro] E | B3- B2 c | A2 B c3 !breath!y/ | B3/2 B/ B c c =d | e2 =d H_d3 !breath!y/ |
+w: Gran- dio- _ so~é~o nos- so Deus, O Deus que son- da os co- ra- ções;
+[V:C] z | z2 G G2 z | z2 G A3 !breath!y/ | G3/2 G/ B =A A _A | G2 A B3 !breath!y/ |
+[V:T] z | z2 D D2 E | C2 D E3 !breath!y/ | E3/2 E/ E E E B, | B,2 B, E3 !breath!y/ |
+[V:B] z | z2 E, E,2 z | z2 E, A,3 !breath!y/ | B,3/2 B,/ G, F, F, B, | E,2 F, !invertedfermata!G,3 !breath!y/ |
+%
+[V:S] c3/2 B/ A A G A | B A F F E2 !breath!y/ | A A d c3/2 A/ B | A6 |]
+w: So- bre a ter- ra é E- le~e- xal- ta- do En- tre as su- as na- ções.
+[V:C] A3/2 G/ E E E E | F2 D C3 !breath!y/ | E E F E3/2 C/ D | C6 |]
+[V:T] E3/2 D/ C A, D C | D2 A, A,3 !breath!y/ | A, A, A, A,3/2 A,/ G, | E,6 |]
+[V:B] A,,3/2 A,,/ A,, C, B,, A,, | D,2 D, A,,3 !breath!y/ | C, C, D, E,3/2 E,/ E, | A,,6 |]`
   },
   47: {
     title: "47. Sublime é o perdão!",
@@ -1225,7 +3246,74 @@ Conserva_a santidade. Sublime é_o perdão!
     Assim terás cumprido o santo mandamento;
     Também terás perdão e paz no coração;
     Por Deus serás benquisto. Sublime é_o perdão!
-    `
+    `,
+    abc: `X: 47
+T: 47. Sublime é o perdão!
+Q: 1/8=146
+M: 6/8
+L: 1/8
+%%staves (S C) (T B)
+V:S  clef=treble
+V:C  clef=treble
+V:T  clef=bass
+V:B  clef=bass
+K: F
+%
+[V:S] |: F | F2 C F2 G | A3 F2 !breath!y/ A | c2 B G2 B | A3 F2 !breath!y/
+w: "Se- ten- ta ve- zes se- te ao teu ir- mão per- do- a",
+w: Me- di- ta,~ir- mão a- ma- do, no gran- de~a- mor de Cris- to
+w: Se teu ir- mão a- ma- res de~um co- ra- ção sin- ce- ro,
+[V:C] |: C | C2 C C2 E | F3 C2 !breath!y/ D | E2 E E2 G | F3 C2 !breath!y/
+[V:T] |: A, | A,2 A, A,2 B, | C3 A,2 !breath!y/ F, | G,2 G, B,2 C | C3 A,2 !breath!y/
+[V:B] |: F, | F,2 F, F,2 F, | F,3 F,2 !breath!y/ D, | C,2 C, C,2 E, | F,3 F,2 !breath!y/
+%
+[V:S] A | d2 c B2 A | G3 E2 !breath!y/ c | c2 B A2 G | A3 F2 !breath!y/
+w: As- sim fa- lou o Mes- tre ao ser in- ter- ro- ga- do;
+w: E bus- ca~a ex- ce- len- te, e- ter- na Ca- ri- da- de;
+w: Te- rás a vi- da~e- ter- na na ce- les- tial ci- da- de;
+[V:C] F | F2 F E2 _E | D3 C2 !breath!y/ =E | E2 E E2 E | F3 F2 !breath!y/
+[V:T] C | B,2 C C2 C | B,3 G,2 !breath!y/ G, | G,2 G, C2 C | C3 A,2 !breath!y/
+[V:B] F, | B,2 A, G,2 F, | B,,3 C,2 !breath!y/ C, | C,2 C, C,2 C, | F,3 F,2 !breath!y/
+%
+[V:S] F | F2 C F2 G | A3 F2 !breath!y/ A | c2 B G2 B | A3 F2 !breath!y/
+w: Se tu o per- do- a- res, se- rás a- ben- ço- a- do
+w: Ca- mi- nha na jus- ti- ça, na paz, na san- ti- da- de,
+w: Em- bo- ra o- fen- di- do, su- por- ta com pie- da- de,
+[V:C] C | C2 C C2 E | F3 C2 !breath!y/ D | E2 E E2 G | F3 C2 !breath!y/
+[V:T] A, | A,2 A, A,2 B, | C3 A,2 !breath!y/ F, | G,2 G, B,2 C | C3 A,2 !breath!y/
+[V:B] F, | F,2 F, F,2 F, | F,3 F,2 !breath!y/ D, | C,2 C, C,2 E, | F,3 F,2 !breath!y/
+%
+[V:S] A | d2 c B2 A | G3 E2 !breath!y/ c | c2 B A2 G | [1,2 F3- HF2 !breath!y/ :| [3 F3- F z ||
+w: E bem- a- ven- tu- ra- do. Su- bli- me é~o per- dão! _
+w: Em to- da hu- mil- da- de. Su- bli- me é~o per- dão! _
+w: Con- ser- va~a san- ti- da- de. Su- bli- me é~o per- * * dão! _
+[V:C] F | F2 F E2 _E | D3 C2 !breath!y/ =E | E2 E E2 E | [1,2 C3- C2 !breath!y/ :| [3 F2 D C z ||
+[V:T] C | B,2 C C2 C | B,3 G,2 !breath!y/ G, | G,2 G, C2 B, | [1,2 A,3- A,2 !breath!y/ :| [3 A,2 B, A, z ||
+[V:B] F, | B,2 A, G,2 F, | B,,3 C,2 !breath!y/ C, | C,2 C, C,2 C, | [1,2 F,3- !invertedfermata!F,2 !breath!y/ :| [3 F,3- F, z ||
+%
+[V:S] [P:Final] F | E2 F G2 F | C3- C2 !breath!y/ A | G2 A B2 A | F3- F2 !breath!y/
+w: Per- do- a teu ir- mão _ de to- do~o co- ra- ção, _
+[V:C] z | z2 C C2 C | C2 C C2 !breath!y/ z | z2 E E2 E | F2 C C2 !breath!y/
+[V:T] z | z2 A, B,2 A, | C2 G, E,2 y/ z | z2 C G,2 B, | A,2 A, A,2 !breath!y/
+[V:B] z | z2 F, E,2 F, | G,2 E, C,2 y/ z | z2 C, C,2 C, | F,2 F, F,2 !breath!y/
+%
+[V:S] A | d2 c B2 A | G3 E2 !breath!y/ c | c2 B A2 G | A3 F2 !breath!y/
+w: As- sim te- rás cum- pri- do o san- to man- da- men- to;
+[V:C] F | F2 F E2 _E | D3 C2 !breath!y/ =E | E2 E E2 E | F3 C2 !breath!y/
+[V:T] C | B,2 C C2 C | B,3 G,2 !breath!y/ G, | G,2 G, C2 C | C3 A,2 !breath!y/
+[V:B] F, | B,2 A, G,2 F, | B,,3 C,2 !breath!y/ C, | C,2 C, C,2 C, | F,3 F,2 !breath!y/
+%
+[V:S] F | E2 F G2 F | C3- C2 !breath!y/ A | G2 A B2 A | F3- F2 !breath!y/
+w: Tam- bém te- rás per- dão _ e paz no co- ra- ção; _
+[V:C] z | z2 C C2 C | C2 C B,2 !breath!y/ z | z2 E E2 E | F2 D C2 !breath!y/
+[V:T] z | z2 A, B,2 A, | B,2 A, G,2 y/ z | z2 C G,2 B, | A,2 B, A,2 !breath!y/
+[V:B] z | z2 F, E,2 F, | G,2 F, E,2 y/ z | z2 C, C,2 C, | F,2 F, F,2 !breath!y/
+%
+[V:S] A | d2 c B2 A | G3 E2 !breath!y/ c | c2 B A2 G | F3- F2 |]
+w: Por Deus se- rás ben- quis- to. Su- bli- me é~o per- dão! _
+[V:C] F | F2 F E2 _E | D3 C2 !breath!y/ =E | E2 E E2 E | C3- C2 |]
+[V:T] C | B,2 C C2 C | B,3 G,2 !breath!y/ G, | G,2 G, C2 B, | A,3- A,2 |]
+[V:B] F, | B,2 A, G,2 F, | B,,3 C,2 !breath!y/ C, | C,2 C, C,2 C, | F,,3- F,,2 |]`
   },
   48: {
     title: "48. Creio no Senhor",
@@ -1241,7 +3329,47 @@ Segurança Ela traz e_esperança do porvir.
 
 3. Eu almejo sempre_estar unido_ao grande Deus;
 Em justiça_e retidão, vou seguindo para_os céus.
-    `
+    `,
+    abc: `X: 48
+T: 48. Creio no Senhor
+C: John Thomas Grape
+Q: 1/4=73
+M: 3/4
+L: 1/8
+%%staves (S C) (T B)
+V:S  clef=treble
+V:C  clef=treble
+V:T  clef=bass
+V:B  clef=bass
+K: Eb
+%
+[V:S] E G | B3 c B G | E4 !breath!y/ E2 | F3 F E F | G4 !breath!y/
+w: Quão glo- rio- sa sin- to~em mim a voz do Cri- a- dor!
+w: A Pa- la- vra do Se- nhor, de- se- jo sem- pre~ou- vir;
+w: Eu al- me- jo sem- pre~es- tar u- ni- do~ao gran- de Deus;
+[V:C] B, E | G3 A G E | B,4 !breath!y/ B,2 | D3 D C D | E4 !breath!y/
+[V:T] G, B, | E3 E E B, | G,4 !breath!y/ G,2 | B,3 A, G, B, | B,4 !breath!y/
+[V:B] E, E, | E,3 E, E, E, | E,4 !breath!y/ E,2 | B,,3 B,, C, B,, | E,4 !breath!y/
+%
+[V:S] E G | B3 c B G | E4 !breath!y/ E F | G3 A G F | E6 !breath!y/ ||
+w: Re- fri- gé- rio e- la traz, é um bál- sa- mo de~a- mor.
+w: Se- gu- ran- ça E- la traz e~es- pe- ran- ça do por- vir.
+w: Em jus- ti- ça~e re- ti- dão, vou se- guin- do pa- ra~os céus.
+[V:C] B, E | G3 A G E | B,4 !breath!y/ E E | E3 D E D | E6 !breath!y/ ||
+[V:T] G, B, | E3 E E B, | G,4 !breath!y/ B, C | B,3 F, B, A, | G,6 !breath!y/ ||
+[V:B] E, E, | E,3 E, E, E, | E,4 !breath!y/ G,, A,, | B,,3 B,, B,, B,, | E,6 !breath!y/ ||
+%
+[V:S] [P:Coro] B3 c B G | e6 !breath!y/ | B3 y/ c B G | F6 !breath!y/ | B3 c
+w: Crei- o no Se- nhor, sá- bio Cri- a- dor; Sin- to~em
+[V:C] G3 A G E | (G4 A2 !breath!y/ | G3) y/ E E E | D6 !breath!y/ | E3 E
+[V:T] E3 E E B, | (B,4 C2 y/ | B,3) !breath!y/ A, G, B, | B,6 !breath!y/ | B,3 E
+[V:B] E,3 E, E, E, | E,6 y/ | E,3 !breath!y/ E, E, G, | (B,4 A,2 !breath!y/ | G,3) A,
+%
+[V:S] B G | e d Hc2 !breath!y/ e2 | G3 A G F | HE4 |]
+w: mim o Seu po- der que me fa- rá ven- cer.
+[V:C] E E | G B A2 !breath!y/ F2 | E3 D E D | B,4 |]
+[V:T] E B, | B, E E2 !breath!y/ C2 | B,3 F, B, A, | HG,4 |]
+[V:B] G, E, | E, G,, !invertedfermata!A,,2 !breath!y/ =A,,2 | B,,3 B,, B,, B,, | !invertedfermata![E,4E,,4] |]`
   },
   49: {
     title: "49. Venho adorar-Te, santo Criador",
@@ -1260,7 +3388,51 @@ Nesta_oração transforma o meu ser.
 Das minhas provas me esquecerei;
 Eis-me_aos Teus pés, ansioso e contrito;
 Ardentemente Te exaltarei.
-    `
+    `,
+    abc: `X: 49
+T: 49. Venho adorar-Te, santo Criador
+C: Melodia maori
+Q: 1/4=127
+M: 6/4
+L: 1/4
+%%staves (S C) (T B)
+V:S  clef=treble
+V:C  clef=treble
+V:T  clef=bass
+V:B  clef=bass
+K: F
+%
+[V:S] A3 F2 G | A3- A2 !breath!y/ A | A2 G B2 E | F3 F3 !breath!y/ |
+w: Ó Deus e Pai, _ Se- nhor da~e- ter- ni- da- de,
+w: Ro- go, Se- nhor, _ por mé- ri- to de Cris- to,
+w: Vem vi- si- tar _ mi- nh'al- ma,~ó Deus ben- di- to,
+[V:C] F3 D2 _D | C3- C2 !breath!y/ F | E2 E E2 C | C3 C3 !breath!y/ |
+[V:T] C3 B,2 F, | F,3- F,2 !breath!y/ C | C2 B, G,2 B, | A,3 A,3 !breath!y/ |
+[V:B] F,3 B,,2 B,, | F,3- F,2 !breath!y/ F, | C,2 C, C,2 C, | F,3 F,3 !breath!y/ |
+%
+[V:S] F3 G2 ^G | A3 F3 !breath!y/ | G2 F E2 F | (G3 ^G3) !breath!y/ |
+w: Ve- nho~a- do- rar- Te, san- to Cri- a- dor; _
+w: Dá ao Teu ser- vo gra- ça e sa- ber; _
+w: Das mi- nhas pro- vas me es- que- ce- rei; _
+[V:C] D3 D2 D | C3 C3 !breath!y/ | =B,2 B, B,2 D | E6 !breath!y/ |
+[V:T] B,3 B,2 F, | F,3 A,3 !breath!y/ | G,2 A, G,2 =B, | C6 !breath!y/ |
+[V:B] B,,3 B,,2 =B,, | C,3 D,3 !breath!y/ | G,,2 G,, G,,2 G,, | C,6 !breath!y/ |
+%
+[V:S] A3 F2 G | A3- A2 !breath!y/ A | A2 G B2 E | F3 F3 !breath!y/ |
+w: Com fé~e te- mor _ da Tu- a ma- jes- ta- de,
+w: Aos o- lhos Teus, _ de- se- jo ser ben- quis- to;
+w: Eis- me~aos Teus pés, _ an- sio- so e con- tri- to;
+[V:C] F3 D2 _D | C3- C2 !breath!y/ F | E2 E E2 E | D3 _E3 !breath!y/ |
+[V:T] C3 B,2 F, | F,3- F,2 !breath!y/ C | C2 B, G,2 B, | A,3 A,3 !breath!y/ |
+[V:B] F,3 B,,2 B,, | F,3- F,2 !breath!y/ F, | C,2 C, C,2 ^C, | D,3 C,3 !breath!y/ |
+%
+[V:S] F3 G2 ^G | A2 F B2 A | D3 E3 | HF6 |]
+w: Pa- ra os céus e- le- vo meu cla- mor.
+w: Nes- ta~o- ra- ção trans- for- ma o meu ser.
+w: Ar- den- te- men- te Te e- xal- ta- rei.
+[V:C] D3 D2 D | C2 C B,2 C | =B,3 _B,3 | !invertedfermata!A,6 |]
+[V:T] B,3 B,2 F, | F,2 A, F,2 A, | G,3 G,3 | HF,6 |]
+[V:B] B,,3 B,,2 =B,, | C,2 _E, D,2 ^F,, | G,,3 C,3 | !invertedfermata!F,,6 |]`
   },
   50: {
     title: "50. Glória a Jesus! Aleluia!",
@@ -1284,7 +3456,75 @@ Pois me dará a vitória, por Seu imenso_amor.
     Glória ao Salvador, Cristo, Emanuel;
     Glória não cessarei de dar ao Redentor;
     Minha alma_engrandece_ao meu eternal Senhor!
-    `
+    `,
+    abc: `X: 50
+T: 50. Glória a Jesus! Aleluia!
+C: Thoro Harris
+Q: 1/8=137
+M: 6/8
+L: 1/8
+%%staves (S C) (T B)
+V:S  clef=treble
+V:C  clef=treble
+V:T  clef=bass
+V:B  clef=bass
+K: C
+%
+[V:S] |: E F ^F G A3/2 G/ | c3 G3 !breath!y/ | E D C A2 G | F3- F2 z |
+w: Gló- ria~a Je- sus! A- le- lui- a! Gló- ria ao gran- de Rei! _
+w: Gló- ria~a Je- sus! A- le- lui- a! Eu sem- pre can- ta- rei, _
+w: Gló- ria~a Je- sus! A- le- lui- a! Por mi- nha sal- va- ção, _
+[V:C] |: C D ^D E =F3/2 E/ | E3 E3 !breath!y/ | C B, C C2 ^A, | B,3- B,2 z |
+[V:T] |: C3 C3 | G, A, B, C3 !breath!y/ | G, F, E, F,2 G, | G,3- G,2 z |
+[V:B] |: C,3 C,3 | C,3 C,3 !breath!y/ | C,3 C,2 ^C, | D,2 E, D, B,, A,, |
+%
+[V:S] D E F G A3/2 G/ | d3 B3 !breath!y/ | G B A G2 F | E3- E2 z |
+w: Gló- ria por to- do o sem- pre a Cris- to eu da- rei; _
+w: Gló- ria~a Je- sus! A- le- lui- a! N'E- le pros- pe- ra- rei; _
+w: Gló- ria e hon- ra Lhe de- vo, e mi- nha gra- ti- dão; _
+[V:C] B, ^A, B, D F3/2 F/ | F3 D3 !breath!y/ | F F F E2 D | C3- C2 z |
+[V:T] G,3 B,3 | G,3 G,3 !breath!y/ | B,3 C2 G, | G, E, A, G,2 z |
+[V:B] G,,3 G,,3 | G,, B,, D, F,3 !breath!y/ | G,3 G,, A,, B,, | C,3- C, E, D, |
+%
+[V:S] E F ^F G A3/2 G/ | c3 G3 !breath!y/ | e d c d2 c | A3- A2 z |
+w: E- le me tem con- du- zi- do, com fé e com a- mor, _
+w: Re- ce- be- rei sem- pre for- ças do meu bom Sal- va- dor _
+w: Me- re- ce- dor é meu Mes- tre de re- ce- ber lou- vor, _
+[V:C] C D ^D E D3/2 E/ | E3 E3 !breath!y/ | G F E G2 G | F3- F2 z |
+[V:T] C B, A, G, ^F,3/2 G,/ | G, A, B, C2 B, y/ | _B,3 B,3 | C3- C2 z |
+[V:B] C,3 C,3 | C,3 C,3 y/ | C,3 E,3 | F,3- F,2 z |
+%
+[V:S] A B c d c3/2 A/ | A3 G3 !breath!y/ | G D F E2 D | [1,2 HC6 !breath!y/ :| [3 C3- C2 z ||
+w: Nes- te ca- mi- nho de vi- da; gló- ria ao bom Pas- tor!
+w: Pa- ra, em to- do~o mo- men- to, Lhe tri- bu- tar lou- vor.
+w: Pois me da- rá a vi- tó- ria, por Seu i- men- so~a- * mor. _
+[V:C] F F F F F3/2 F/ | E3 E3 !breath!y/ | D B, B, B,2 B, | [1,2 !invertedfermata!C6 !breath!y/ :| [3 C3- C2 z ||
+[V:T] C B, A, ^G, A,3/2 B,/ | C3 C3 !breath!y/ | B, G, G, F,2 F, | [1,2 E,6 !breath!y/ :| [3 E,3- E,2 z ||
+[V:B] F,3 F,3 | G,3 G, E, F, !breath!y/ | G,3 G,,3 | [1,2 !invertedfermata!C,6 !breath!y/ :| [3 C,3- C,2 z ||
+%
+[V:S] [P:Final] e3 c3 | G E3/2 A/ G3 !breath!y/ | C E G A2 G | B3- B2 z |
+w: Gló- ria, gló- ria~a Je- sus, o meu Pas- tor fi- el! _
+[V:C] G3 E3 | E C3/2 F/ E3 !breath!y/ | C C E E2 E | F3- F2 z |
+[V:T] C3 G, B, A, | G,3 G, E,3/2 A,/ y/ | G,3 C3 | G,3- G,2 z |
+[V:B] C,3 C,3 | C,3 C,3 y/ | E,3 C,3 | (D,3 G,,2) z |
+%
+[V:S] f3 d3 | B A3/2 c/ B3 !breath!y/ | G B A G2 F | E3- E2 z |
+w: Gló- ria ao Sal- va- dor, Cris- to, E- ma- nu- el; _
+[V:C] D3 F3 | F F3/2 F/ F3 !breath!y/ | F F F F E D | C3- C2 z |
+[V:T] B,3 B,3 | G,3 G,3 !breath!y/ | B, D C B,2 G, | G, E, F, G,2 z |
+[V:B] G,,3 G,3 | D,3 D, B,,3/2 A,,/ !breath!y/ | G,,3 G,, A,, B,, | C,3- C, E, D, |
+%
+[V:S] e3 c3 | G E3/2 A/ G3 !breath!y/ | C E G c2 d | A3- A2 z |
+w: Gló- ria não ces- sa- rei de dar ao Re- den- tor; _
+[V:C] G3 E3 | E C3/2 F/ E3 !breath!y/ | C C E E2 E | F3- F2 z |
+[V:T] C3 G, B, A, | G,3 G, C3/2 B,/ y/ | _B,3 B,2 B, | C3- C2 z |
+[V:B] C,3 C,3 | C,3 C,3 y/ | E,3 C,3 | F,3- F,2 z |
+%
+[V:S] f2 e d c B | c2 B A G F | E3 D3 | C6 |]
+w: Mi- nha al- ma~en- gran- de- ce~ao meu e- ter- nal Se- nhor!
+[V:C] A2 G F F F | G2 G F C C | C3 B,3 | G,6 |]
+[V:T] D2 A, A,2 _A, | G,3 C3 | G,3 F,3 | E,6 |]
+[V:B] D,2 ^C, D,3 | E, ^D, E, F, A, _A, | G,3 G,,3 | C,6 |]`
   },
   51: {
     title: "51. A Palavra do Senhor é Pão celestial",
@@ -1308,7 +3548,61 @@ E entendimento divinal nos dá.
 Que nos guia à cidade_eternal;
 Quem com Cristo caminhar, quem servir ao Criador,
 Certo chegará à pátria divinal.
-    `
+    `,
+    abc: `X: 51
+T: 51. A Palavra do Senhor é Pão celestial
+C: Grant Colfax Tullar
+Q: 1/4=77
+M: 4/4
+L: 1/8
+%%staves (S C) (T B)
+V:S  clef=treble
+V:C  clef=treble
+V:T  clef=bass
+V:B  clef=bass
+K: Bb
+%
+[V:S] D F G B A F G2 | F2 B2 A4 !breath!y/ | E F G B
+w: A Pa- la- vra do Se- nhor, pa- ra mim, É~um te- sou- ro
+w: Luz que gui- a nas ve- re- das dos céus E~i- lu- mi- na
+w: É~um fa- rol de ce- les- tial es- plen- dor, Que nos gui- a
+[V:C] D4 D4 | F2 =E2 _E4 !breath!y/ | E4
+[V:T] B,4 F,4 | B,2 G,2 F,4 !breath!y/ | A,4
+[V:B] B,,4 B,,4 | D,2 _D,2 C,4 !breath!y/ | F,4
+%
+[V:S] A E G2 | d2 c2 F4 !breath!y/ | d A c B B A A2 | e G
+w: de va- lor sem i- gual; Fa- la do a- mor de Deus, o a-
+w: quem em tre- vas es- tá; É a luz que nos faz ver as ri-
+w: à ci- da- de~e- ter- nal; Quem com Cris- to ca- mi- nhar, quem ser-
+[V:C] E4 | F2 E2 D4 !breath!y/ | F2 F2 D E E2 | E2
+[V:T] A,4 | B,2 F,2 F,4 !breath!y/ | B,2 B,2 B, C C2 | C2
+[V:B] F,,4 | F,,2 A,,2 B,,4 !breath!y/ | B,,2 D,2 F,2 F,2 | C,2
+%
+[V:S] A G G F F2 !breath!y/ | B A c B F ^F A G | F2 c2 B4 !breath!y/ ||
+w: mor que não tem fim, O a- mor que li- vra do po- der do mal.
+w: que- zas do bom Deus E en- ten- di- men- to di- vi- nal nos dá.
+w: vir ao Cri- a- dor, Cer- to che- ga- rá à pá- tria di- vi- nal.
+[V:C] F E E D D2 !breath!y/ | D C E D D2 ^C2 | D2 E2 D4 !breath!y/ ||
+[V:T] C2 B, A, B,2 !breath!y/ | F,4 B,4 | B,2 A,2 F,4 !breath!y/ ||
+[V:B] F,2 B,,2 B,,2 !breath!y/ | B,,4 F,2 =E,2 | F,2 F,,2 B,,4 !breath!y/ ||
+%
+[V:S] [P:Coro] D E =E F G F B2 | c B A G A4 !breath!y/ | F G A B
+w: A Pa- la- vra do Se- nhor, Pão ce- les- ti- al, Faz- nos ca- mi-
+[V:C] B, C ^C D B,2 D2 | D4 E4 !breath!y/ | E4
+[V:T] B,4 B,2 F,2 | F,4 F,4 !breath!y/ | A, G, F, G,
+[V:B] B,2 G, F, D,2 B,,2 | B,,4 (C,2 F,,2 !breath!y/ | C,4)
+%
+[V:S] c =B c2 | d c A G F4 !breath!y/ | D E =E F G F B2 |
+w: nhar na luz, li- vra- nos do mal; Deus nos en- vi- ou dos céus,
+[V:C] E4 | E4 D4 !breath!y/ | B, C ^C D B,2 D2 |
+[V:T] A, ^G, A,2 | A,4 B,4 !breath!y/ | B,4 B,2 F,2 |
+[V:B] F,4 | F,4 B,, C, D, F, !breath!y/ | B,2 G, F, D,2 B,,2 |
+%
+[V:S] c B F ^F G4 !breath!y/ | c B A G F G F B | B2 A2 B4 |]
+w: Cris- to,~o~E- ma- nu- el, Ro- cha vi- va de~on- de ma- na lei- te~e mel.
+[V:C] D2 B,2 E4 !breath!y/ | E2 ^C2 D4 | E4 D4 |]
+[V:T] F,2 _A,2 B,4 !breath!y/ | B,4 B,4 | C4 B,4 |]
+[V:B] B,,2 D,2 (E,2 F,2 !breath!y/ | G,2) =E,2 F,4 | [F,4F,,4] [F,4B,,4] |]`
   },
   52: {
     title: "52. Luz eternal é Jesus",
@@ -1333,7 +3627,48 @@ Para termos comunhão
 Com Deus, o Pai, e_o bom Jesus,
 E alcançarmos a salvação,
 Vida eterna e galardão.
-    `
+    `,
+    abc: `X: 52
+T: 52. Luz eternal é Jesus
+Q: 1/8=137
+M: 6/8
+L: 1/8
+%%staves (S C) (T B)
+V:S  clef=treble
+V:C  clef=treble
+V:T  clef=bass
+V:B  clef=bass
+K: C
+%
+[V:S] G ^F G c2 E | G2 C E3 !breath!y/ | D2 E F2 E | C2 D E3 !breath!y/ |
+w: Luz e- ter- nal que vem de Deus É Je- sus, o Re- den- tor;
+w: Deus fez, em nós, sur- gir a luz, Nos- sa men- te~es- cla- re- ceu;
+w: Nós ca- mi- nha- mos nes- sa luz Pa- ra ter- mos co- mu- nhão
+[V:C] E ^D E E2 C | E2 C C3 !breath!y/ | B,2 C B,2 B, | A,2 B, C3 !breath!y/ |
+[V:T] G, A, G, G,2 G, | C2 E, G,3 !breath!y/ | G,2 G, D,2 F, | E,2 G, G,3 !breath!y/ |
+[V:B] C, C, C, C,2 C, | C,2 C, C,3 !breath!y/ | G,,2 G,, G,,2 G,, | A,,2 G,, C,3 !breath!y/ |
+%
+[V:S] G G G ^F2 G | A2 B c3 !breath!y/ | c3/2 B/ A G2 E | D A G E3 !breath!y/ |
+w: É E- le~a Vi- da que, dos céus, Vei- o por gra- ça do Cri- a- dor;
+w: Su- a Pa- la- vra~em nós pro- duz En- ten- di- men- to que vem dos céus,
+w: Com Deus, o Pai, e~o bom Je- sus, E al- can- çar- mos a sal- va- ção,
+[V:C] E E E ^D2 E | F2 F E3 !breath!y/ | A3/2 G/ F E2 C | B,3 C3 !breath!y/ |
+[V:T] C C G, A,2 C | C2 B, A,3 !breath!y/ | C3/2 C/ C C2 G, | F,3 G,3 !breath!y/ |
+[V:B] C, C, C, C,2 C, | F,2 G, A,3 !breath!y/ | F,3/2 F,/ F, G,2 G, | G,,3 C,3 !breath!y/ |
+%
+[V:S] c3/2 B/ A G2 E | D A G HC3 !breath!y/ || [P:Coro] G3 G ^F G | B3 c3 !breath!y/ | B3 B A B |
+w: Gló- ria ao Pai, por Seu gran- de~a- mor.
+w: Que nos re- ve- la os pla- nos Seus. "Vós sois luz do mun- do", dis- se~o gran- de
+w: Vi- da e- ter- na e ga- lar- dão.
+[V:C] C3/2 D/ F G2 C | B,2 G, G,3 !breath!y/ || E3 E ^D E | F3 G3 !breath!y/ | G3 F F F |
+[V:T] A,3/2 B,/ C C2 G, | F,2 F, E,3 !breath!y/ || G,3 G, A, G, | G,3 G,3 !breath!y/ | D3 D C D |
+[V:B] F,3/2 F,/ F, E,2 C, | G,,2 B,, !invertedfermata!C,3 !breath!y/ || C,3 C, C, C, | D,3 E,3 !breath!y/ | G,3 G, G, G, |
+%
+[V:S] c3 d3 !breath!y/ | e3 e d c | c3 B2 !breath!y/ A | G ^F G B c d | c6 |]
+w: Mes- tre. Com a luz ce- les- te po- de- mos, a Deus, a- gra- dar.
+[V:C] E3 G3 !breath!y/ | G3 G G G | A3 D2 !breath!y/ ^D | E ^D E =F E F | E6 |]
+[V:T] C3 B,3 !breath!y/ | C3 C B, C | C3 C2 !breath!y/ C | C2 C =D A, B, | [C6G,6] |]
+[V:B] A,3 G,3 !breath!y/ | C3 C, D, E, | F,3 ^F,2 !breath!y/ F, | G, A, G, G,,2 G,, | C,6 |]`
   },
   53: {
     title: "53. Nós somos luz do mundo",
@@ -1352,7 +3687,50 @@ Assim o Seu povo, na terra, sempre mais brilhará.
 A luz divina, por Cristo, já lhes concedeu;
 São sábios para servir a Deus, Criador,
 São luz para_o mundo de trevas e têm grande_esplendor.
-    `
+    `,
+    abc: `X: 53
+T: 53. Nós somos luz do mundo
+Q: 1/4=88
+M: 4/4
+L: 1/8
+%%staves (S C) (T B)
+V:S  clef=treble
+V:C  clef=treble
+V:T  clef=bass
+V:B  clef=bass
+K: Eb
+%
+[V:S] B4 B2 B2 | e2 d c B2 G2 !breath!y/ | F3 G A2 c2 | B3 G B4 !breath!y/ |
+w: Nós so- mos luz des- te mun- do, nos fa- lou o Sal- va- dor,
+w: Cris- to, o Mes- tre di- vi- no, nos dá sem- pre~o Seu sa- ber,
+w: Deus re- ve- lou aos pe- que- nos os se- gre- dos lá do céu;
+[V:C] E4 D2 E2 | E3 F G2 E2 !breath!y/ | D3 E D2 D2 | E3 E G4 !breath!y/ |
+[V:T] G,4 B,2 B,2 | C3 A, B,2 B,2 !breath!y/ | B,3 B, B,2 A,2 | G,3 B, B,4 !breath!y/ |
+[V:B] E,4 A,2 G,2 | A,3 D, E,2 E,2 !breath!y/ | A,3 G, F,2 B,,2 | E,3 E, E,4 !breath!y/ |
+%
+[V:S] B4 B2 B2 | e2 d c B2 G2 !breath!y/ | F3 G A2 F2 | E6 z2 |
+w: E so- mos sal des- ta ter- ra, por Deus, Cri- a- dor;
+w: En- ten- di- men- to, vir- tu- de, fé, tam- bém po- der;
+w: A luz di- vi- na, por Cris- to, já lhes con- ce- deu;
+[V:C] G4 F2 E2 | E3 F G2 E2 !breath!y/ | E3 E D2 D2 | B,6 z2 |
+[V:T] B,4 B,2 G,2 | A,3 A, B,2 B,2 !breath!y/ | C3 B, B,2 B, A, | G,6 z2 |
+[V:B] E,4 D,2 E,2 | C,3 D, E,2 E,2 !breath!y/ | A,3 G, F,2 B,,2 | E,6 z2 |
+%
+[V:S] d4 d2 d2 | e2 d c B2 e2 | d4 c2 e2 | d6 z2 |
+w: An- te os ho- mens, de- ve- mos sem- pre bri- lhar
+w: Pe- lo Es- pí- ri- to San- to nos gui- a- rá;
+w: São sá- bios pa- ra ser- vir a Deus, Cri- a- dor,
+[V:C] A2 F G A4 | G4 G2 G2 | F4 E2 G2 | F4 G2 F2 |
+[V:T] B,4 B,4 | B,4 B,2 C2 | (C2 B,2) =A,2 A,2 | B,2 _A,2 G,2 A,2 |
+[V:B] F,2 D, E, F,4 | E,4 E,2 C,2 | F,4 F,2 F,,2 | B,,6 z2 |
+%
+[V:S] B4 B2 G B | e2 d c B2 G2 !breath!y/ | F3 G A2 G F | E6 z2 |]
+w: E as bo- as o- bras, ao mun- do, po- de- re- mos mos- trar.
+w: As- sim o Seu po- vo, na ter- ra, sem- pre mais bri- lha- rá.
+w: São luz pa- ra~o mun- do de tre- vas e têm gran- de~es- plen- dor.
+[V:C] E4 F2 E2 | E4 E2 _D2 !breath!y/ | C3 E D2 D2 | B,6 z2 |]
+[V:T] G,4 A,2 B,2 | A,2 B, A, G,2 B,2 !breath!y/ | A,3 B, F,2 B, A, | G,6 z2 |]
+[V:B] E,4 D,2 _D,2 | C,4 E,2 =E,2 !breath!y/ | F,3 B,, B,,2 B,,2 | [E,6E,,6] z2 |]`
   },
   54: {
     title: "54. Um tesouro glorioso achei",
@@ -1376,7 +3754,55 @@ Nada pode jamais destruir.
 Pela santa presença de Deus!
 Sinto_a Vida tomar todo_o meu coração;
 Cristo_é_a Vida que leva aos céus.
-    `
+    `,
+    abc: `X: 54
+T: 54. Um tesouro glorioso achei
+C: Leila Naylor Morris
+Q: 1/4=77
+M: 4/4
+L: 1/8
+%%staves (S C) (T B)
+V:S  clef=treble
+V:C  clef=treble
+V:T  clef=bass
+V:B  clef=bass
+K: F
+%
+[V:S] F3/2 G/ | A2 C3/2 =B,/ C2 F3/2 E/ | D2 G3/2 G/ G2 !breath!y/ G3/2 F/ | E2 G3/2 A/
+w: Um te- sou- ro glo- rio- so a- chei em Je- sus, Um te- sou- ro de~i-
+w: Os te- sou- ros da- qui po- de~a tra- ça ro- er, A fer- ru- gem, tam-
+w: Que~a- le- gri- a eu sin- to por ter sal- va- ção, Pe- la san- ta pre-
+[V:C] C3/2 E/ | F2 A,3/2 ^G,/ A,2 ^C3/2 C/ | D2 D3/2 =C/ D2 !breath!y/ D3/2 D/ | C2 C3/2 C/
+[V:T] A,3/2 C/ | C2 F,3/2 F,/ F,2 F,2 | F,2 G,3/2 A,/ B,2 !breath!y/ G,2 | G,2 E,3/2 F,/
+[V:B] F,3/2 C,/ | F,2 F,3/2 D,/ F,2 A,,2 | B,,2 B,,3/2 A,,/ G,,2 !breath!y/ =B,,2 | C,2 C,2
+%
+[V:S] B2 c3/2 B/ | A6 !breath!y/ A3/2 B/ | c2 =B3/2 d/ c2 c3/2 ^c/ | d2 B3/2 A/ G2 !breath!y/
+w: men- so va- lor; Não é pra- ta nem ou- ro que~ao ho- mem se- duz,
+w: bém, con- su- mir; Mas a- que- les do céu, que i- rei re- ce- ber,
+w: sen- ça de Deus! Sin- to~a Vi- da to- mar to- do~o meu co- ra- ção;
+[V:C] E2 G3/2 G/ | F2 D2 C2 !breath!y/ F3/2 G/ | A2 ^G3/2 _B/ A2 F3/2 _E/ | F2 G3/2 ^F/ G2 !breath!y/
+[V:T] G,2 C2 | C2 B,2 A,2 !breath!y/ C3/2 E/ | F2 D3/2 E/ F2 C2 | B,2 D3/2 C/ D2 !breath!y/
+[V:B] C,2 E,2 | F,6 !breath!y/ F,2 | F,6 A,2 | B,2 G,3/2 A,/ B,2 !breath!y/
+%
+[V:S] A3/2 B/ | c2 A F B2 A3/2 G/ | F6 !breath!y/ || [P:Coro] F3/2 F/ | B2 B3/2 B/ B2 F3/2 G/ |
+w: É a vi- da de Deus, Cri- a- dor.
+w: Na- da po- de ja- mais des- tru- ir. Um te- sou- ro glo- rio- so a-
+w: Cris- to~é~a Vi- da que le- va aos céus.
+[V:C] =F3/2 F/ | F2 F D E2 E3/2 E/ | C6 !breath!y/ || _E3/2 E/ | D2 D3/2 D/ D2 D3/2 _D/ |
+[V:T] C3/2 B,/ | A,2 A,2 C2 C3/2 B,/ | A,6 !breath!y/ || F,3/2 F,/ | F,2 F,3/2 F,/ F,2 F,3/2 F,/ |
+[V:B] F,3/2 D,/ | C,2 D,2 G,2 C,2 | F,6 !breath!y/ || A,,3/2 A,,/ | B,,2 B,,3/2 B,,/ B,,2 B,,3/2 B,,/ |
+%
+[V:S] A6 !breath!y/ A3/2 A/ | G2 G c =B G F D | C4- HC2 !breath!y/ A3/2 B/ |
+w: chei Em Je- sus, o di- vi- no Re- den- tor; _ Na- da
+[V:C] C2 F2 F2 !breath!y/ F3/2 F/ | E2 E E F D =B, B, | C G, G, A, !invertedfermata!B,2 !breath!y/ F3/2 F/ |
+[V:T] F,2 C3/2 D/ C2 !breath!y/ C3/2 C/ | C2 C C D =B, G, F, | E, E, E, F, G,2 !breath!y/ F,3/2 G,/ |
+[V:B] F,2 F,3/2 F,/ F,2 !breath!y/ F,3/2 F,/ | G,2 G, G, G,, G,, G,, G,, | C, C, C, C, !invertedfermata!C,2 !breath!y/ F,3/2 F,/ |
+%
+[V:S] c2 =B3/2 d/ c2 _B3/2 A/ | G3 A HB2 !breath!y/ =B3/2 B/ | c2 F A A G F E | F6 |]
+w: mais pre- ci- o- so en- con- tra- rei; Gran- de gra- ça me fez o Sal- va- dor.
+[V:C] F2 F3/2 F/ F2 F3/2 F/ | F3 ^F G2 !breath!y/ =F3/2 F/ | F2 D F F2 B,2 | C6 |]
+[V:T] A,2 ^G,3/2 G,/ A,2 D3/2 C/ | D3 C D2 !breath!y/ _D2 | C2 A, C D2 G,2 | A,6 |]
+[V:B] F,2 F,3/2 F,/ F,2 F,3/2 F,/ | B,3 A, !invertedfermata!G,2 !breath!y/ _A,2 | =A,2 D,2 B,,2 C,2 | F,,6 |]`
   },
   55: {
     title: "55. Paz seja em vós",
@@ -1401,7 +3827,77 @@ Pelos que_a Ele pediram socorro e salvação.
 E houve grande bonança diante do Seu mandar.
 Nas provas e nas tormentas, n'Ele deveis ter fé;
 Perto está vosso Mestre, que dono de tudo é.
-    `
+    `,
+    abc: `X: 55
+T: 55. Paz seja em vós
+C: Horatio Richmond Palmer
+Q: 1/8=128
+M: 6/8
+L: 1/8
+%%staves (S C) (T B)
+V:S  clef=treble
+V:C  clef=treble
+V:T  clef=bass
+V:B  clef=bass
+K: C
+%
+[V:S] G A G G c e | d3 A2 !breath!y/ c | B A G F2 G | E3- E2 z |
+w: Foi gran- de a tem- pes- ta- de que, no mar, se le- van- tou, _
+w: Re- pre- en- den- do o ven- to, Je- sus a- quie- tou o mar, _
+[V:C] E ^D E E G G | A3 D2 !breath!y/ A | G F E D2 D | C3- C2 z |
+[V:T] G, ^F, G, C C C | C3 C2 !breath!y/ D | D C B, B,2 G, | G,3- G,2 z |
+[V:B] C, C, C, C, E, C, | F,3 F,2 !breath!y/ F, | G, G, G, G,,2 B,, | C,3- C,2 z |
+%
+[V:S] G A G G c e | d3 A2 !breath!y/ c | B A G A2 B | c3- c2 z |
+w: On- das co- bri- am o bar- co e~a to- dos te- mor cau- sou; _
+w: E hou- ve gran- de bo- nan- ça di- an- te do Seu man- dar. _
+[V:C] E ^D E E G G | A3 D2 !breath!y/ A | G F F F2 F | E3- E2 z |
+[V:T] G, ^F, G, C C C | C3 C2 !breath!y/ D | D C B, B, C D | C3- C2 z |
+[V:B] C, C, C, C, E, C, | F,3 F,2 !breath!y/ F, | G, G, G, G,,2 G,, | C,3- C,2 z |
+%
+[V:S] E E E E E E | A3 B3 !breath!y/ | c B A G2 ^F | G3- G2 z |
+w: O Mes- tre~es- ta- va dor- min- do, foi des- per- ta- do,~en- tão, _
+w: Nas pro- vas e nas tor- men- tas, n'E- le de- veis ter fé; _
+[V:C] C C C D D D | C3 D3 !breath!y/ | E E E D2 D | (D3 F2) z |
+[V:T] G, G, G, ^G, G, G, | A,3 E,3 !breath!y/ | A, ^G, A, B,2 A, | (B,3 G,2) z |
+[V:B] C, C, C, B,, B,, B,, | A,,3 ^G,,3 !breath!y/ | A,, B,, C, D,2 D, | (G,,3 B,,2) z |
+%
+[V:S] G A G G c e | d3 A2 !breath!y/ c | B A G A2 B | c3- c2 z ||
+w: Pe- los que~a E- le pe- di- ram so- cor- ro e sal- va- ção. _
+w: Per- to es- tá vos- so Mes- tre, que do- no de tu- do é. _
+[V:C] E ^D E E G G | A3 D2 !breath!y/ A | G F F F2 F | E3- E2 z ||
+[V:T] G, ^F, G, C C C | C3 C2 !breath!y/ D | D C B, B, C D | C3- C2 z ||
+[V:B] C, C, C, C, E, C, | F,3 F,2 !breath!y/ F, | G, G, G, G,,2 G,, | C,3- C,2 z ||
+%
+[V:S] [P:Coro] E E E E E E | F2 F F3 !breath!y/ | D3 D2 D | E6 !breath!y/ |
+w: Ao Seu man- dar san- to~e di- vi- nal, Paz se- ja~em vós;
+[V:C] C C C C C C | B,2 B, B,3 !breath!y/ | B,3 B,2 B, | C6 !breath!y/ |
+[V:T] G, G, G, G, G, G, | G,2 G, G,3 !breath!y/ | F,2 F, F,3 | G,2 G, G,3 !breath!y/ |
+[V:B] C, C, C, C, C, C, | D,2 D, D,3 !breath!y/ | G,,2 G,, G,,3 | C,2 C, C,3 !breath!y/ |
+%
+[V:S] E E E E E E | F2 F F3 !breath!y/ | G3 G2 G | A3- A2 !breath!y/
+w: Ven- tos e ma- res se~a- quie- ta- rão, Paz se- ja~em vós; _
+[V:C] C C C C C C | B,2 B, B,3 !breath!y/ | C3 C2 C | (C3 F2) !breath!y/
+[V:T] G, G, G, G, G, G, | G,2 G, G,3 !breath!y/ | _B,2 B, B,3 | A,2 A, C2 !breath!y/
+[V:B] C, C, C, C, C, C, | D,2 D, D,3 !breath!y/ | E,2 E, E,3 | F,2 F, F,2 !breath!y/
+%
+[V:S] A | B B B B B B | c2 c c2 !breath!y/ c | d d d d c d |
+w: Con- vos- co es- tá o Se- nhor do mar, Por- tan- to, com fé, vós de-
+[V:C] D | G G G E E ^G | A2 A A2 !breath!y/ E | G G G G G G |
+[V:T] C | D D D D D D | E2 E E2 !breath!y/ A, | B, B, B, B, A, B, |
+[V:B] ^F, | G, G, G, ^G, G, E, | A,2 A, A,2 !breath!y/ A, | G, G, G, G, G, G, |
+%
+[V:S] e2 e He2 !breath!y/ G | e2 d c B A | G2 E G3 !breath!y/ | F2 D F3 |
+w: veis re- mar, Pois E- le~es- tá pron- to~a vos sal- var, Ten- de paz,
+[V:C] G2 G G2 !breath!y/ F | G2 G G G F | E2 C E3 !breath!y/ | D2 D D3 |
+[V:T] C2 C C2 !breath!y/ D | C2 B, C C C | C2 G, C3 !breath!y/ | G,2 G, B,3 |
+[V:B] C,2 C, !invertedfermata!C,2 !breath!y/ B,, | C,2 D, E, E, F, | C,2 C, C,3 !breath!y/ | B,,2 B,, G,,3 |
+%
+[V:S] E2 C E2 !breath!y/ G | e2 d c B A | G2 E G3 !breath!y/ | F3 D2 G | E6 |]
+w: ten- de paz; As on- das ces- sam de~en- ca- pe- lar, Paz se- ja~em vós.
+[V:C] C2 C C2 !breath!y/ F | G2 G G G F | E2 C E3 !breath!y/ | D3 B,2 B, | C6 |]
+[V:T] G,2 E, G,2 !breath!y/ D | C2 B, C C C | C2 G, C3 !breath!y/ | G,3 G,2 G, | G,6 |]
+[V:B] C,2 C, C,2 !breath!y/ B,, | C,2 D, E, E, F, | C,2 C, C,3 !breath!y/ | B,,3 G,,2 G,, | [C,6C,,6] |]`
   },
   56: {
     title: "56. Põe em Deus a confiança",
@@ -1425,7 +3921,75 @@ Mas a tua alegria para sempre durará.
     Segue_avante, segue para_os céus;
     Põe em Deus a esperança, sê fiel ao Criador;
     Glória! Glória ao grande Deus!
-    `
+    `,
+    abc: `X: 56
+T: 56. Põe em Deus a confiança
+C: Robert Lowry
+Q: 1/4=82
+M: 4/4
+L: 1/8
+%%staves (S C) (T B)
+V:S  clef=treble
+V:C  clef=treble
+V:T  clef=bass
+V:B  clef=bass
+K: Eb
+%
+[V:S] G2 G2 B3/2 A/ G3/2 A/ | B4 e2 !breath!y/ d c | B2 c2 B2 G2 | F6 z2 |
+w: Põe em Deus a con- fi- an- ça, se- gue sem- pre a Je- sus;
+w: Mes- mo que os a- nos pas- sem, Seu a- mor não pas- sa- rá;
+w: Fir- me na fi- el pro- mes- sa, ao mal po- des re- sis- tir;
+[V:C] E2 E2 G3/2 F/ E3/2 F/ | G4 G2 !breath!y/ B A | G2 E2 E2 E2 | D6 z2 |
+[V:T] B,2 B,2 B,3/2 B,/ B,3/2 B,/ | B,4 B,2 !breath!y/ B, C | E2 E2 E2 B,2 | B,6 z2 |
+[V:B] E,2 E,2 E,3/2 E,/ E,3/2 E,/ | E,4 E,2 !breath!y/ E, E, | E,2 A,2 G,2 E,2 | B,,6 z2 |
+%
+[V:S] G2 G2 B3/2 A/ G3/2 A/ | B4 e2 !breath!y/ e e | d2 c2 B2 =A2 | B4 z2
+w: E- le é a Es- pe- ran- ça que à gló- ria te con- duz;
+w: Céus e ter- ra tam- bém pas- sam, mas o Ver- bo fir- me~es- tá.
+w: Não há na- da que im- pe- ça tu- a gló- ria no por- vir;
+[V:C] E2 E2 G3/2 F/ E3/2 F/ | G4 G2 !breath!y/ G G | F2 E2 D2 E2 | D4 z2
+[V:T] B,2 B,2 B,3/2 B,/ B,3/2 B,/ | B,4 B,2 !breath!y/ B, B, | B,2 =A,2 B,2 C2 | B,4 z2
+[V:B] E,2 E,2 E,3/2 E,/ E,3/2 E,/ | E,4 E,2 !breath!y/ E, E, | F,2 F,2 F,2 F,2 | B,,4 z2
+%
+[V:S] B B | e2 e2 B2 G2 | A4 c2 !breath!y/ c c | B2 B2 A2 F2 | G4 z2
+w: Não va- ci- les, mas con- fi- a, pois e- ter- no~é Seu po- der;
+w: Vin- do~as tre- vas so- bre~o mun- do e, do sol, ces- san- do~a luz,
+w: Eis que per- to~es- tá o di- a em que tu- do ces- sa- rá,
+[V:C] F D | E2 G2 G2 E2 | E4 E2 !breath!y/ E E | E2 G2 F2 D2 | E4 z2
+[V:T] D B, | B,2 B,2 E2 B,2 | C4 A,2 !breath!y/ A, A, | G,2 E2 D2 B,2 | B,4 z2
+[V:B] B, A, | G,2 E,2 E,2 E,2 | A,,4 A,,2 !breath!y/ A,, A,, | B,,2 B,,2 B,,2 B,,2 | E,4 z2
+%
+[V:S] B B | e2 e2 B2 G2 | A4 c2 !breath!y/ c c | B2 B2 A2 F2 | [1,2 HE8 !breath!y/ :| [3 E4 z2 ||
+w: Nos pe- ri- gos E- le~en- vi- a os Seus an- jos te sus- ter.
+w: Cris- to, por a- mor pro- fun- do, ao Seu rei- no te con- duz.
+w: Mas a tu- a a- le- gri- a pa- ra sem- pre du- ra- * rá.
+[V:C] F D | E2 G2 G2 E2 | E4 E2 !breath!y/ E E | E2 E2 D2 D2 | [1,2 !invertedfermata!B,8 !breath!y/ :| [3 B,4 z2 ||
+[V:T] D B, | B,2 B,2 E2 _D2 | C4 A,2 !breath!y/ A, A, | G,2 G,2 F,2 A,2 | [1,2 HG,8 !breath!y/ :| [3 G,4 z2 ||
+[V:B] B, A, | G,2 E,2 E,2 E,2 | A,,4 A,,2 !breath!y/ A,, A,, | B,,2 B,,2 B,,2 B,,2 | [1,2 !invertedfermata!E,8 !breath!y/ :| [3 E,4 z2 ||
+%
+[V:S] [P:Final] B3/2 A/ | G3/2 G/ G3/2 G/ G3/2 F/ E3/2 F/ | G3/2 A/ B3/2 c/ B2 !breath!y/
+w: Põe em Deus a con- fi- an- ça, sê fi- el ao Re- den- tor;
+[V:C] B,3/2 F/ | E3/2 E/ E3/2 E/ E3/2 B,/ B,3/2 D/ | E3/2 F/ G3/2 A/ G2 !breath!y/
+[V:T] F,3/2 B,/ | B,3/2 B,/ B,3/2 B,/ B,3/2 A,/ G,3/2 A,/ | B,3/2 B,/ E3/2 E/ E2 !breath!y/
+[V:B] D,3/2 D,/ | E,3/2 E,/ E,3/2 E,/ E,3/2 E,/ E,3/2 B,,/ | E,3/2 E,/ E,3/2 E,/ E,2 !breath!y/
+%
+[V:S] B3/2 B/ | e2 B2 c3/2 B/ A3/2 G/ | F6 !breath!y/
+w: Se- gue~a- van- te, se- gue pa- ra~os céus;
+[V:C] G3/2 G/ | G2 G2 A3/2 G/ F3/2 E/ | D6 !breath!y/
+[V:T] E3/2 E/ | B,2 E2 E3/2 E/ B,3/2 B,/ | B,6 !breath!y/
+[V:B] E,3/2 E,/ | E,2 E,2 E,3/2 E,/ D,3/2 E,/ | B,,6 !breath!y/
+%
+[V:S] B3/2 A/ | G3/2 G/ G3/2 G/ G3/2 F/ E3/2 F/ | G3/2 A/ B3/2 c/ B2 !breath!y/
+w: Põe em Deus a es- pe- ran- ça, sê fi- el ao Cri- a- dor;
+[V:C] D3/2 F/ | E3/2 E/ E3/2 E/ E3/2 B,/ B,3/2 D/ | E3/2 F/ G3/2 A/ G2 !breath!y/
+[V:T] F,3/2 B,/ | B,3/2 B,/ B,3/2 B,/ B,3/2 A,/ G,3/2 A,/ | B,3/2 B,/ E3/2 E/ E2 !breath!y/
+[V:B] B,,3/2 D,/ | E,3/2 E,/ E,3/2 E,/ E,3/2 E,/ E,3/2 B,,/ | E,3/2 E,/ E,3/2 E,/ E,2 !breath!y/
+%
+[V:S] B3/2 B/ | e2 B3/2 A/ G2 F2 | E6 z2 |]
+w: Gló- ria! Gló- ria ao gran- de Deus!
+[V:C] G3/2 G/ | G2 E3/2 F/ E2 D2 | B,6 z2 |]
+[V:T] E3/2 E/ | B,2 E3/2 C/ B,2 A,2 | G,6 z2 |]
+[V:B] E,3/2 E,/ | E,2 G,3/2 A,/ B,2 B,,2 | E,6 z2 |]`
   },
   57: {
     title: "57. É estreita a porta para a salvação",
@@ -1449,7 +4013,55 @@ A segui-Lo pela fé.
 Agrademos ao Senhor;
 Toda_a nossa vida vamos consagrar
 Ao divino Redentor.
-    `
+    `,
+    abc: `X: 57
+T: 57. É estreita a porta para a salvação
+C: Lewis Edgar Jones
+Q: 1/4=81
+M: 4/4
+L: 1/8
+%%staves (S C) (T B)
+V:S  clef=treble
+V:C  clef=treble
+V:T  clef=bass
+V:B  clef=bass
+K: Db
+%
+[V:S] A3/2 B/ A3/2 G/ F2 A2 | A3/2 G/ G3/2 F/ G4 !breath!y/ | c3/2 =B/ c3/2 _B/
+w: É es- trei- ta~a por- ta pa- ra~a sal- va- ção, Dis- se~o nos- so
+w: Ó ir- mãos que- ri- dos, Cris- to,~o Sal- va- dor, To- do- Po- de-
+w: Aos de- se- jos nos- sos va- mos re- nun- ciar, A- gra- de- mos
+[V:C] F3/2 G/ F3/2 E/ D2 F2 | F3/2 E/ E3/2 =D/ E4 !breath!y/ | G3/2 G/ G3/2 G/
+[V:T] D3/2 D/ D3/2 A,/ A,2 D2 | D3/2 C/ C3/2 =B,/ C4 !breath!y/ | E3/2 =D/ E3/2 _D/
+[V:B] D,3/2 D,/ D,3/2 D,/ D,2 D,2 | A,,3/2 A,,/ A,,3/2 A,,/ A,,4 !breath!y/ | A,3/2 A,/ A,3/2 A,/
+%
+[V:S] A2 B2 | A6 z2 | A3/2 B/ A3/2 G/ F2 A2 | d3/2 e/ d3/2 c/ B4 !breath!y/ |
+w: Re- den- tor; O ca- mi- nho lar- go le- va~à per- di- ção,
+w: ro- so é; Tão so- men- te nós de- ve- mos nos dis- por
+w: ao Se- nhor; To- da~a nos- sa vi- da va- mos con- sa- grar
+[V:C] G2 G2 | F2 D E F2 z2 | F3/2 G/ F3/2 E/ D2 F2 | D3/2 D/ D3/2 D/ D4 !breath!y/ |
+[V:T] C2 C2 | D2 F, G, A,2 z2 | D3/2 D/ D3/2 A,/ A,2 D2 | A,3/2 A,/ A,3/2 A,/ G,4 !breath!y/ |
+[V:B] A,2 A,,2 | D,2 D, D, D,2 z2 | D,3/2 D,/ D,3/2 D,/ D,2 D,2 | F,3/2 F,/ F,3/2 F,/ G,4 !breath!y/ |
+%
+[V:S] c3/2 =B/ c3/2 _B/ A2 e2 | d6 z2 || [P:Coro] F3/2 G/ A3/2 B/ A2 d2 | c6 z2 |
+w: En- si- nou o Sal- va- dor.
+w: A se- gui- Lo pe- la fé. Por- fi- e- mos por an- dar
+w: Ao di- vi- no Re- den- tor.
+[V:C] G3/2 G/ G3/2 G/ G2 G2 | F6 z2 || D3/2 E/ F3/2 G/ F2 F2 | G2 G2 G2 z2 |
+[V:T] E3/2 =D/ E3/2 _D/ C2 C2 | A,6 z2 || A,3/2 A,/ D3/2 D/ D2 A,2 | A,2 E2 E2 z2 |
+[V:B] A,3/2 A,/ A,3/2 A,/ A,2 A,,2 | D,6 z2 || D,3/2 D,/ D,3/2 D,/ D,2 D,2 | A,,2 A,,2 A,2 z2 |
+%
+[V:S] E3/2 F/ G3/2 A/ B2 c2 | A6 z2 | d3/2 e/ d3/2 B/ A2 F2 |
+w: Nos ca- mi- nhos do Se- nhor E al- can- ça- re- mos
+[V:C] C3/2 D/ E3/2 F/ G2 G2 | F2 D E F2 z2 | F3/2 G/ F3/2 G/ F2 D2 |
+[V:T] A,3/2 A,/ C3/2 D/ C2 E2 | D2 F, G, A,2 z2 | A,3/2 A,/ A,3/2 G,/ A,2 A,2 |
+[V:B] A,,3/2 A,,/ A,,3/2 A,,/ A,,2 A,,2 | D,2 D, D, D,2 z2 | D,3/2 D,/ D,3/2 D,/ D,2 D,2 |
+%
+[V:S] B3/2 B/ B3/2 c/ d4 !breath!y/ | c3/2 =B/ c3/2 _B/ A2 e2 | d6 z2 |]
+w: vi- da e- ter- nal Com Deus Pai, o Cri- a- dor.
+[V:C] D3/2 D/ D3/2 D/ G4 !breath!y/ | G3/2 G/ G3/2 G/ G2 G2 | F6 z2 |]
+[V:T] G,3/2 G,/ G,3/2 A,/ B,4 !breath!y/ | E3/2 =D/ E3/2 _D/ C2 C2 | A,6 z2 |]
+[V:B] G,3/2 G,/ G,3/2 G,/ G,4 !breath!y/ | A,3/2 A,/ A,3/2 A,/ A,2 A,,2 | D,6 z2 |]`
   },
   58: {
     title: "58. Sou crente em Jesus",
@@ -1473,7 +4085,47 @@ Nada poderá jamais me abater.
 Irei com Cristo Jesus reinar;
 Serei ditoso, mui feliz,
 No glorioso, santo, celestial país.
-    `
+    `,
+    abc: `X: 58
+T: 58. Sou crente em Jesus
+C: William Batchelder Bradbury
+Q: 1/4=87
+M: 4/4
+L: 1/8
+%%staves (S C) (T B)
+V:S  clef=treble
+V:C  clef=treble
+V:T  clef=bass
+V:B  clef=bass
+K: D
+%
+[V:S] A2 | F3 E D2 A2 | B2 G2 G2 !breath!y/ B2 | A3 F F2 E D | F2 F2 HE2 !breath!y/
+w: Je- sus me gui- a com a- mor, Na fé, na paz e no Seu te- mor;
+w: Só a Je- sus me~a- pe- ga- rei E mal ne- nhum eu re- ce- a- rei;
+w: Ao fim do meu pe- re- gri- nar, I- rei com Cris- to Je- sus rei- nar;
+[V:C] F2 | D3 A, A,2 D2 | D2 D2 D2 !breath!y/ G2 | F3 D D2 D2 | D2 D2 C2 !breath!y/
+[V:T] A,2 | A,3 G, F,2 F,2 | G,2 B,2 B,2 !breath!y/ D2 | D3 A, A,2 G, F, | A,2 A,2 A,2 !breath!y/
+[V:B] D,2 | D,3 D, D,2 D,2 | G,2 G,2 G,2 !breath!y/ G,2 | D,3 D, D,2 D,2 | A,,2 A,,2 !invertedfermata!A,,2 !breath!y/
+%
+[V:S] A2 | F3 E D2 A2 | B2 G2 Hd2 !breath!y/ c B | A2 F2 F E D E | F3 E HD2 !breath!y/ ||
+w: Meu ser, de- se- jo con- sa- grar A Je- sus, que vei- o pa- ra me sal- var.
+w: Con- fi- o sem- pre~em Seu po- der, Na- da po- de- rá ja- mais me a- ba- ter.
+w: Se- rei di- to- so, mui fe- liz, No glo- rio- so, san- to, ce- les- tial pa- ís.
+[V:C] E2 | D3 A, A,2 D2 | D2 D2 G2 !breath!y/ G2 | F2 D2 D C B, C | D3 C !invertedfermata!D2 !breath!y/ ||
+[V:T] A,2 | A,3 G, F,2 F,2 | G,2 B,2 B,2 !breath!y/ D2 | D2 A,2 F,2 F,2 | A,3 G, F,2 !breath!y/ ||
+[V:B] C,2 | D,3 D, D,2 D,2 | G,2 G,2 !invertedfermata!G,2 !breath!y/ G,,2 | A,,2 A,,2 B,,2 B,,2 | A,,3 A,, !invertedfermata!D,2 !breath!y/ ||
+%
+[V:S] [P:Coro] A2 | A2 d2 c2 e2 | d2 c B A2 !breath!y/ B2 | A2 F2 F E D E | F2 F2 HE2 !breath!y/
+w: Sou cren- te em Je- sus, meu Se- nhor, A E- le sem- pre o- be- de- ce- rei;
+[V:C] E2 | F2 D2 E2 A2 | A2 G2 F2 !breath!y/ D2 | D2 D2 D C B, C | D2 A,2 C2 !breath!y/
+[V:T] A,2 | A,2 A,2 A,2 C2 | D2 D2 D2 !breath!y/ G,2 | F,2 A,2 B,2 F, E, | D,2 D,2 E,2 !breath!y/
+[V:B] C,2 | D,2 F,2 A,2 G,2 | F,2 G,2 D,2 !breath!y/ D,2 | D,2 D,2 B,,2 B,,2 | A,,2 A,,2 !invertedfermata!A,,2 !breath!y/
+%
+[V:S] A2 | A2 d2 c2 e2 | d2 c B A2 !breath!y/ B2 | A2 F2 F E D E | F3 E HD2 |]
+w: Te- rei em mim Seu san- to a- mor E,~ao fim, rei- nar com E- le po- de- rei.
+[V:C] E2 | D2 D2 E2 A2 | A2 G2 F2 !breath!y/ D2 | D2 D2 D C B, C | D3 C A,2 |]
+[V:T] G,2 | F,2 A,2 A,2 C2 | D2 D2 D2 !breath!y/ G,2 | F,2 A,2 B,2 F, E, | A,3 G, F,2 |]
+[V:B] C,2 | D,2 F,2 A,2 G,2 | F,2 G,2 D,2 !breath!y/ D,2 | D,2 D,2 B,,2 B,,2 | A,,3 A,, !invertedfermata!D,2 |]`
   },
   59: {
     title: "59. Faz-me mais perseverante",
@@ -1497,7 +4149,46 @@ Chegarei até o fim.
 Tua lei e Teu querer;
 Amo Tua santidade
 Que me faz resplandecer.
-    `
+    `,
+    abc: `X: 59
+T: 59. Faz-me mais perseverante
+Q: 1/4=73
+M: 3/4
+L: 1/8
+%%staves (S C) (T B)
+V:S  clef=treble
+V:C  clef=treble
+V:T  clef=bass
+V:B  clef=bass
+K: F
+%
+[V:S] F3/2 A/ | c3 d c3/2 B/ | B A3 !breath!y/ B3/2 A/ | G3 D E3/2 A/ | G4 !breath!y/
+w: Ó Se- nhor, con- duz- me~a- van- te Nes- ta sen- da de a- mor,
+w: Pe- lo~Es- pí- ri- to di- vi- no, Teu a- mor a- cres- ce~em mim;
+w: A- mo Tu- a sã ver- da- de, Tu- a lei e Teu que- rer;
+[V:C] F3/2 F/ | A3 F F3/2 D/ | C4 !breath!y/ G3/2 F/ | D3 D C3/2 F/ | E4 !breath!y/
+[V:T] A,3/2 C/ | C3 B, A,3/2 B,/ | C4 !breath!y/ C3/2 C/ | G,3 G, G,3/2 C/ | B,4 !breath!y/
+[V:B] F,3/2 F,/ | F,3 F, F,3/2 F,/ | F,4 !breath!y/ E,3/2 F,/ | B,,3 B,, C,3/2 C,/ | C,4 !breath!y/
+%
+[V:S] F3/2 G/ | A3 A B3/2 B/ | B D3 !breath!y/ d3/2 d/ | c3 A A3/2 G/ | F4 !breath!y/ ||
+w: Ao des- ti- no, mui bri- lhan- te, De ri- que- za e~es- plen- dor.
+w: Só por Teu glo- rio- so~en- si- no, Che- ga- rei a- té o fim.
+w: A- mo Tu- a san- ti- da- de Que me faz res- plan- de- cer.
+[V:C] F3/2 E/ | F3 _E D3/2 C/ | B,4 !breath!y/ F3/2 F/ | F3 F F3/2 E/ | F4 !breath!y/ ||
+[V:T] A,3/2 B,/ | C3 C B,3/2 F,/ | F,4 !breath!y/ ^G,3/2 G,/ | A,3 C C3/2 B,/ | A,4 !breath!y/ ||
+[V:B] F,3/2 F,/ | F,3 F, B,,3/2 B,,/ | B,,4 !breath!y/ =B,,3/2 B,,/ | C,3 C, C,3/2 C,/ | F,4 !breath!y/ ||
+%
+[V:S] [P:Coro] A3/2 F/ | G3 B B3/2 d/ | c c3 !breath!y/ A3/2 F/ | G3 B d3/2 d/ | c4 !breath!y/
+w: Faz- me mais per- se- ve- ran- te Nes- ta gra- ça, ó Se- nhor;
+[V:C] F3/2 C/ | E3 E E3/2 E/ | F4 !breath!y/ F3/2 C/ | E3 E E3/2 E/ | F4 !breath!y/
+[V:T] C3/2 A,/ | C3 G, G,3/2 B,/ | A,4 !breath!y/ C3/2 A,/ | B,3 G, B,3/2 B,/ | A,4 !breath!y/
+[V:B] F,3/2 F,/ | C,3 C, C,3/2 C,/ | F,4 !breath!y/ F,3/2 F,/ | C,3 C, C,3/2 C,/ | F,4 !breath!y/
+%
+[V:S] A3/2 B/ | A3 F E3/2 F/ | G B3 !breath!y/ d3/2 d/ | c3 A A3/2 G/ | F4 |]
+w: Eu a- guar- do, con- fi- an- te, Teus te- sou- ros de a- mor.
+[V:C] F3/2 F/ | F3 C C3/2 C/ | D4 !breath!y/ F3/2 F/ | F3 F E3/2 E/ | C4 |]
+[V:T] C3/2 D/ | C3 C B,3/2 A,/ | G,4 !breath!y/ ^G,3/2 G,/ | A,3 C C3/2 B,/ | A,4 |]
+[V:B] F,3/2 F,/ | F,3 A, G,3/2 F,/ | B,,4 !breath!y/ =B,,3/2 B,,/ | C,3 C, C,3/2 C,/ | F,,4 |]`
   },
   60: {
     title: "60. Oh! Vem a Jesus",
@@ -1515,7 +4206,47 @@ Da graça e da santidade, Jesus pode te revestir.
 
 3. Propósito firme_e constante esteja em teu coração;
 Jesus não te quer vacilante; há n'Ele real salvação.
-    `
+    `,
+    abc: `X: 60
+T: 60. Oh! Vem a Jesus
+C: James Milton Black
+Q: 1/8=129
+M: 6/8
+L: 1/8
+%%staves (S C) (T B)
+V:S  clef=treble
+V:C  clef=treble
+V:T  clef=bass
+V:B  clef=bass
+K: F
+%
+[V:S] C | C F A c A F | F3 E2 !breath!y/ C | C E G B c3/2 B/ | A3- A2 !breath!y/
+w: Re- jei- ta o mal des- te mun- do e vem a Je- sus te~en- tre- gar, _
+w: Re- jei- ta do mun- do~a vai- da- de, pois e- la te quer se- du- zir; _
+w: Pro- pó- si- to fir- me~e cons- tan- te es- te- ja em teu co- ra- ção, _
+[V:C] C | C C F F F C | C3 C2 !breath!y/ C | C C E E G3/2 G/ | F3- F2 !breath!y/
+[V:T] A, | A, A, C A, C A, | A,3 G,2 !breath!y/ E, | E, G, C G, B,3/2 C/ | C3- C2 !breath!y/
+[V:B] F, | F, F, F, F, F, F, | C,3 C,2 !breath!y/ C, | C, C, C, C, E,3/2 E,/ | F,3- F,2 !breath!y/
+%
+[V:S] C | C F A c A F | (G2 A) HB2 !breath!y/ G | F E F A A3/2 G/ | F3- F2 !breath!y/ ||
+w: Seu san- to a- mor é pro- fun- _ do; Je- sus quer te a- ben- ço- ar. _
+w: Da gra- ça e da san- ti- da- _ de, Je- sus po- de te re- ves- tir. _
+w: Je- sus não te quer va- ci- lan- _ te; há n'E- le re- al sal- va- ção. _
+[V:C] C | C C F F F C | (D2 C) D2 !breath!y/ D | C C C F E3/2 E/ | F3- F2 !breath!y/ ||
+[V:T] A, | A, A, C A, C A, | (G,2 ^F,) G,2 !breath!y/ G, | A, G, A, C C3/2 B,/ | A,3- A,2 !breath!y/ ||
+[V:B] F, | F, F, F, F, F, F, | (B,,2 A,,) !invertedfermata!G,,2 !breath!y/ B,, | C, C, C, C, C,3/2 C,/ | F,3- F,2 !breath!y/ ||
+%
+[V:S] [P:Coro] F | B3 B2 B | A3- A2 !breath!y/ c | =B B B B c d | c3- c2 !breath!y/
+w: Oh! Vem a Je- sus, _ Que por nós mor- reu so- bre~a cruz; _
+[V:C] _E | D3 F2 F | F3- F2 !breath!y/ F | F F F F E F | E3- E2 !breath!y/
+[V:T] A, | F, G, A, B,2 D | C A, B, C2 !breath!y/ A, | D D D D C =B, | G,3- G,2 !breath!y/
+[V:B] C, | B,,3 D,2 B,, | F,3 F,2 !breath!y/ F, | G, G, G, G, G, G, | C,3- C,2 !breath!y/
+%
+[V:S] c | c A A A G F | G2 A HB2 !breath!y/ G | F E F A A3/2 G/ | F3- F2 |]
+w: Seu san- gue pre- cio- so~E- le der- ra- mou E com Deus nos re- con- ci- liou. _
+[V:C] G | F F F _E E E | D2 C D2 !breath!y/ D | C C C F E3/2 E/ | C3- C2 |]
+[V:T] B, | A, C C C B, A, | G,2 ^F, G,2 !breath!y/ G, | A, G, A, C C3/2 B,/ | A,3- A,2 |]
+[V:B] E, | F, F, F, F, F, F, | B,,2 A,, !invertedfermata!G,,2 !breath!y/ B,, | C, C, C, C, C,3/2 C,/ | F,,3- F,,2 |]`
   },
   61: {
     title: "61. A minha alma deseja ver-Te",
