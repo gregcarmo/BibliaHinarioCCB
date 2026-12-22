@@ -1,9 +1,19 @@
 // App.js
-import React, { useState } from "react";
+import React, { useMemo, useState, useCallback } from "react";
 import { NavigationContainer, DarkTheme, DefaultTheme, useTheme } from "@react-navigation/native";
 import { createMaterialTopTabNavigator } from "@react-navigation/material-top-tabs";
 import { createNativeStackNavigator } from "@react-navigation/native-stack";
-import { View, TouchableOpacity, Text, StyleSheet, ScrollView, StatusBar, TextInput, useColorScheme } from "react-native";
+import {
+  View,
+  TouchableOpacity,
+  Text,
+  StyleSheet,
+  ScrollView,
+  FlatList,
+  StatusBar,
+  TextInput,
+  useColorScheme,
+} from "react-native";
 import { bookContent } from "./bookContent";
 import { hinoContent } from "./hinoContent";
 import { SafeAreaProvider, useSafeAreaInsets } from "react-native-safe-area-context";
@@ -13,50 +23,93 @@ import { abcjsBase64 } from "./assets/abcjs-base64";
 const Stack = createNativeStackNavigator();
 const Tab = createMaterialTopTabNavigator();
 
+const normalizeString = (str) =>
+  str
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .toLowerCase();
+
+// Pre-computed search indexes (avoid normalizing 66 books / 486 hinos on every keystroke)
+const ALL_BOOKS = Object.keys(bookContent).map((bookId) => ({
+  id: bookId,
+  num: Number(bookId),
+  title: bookContent[bookId].title,
+  normTitle: normalizeString(bookContent[bookId].title),
+}));
+
+const ALL_HINOS = Object.keys(hinoContent).map((hinoId) => ({
+  id: hinoId,
+  title: hinoContent[hinoId].title,
+  normTitle: normalizeString(hinoContent[hinoId].title),
+}));
+
 // Home Screen Component (Book Selection)
 const HomeScreen = ({ navigation }) => {
   const { colors } = useTheme();
   const colorScheme = useColorScheme();
   const [searchQuery, setSearchQuery] = useState("");
 
-  const normalizeString = (str) => {
-    return str.normalize("NFD").replace(/[\u0300-\u036f]/g, "");
-  };
-
   const handleBookPress = (bookId) => {
     navigation.navigate("ChapterSelection", { bookId });
-    setSearchQuery(""); // Clear the search
+    setSearchQuery("");
   };
 
-  const filteredBooks = Object.keys(bookContent).filter((bookId) => normalizeString(bookContent[bookId].title.toLowerCase()).includes(normalizeString(searchQuery.toLowerCase())));
+  const { oldTestament, newTestament } = useMemo(() => {
+    const q = normalizeString(searchQuery.trim());
+    const filtered = q ? ALL_BOOKS.filter((b) => b.normTitle.includes(q)) : ALL_BOOKS;
+    return {
+      oldTestament: filtered.filter((b) => b.num <= 39),
+      newTestament: filtered.filter((b) => b.num > 39),
+    };
+  }, [searchQuery]);
 
   return (
     <View style={[styles.container, { backgroundColor: colors.background }]}>
       <StatusBar barStyle="light-content" backgroundColor="#4A90E2" />
-      <TextInput style={[styles.searchBar, { color: colors.text, backgroundColor: colorScheme === "dark" ? "#333" : "#eee", borderColor: "#4A90E2" }]} placeholder="Pesquisar" placeholderTextColor="#888" value={searchQuery} onChangeText={setSearchQuery} />
-      <ScrollView contentContainerStyle={[styles.buttonContainer, { backgroundColor: colors.background }]} keyboardShouldPersistTaps={"handled"}>
+      <View style={styles.searchWrapper}>
+        <TextInput
+          style={[
+            styles.searchBar,
+            {
+              color: colors.text,
+              backgroundColor: colorScheme === "dark" ? "#333" : "#eee",
+              borderColor: "#4A90E2",
+            },
+          ]}
+          placeholder="Pesquisar livro"
+          placeholderTextColor="#888"
+          value={searchQuery}
+          onChangeText={setSearchQuery}
+        />
+        {searchQuery.length > 0 && (
+          <TouchableOpacity style={styles.clearButton} onPress={() => setSearchQuery("")}>
+            <Text style={styles.clearButtonText}>✕</Text>
+          </TouchableOpacity>
+        )}
+      </View>
+      <ScrollView
+        style={{ flex: 1, width: "100%" }}
+        contentContainerStyle={[styles.buttonContainer, { backgroundColor: colors.background }]}
+        keyboardShouldPersistTaps="handled"
+      >
         {/* Left Column */}
         <View style={styles.column}>
           <Text style={[styles.contentTitle, { color: colors.text }]}>Antigo{"\n"}Testamento</Text>
-          {filteredBooks
-            .filter((bookId) => bookId <= 39)
-            .map((bookId) => (
-              <TouchableOpacity key={bookId} style={styles.button} onPress={() => handleBookPress(bookId)}>
-                <Text style={styles.buttonText}>{bookContent[bookId].title}</Text>
-              </TouchableOpacity>
-            ))}
+          {oldTestament.map((book) => (
+            <TouchableOpacity key={book.id} style={styles.button} onPress={() => handleBookPress(book.id)}>
+              <Text style={styles.buttonText}>{book.title}</Text>
+            </TouchableOpacity>
+          ))}
         </View>
 
         {/* Right Column */}
         <View style={styles.column}>
           <Text style={[styles.contentTitle, { color: colors.text }]}>Novo{"\n"}Testamento</Text>
-          {filteredBooks
-            .filter((bookId) => bookId > 39)
-            .map((bookId) => (
-              <TouchableOpacity key={bookId} style={styles.button} onPress={() => handleBookPress(bookId)}>
-                <Text style={styles.buttonText}>{bookContent[bookId].title}</Text>
-              </TouchableOpacity>
-            ))}
+          {newTestament.map((book) => (
+            <TouchableOpacity key={book.id} style={styles.button} onPress={() => handleBookPress(book.id)}>
+              <Text style={styles.buttonText}>{book.title}</Text>
+            </TouchableOpacity>
+          ))}
         </View>
       </ScrollView>
     </View>
@@ -69,54 +122,31 @@ const ChapterSelectionScreen = ({ navigation, route }) => {
   const { bookId } = route.params;
   const book = bookContent[bookId];
 
-  // Get the list of chapter IDs for the book
-  const chapterIds = Object.keys(book.chapters).map((id) => parseInt(id));
-
-  // Create arrays for four columns
-  const column1Chapters = chapterIds.filter((_, index) => index % 4 === 0);
-  const column2Chapters = chapterIds.filter((_, index) => index % 4 === 1);
-  const column3Chapters = chapterIds.filter((_, index) => index % 4 === 2);
-  const column4Chapters = chapterIds.filter((_, index) => index % 4 === 3);
+  const columns = useMemo(() => {
+    const chapterIds = Object.keys(book.chapters).map((id) => parseInt(id, 10));
+    return [0, 1, 2, 3].map((col) => chapterIds.filter((_, idx) => idx % 4 === col));
+  }, [book]);
 
   return (
     <View style={[styles.container, { backgroundColor: colors.background }]}>
       <Text style={[styles.bookTitle, { color: colors.text }]}>Capítulos</Text>
-      <ScrollView contentContainerStyle={[styles.buttonContainer, { backgroundColor: colors.background }]}>
-        {/* Column 1 */}
-        <View style={styles.columnSmall}>
-          {column1Chapters.map((chapterId) => (
-            <TouchableOpacity key={chapterId} style={styles.button} onPress={() => navigation.navigate("BookContent", { bookId, chapterId })}>
-              <Text style={styles.buttonText}>{book.chapters[chapterId]?.title || `Capítulo ${chapterId}`}</Text>
-            </TouchableOpacity>
-          ))}
-        </View>
-
-        {/* Column 2 */}
-        <View style={styles.columnSmall}>
-          {column2Chapters.map((chapterId) => (
-            <TouchableOpacity key={chapterId} style={styles.button} onPress={() => navigation.navigate("BookContent", { bookId, chapterId })}>
-              <Text style={styles.buttonText}>{book.chapters[chapterId]?.title || `Capítulo ${chapterId}`}</Text>
-            </TouchableOpacity>
-          ))}
-        </View>
-
-        {/* Column 3 */}
-        <View style={styles.columnSmall}>
-          {column3Chapters.map((chapterId) => (
-            <TouchableOpacity key={chapterId} style={styles.button} onPress={() => navigation.navigate("BookContent", { bookId, chapterId })}>
-              <Text style={styles.buttonText}>{book.chapters[chapterId]?.title || `Capítulo ${chapterId}`}</Text>
-            </TouchableOpacity>
-          ))}
-        </View>
-
-        {/* Column 4 */}
-        <View style={styles.columnSmall}>
-          {column4Chapters.map((chapterId) => (
-            <TouchableOpacity key={chapterId} style={styles.button} onPress={() => navigation.navigate("BookContent", { bookId, chapterId })}>
-              <Text style={styles.buttonText}>{book.chapters[chapterId]?.title || `Capítulo ${chapterId}`}</Text>
-            </TouchableOpacity>
-          ))}
-        </View>
+      <ScrollView
+        style={{ flex: 1, width: "100%" }}
+        contentContainerStyle={[styles.buttonContainer, { backgroundColor: colors.background }]}
+      >
+        {columns.map((colChapters, colIdx) => (
+          <View key={colIdx} style={styles.columnSmall}>
+            {colChapters.map((chapterId) => (
+              <TouchableOpacity
+                key={chapterId}
+                style={styles.button}
+                onPress={() => navigation.navigate("BookContent", { bookId, chapterId })}
+              >
+                <Text style={styles.buttonText}>{book.chapters[chapterId]?.title || `Capítulo ${chapterId}`}</Text>
+              </TouchableOpacity>
+            ))}
+          </View>
+        ))}
       </ScrollView>
     </View>
   );
@@ -127,23 +157,34 @@ const BookContentScreen = ({ route, navigation }) => {
   const { colors } = useTheme();
   const { bookId, chapterId } = route.params;
   const chapter = bookContent[bookId].chapters[chapterId];
-  const chapterIds = Object.keys(bookContent[bookId].chapters).map((id) => parseInt(id));
+  const chapterIds = useMemo(
+    () => Object.keys(bookContent[bookId].chapters).map((id) => parseInt(id, 10)),
+    [bookId]
+  );
   const currentChapterIndex = chapterIds.indexOf(chapterId);
+  const isFirstChapter = currentChapterIndex <= 0;
   const isLastChapter = currentChapterIndex === chapterIds.length - 1;
+
+  const handlePrevChapter = () => {
+    if (!isFirstChapter) {
+      navigation.replace("BookContent", { bookId, chapterId: chapterIds[currentChapterIndex - 1] });
+    }
+  };
 
   const handleNextChapter = () => {
     if (!isLastChapter) {
-      const nextChapterId = chapterIds[currentChapterIndex + 1];
-      navigation.replace("BookContent", { bookId, chapterId: nextChapterId });
+      navigation.replace("BookContent", { bookId, chapterId: chapterIds[currentChapterIndex + 1] });
     }
   };
 
   return (
-    <ScrollView contentContainerStyle={[styles.contentContainer, { backgroundColor: colors.background }]}>
-      <Text style={[styles.contentText, { color: colors.text }]}>
+    <ScrollView
+      style={{ flex: 1, backgroundColor: colors.background }}
+      contentContainerStyle={[styles.contentContainer, { flexGrow: 1, backgroundColor: colors.background }]}
+    >
+      <Text selectable selectionColor="rgba(74, 144, 226, 0.35)" style={[styles.contentText, { color: colors.text }]}>
         {chapter.content.split("\n").map((line, index) => {
           const trimmedLine = line.trim();
-          // Check if the line starts with a number - passage titles don't start with numbers
           const isVerse = /^\d/.test(trimmedLine);
 
           return (
@@ -154,46 +195,90 @@ const BookContentScreen = ({ route, navigation }) => {
           );
         })}
       </Text>
-      {!isLastChapter && (
-        <TouchableOpacity style={styles.button} onPress={handleNextChapter}>
-          <Text style={styles.buttonText}>Próximo capítulo</Text>
-        </TouchableOpacity>
-      )}
+      <View style={styles.chapterNavRow}>
+        {!isFirstChapter && (
+          <TouchableOpacity style={[styles.button, styles.chapterNavButton]} onPress={handlePrevChapter}>
+            <Text style={styles.buttonText}>Capítulo anterior</Text>
+          </TouchableOpacity>
+        )}
+        {!isLastChapter && (
+          <TouchableOpacity style={[styles.button, styles.chapterNavButton]} onPress={handleNextChapter}>
+            <Text style={styles.buttonText}>Próximo capítulo</Text>
+          </TouchableOpacity>
+        )}
+      </View>
     </ScrollView>
   );
 };
 
-// Home screen for Hinario
+// Home screen for Hinario (virtualized FlatList for instant 486-item scrolling & search)
 const HinarioScreen = ({ navigation }) => {
   const { colors } = useTheme();
   const colorScheme = useColorScheme();
   const [searchQuery, setSearchQuery] = useState("");
 
-  const normalizeString = (str) => {
-    return str.normalize("NFD").replace(/[\u0300-\u036f]/g, "");
-  };
+  const handleHinoPress = useCallback(
+    (hinoId) => {
+      navigation.navigate("HinoContent", { hinoId });
+      setSearchQuery("");
+    },
+    [navigation]
+  );
 
-  const handleHinoPress = (hinoId) => {
-    navigation.navigate("HinoContent", { hinoId });
-    setSearchQuery(""); // Clear the search
-  };
+  const filteredHinos = useMemo(() => {
+    const q = normalizeString(searchQuery.trim());
+    if (!q) return ALL_HINOS;
+    return ALL_HINOS.filter((h) => h.normTitle.includes(q));
+  }, [searchQuery]);
 
-  const filteredHinos = Object.keys(hinoContent).filter((hinoId) => normalizeString(hinoContent[hinoId].title.toLowerCase()).includes(normalizeString(searchQuery.toLowerCase())));
+  const renderHinoItem = useCallback(
+    ({ item }) => (
+      <TouchableOpacity style={styles.button} onPress={() => handleHinoPress(item.id)}>
+        <Text style={styles.buttonText}>{item.title}</Text>
+      </TouchableOpacity>
+    ),
+    [handleHinoPress]
+  );
 
   return (
     <View style={[styles.container, { backgroundColor: colors.background }]}>
       <StatusBar barStyle="light-content" backgroundColor="#4A90E2" />
-      <TextInput style={[styles.searchBar, { color: colors.text, backgroundColor: colorScheme === "dark" ? "#333" : "#eee", borderColor: "#4A90E2" }]} placeholder="Pesquisar" placeholderTextColor="#888" value={searchQuery} onChangeText={setSearchQuery} />
-      <ScrollView contentContainerStyle={[styles.buttonContainer, { backgroundColor: colors.background }]} keyboardShouldPersistTaps={"handled"}>
-        {/* Only Column */}
-        <View style={styles.columnBig}>
-          {filteredHinos.map((hinoId) => (
-            <TouchableOpacity key={hinoId} style={styles.button} onPress={() => handleHinoPress(hinoId)}>
-              <Text style={styles.buttonText}>{hinoContent[hinoId].title}</Text>
-            </TouchableOpacity>
-          ))}
-        </View>
-      </ScrollView>
+      <View style={styles.searchWrapper}>
+        <TextInput
+          style={[
+            styles.searchBar,
+            {
+              color: colors.text,
+              backgroundColor: colorScheme === "dark" ? "#333" : "#eee",
+              borderColor: "#4A90E2",
+            },
+          ]}
+          placeholder="Pesquisar hino ou número"
+          placeholderTextColor="#888"
+          value={searchQuery}
+          onChangeText={setSearchQuery}
+        />
+        {searchQuery.length > 0 && (
+          <TouchableOpacity style={styles.clearButton} onPress={() => setSearchQuery("")}>
+            <Text style={styles.clearButtonText}>✕</Text>
+          </TouchableOpacity>
+        )}
+      </View>
+      <FlatList
+        data={filteredHinos}
+        keyExtractor={(item) => item.id}
+        renderItem={renderHinoItem}
+        style={{ flex: 1, width: "100%" }}
+        contentContainerStyle={styles.hinoListContent}
+        keyboardShouldPersistTaps="handled"
+        initialNumToRender={16}
+        maxToRenderPerBatch={16}
+        windowSize={7}
+        removeClippedSubviews={true}
+        ListEmptyComponent={
+          <Text style={[styles.emptyText, { color: colors.text }]}>Nenhum hino encontrado.</Text>
+        }
+      />
     </View>
   );
 };
@@ -205,8 +290,11 @@ const HinoContentScreen = ({ route, navigation }) => {
   const hino = hinoContent[hinoId];
 
   return (
-    <ScrollView contentContainerStyle={[styles.contentContainer, { backgroundColor: colors.background }]}>
-      <Text style={[styles.contentText, { color: colors.text }]}>
+    <ScrollView
+      style={{ flex: 1, backgroundColor: colors.background }}
+      contentContainerStyle={[styles.contentContainer, { flexGrow: 1, backgroundColor: colors.background }]}
+    >
+      <Text selectable selectionColor="rgba(74, 144, 226, 0.35)" style={[styles.contentText, { color: colors.text }]}>
         {hino.content.split("\n").map((line, index) => (
           <Text key={index} style={line.startsWith("    ") ? { fontWeight: "bold" } : {}}>
             {line}
@@ -214,12 +302,14 @@ const HinoContentScreen = ({ route, navigation }) => {
           </Text>
         ))}
       </Text>
-      <TouchableOpacity
-        style={[styles.button, { marginTop: 20 }]}
-        onPress={() => navigation.navigate("HinoPartitura", { hinoId })}
-      >
-        <Text style={styles.buttonText}>Partitura</Text>
-      </TouchableOpacity>
+      {Boolean(hino.abc) && (
+        <TouchableOpacity
+          style={[styles.button, { marginTop: 20 }]}
+          onPress={() => navigation.navigate("HinoPartitura", { hinoId })}
+        >
+          <Text style={styles.buttonText}>Partitura</Text>
+        </TouchableOpacity>
+      )}
     </ScrollView>
   );
 };
@@ -232,11 +322,12 @@ const HinoPartituraScreen = ({ route }) => {
   const { hinoId } = route.params;
   const hino = hinoContent[hinoId];
 
-  // Use specific abc notation if provided, otherwise a standard scale using the hino's title
-  const abcNotation = hino.abc || `X: 999\nT: ${hino.title}\nC: CCB\nM: 4/4\nL: 1/4\nK: C\nC D E F | G A B c | c B A G | F E D C |`;
+  const abcNotation =
+    hino.abc ||
+    `X: 999\nT: ${hino.title}\nC: CCB\nM: 4/4\nL: 1/4\nK: C\nC D E F | G A B c | c B A G | F E D C |`;
 
-  // Inline HTML string using base64 for fully offline rendering of abcjs
-  const htmlContent = `
+  const htmlContent = useMemo(
+    () => `
     <!DOCTYPE html>
     <html>
       <head>
@@ -244,7 +335,7 @@ const HinoPartituraScreen = ({ route }) => {
         <style>
           body {
             margin: 0;
-            padding: 16px;
+            padding: 16px 16px 32px 16px;
             background-color: ${isDark ? "#191919" : "#ffffff"};
             color: ${isDark ? "#ffffff" : "#000000"};
             display: flex;
@@ -302,7 +393,9 @@ const HinoPartituraScreen = ({ route }) => {
         </script>
       </body>
     </html>
-  `;
+  `,
+    [abcNotation, isDark]
+  );
 
   return (
     <View style={{ flex: 1, backgroundColor: colors.background }}>
@@ -313,12 +406,13 @@ const HinoPartituraScreen = ({ route }) => {
         javaScriptEnabled={true}
         domStorageEnabled={true}
         scalesPageToFit={true}
+        textZoom={100}
       />
     </View>
   );
 };
 
-// Wrap existing Stack navigator in a new component
+// Stack navigator for Bíblia
 const BibliaStack = () => {
   return (
     <Stack.Navigator>
@@ -348,17 +442,16 @@ const BibliaStack = () => {
       />
       <Stack.Screen
         name="BookContent"
+        component={BookContentScreen}
         options={({ route }) => ({
-          title: `Capítulo ${route.params.chapterId}`,
+          title: `${bookContent[route.params.bookId].title} ${route.params.chapterId}`,
           headerTitleAlign: "center",
           headerTintColor: "#fff",
           headerStyle: {
             backgroundColor: "#4A90E2",
           },
         })}
-      >
-        {(props) => <BookContentScreen {...props} />}
-      </Stack.Screen>
+      />
     </Stack.Navigator>
   );
 };
@@ -393,14 +486,17 @@ const HinarioStack = () => {
       <Stack.Screen
         name="HinoPartitura"
         component={HinoPartituraScreen}
-        options={({ route }) => ({
-          title: `Partitura - Hino ${route.params.hinoId}`,
-          headerTitleAlign: "center",
-          headerTintColor: "#fff",
-          headerStyle: {
-            backgroundColor: "#4A90E2",
-          },
-        })}
+        options={({ route }) => {
+          const idNum = Number(route.params.hinoId);
+          return {
+            title: idNum > 480 ? `Partitura - Coro ${idNum - 480}` : `Partitura - Hino ${idNum}`,
+            headerTitleAlign: "center",
+            headerTintColor: "#fff",
+            headerStyle: {
+              backgroundColor: "#4A90E2",
+            },
+          };
+        }}
       />
     </Stack.Navigator>
   );
@@ -410,11 +506,11 @@ const MyLightTheme = {
   ...DefaultTheme,
   colors: {
     ...DefaultTheme.colors,
-    background: "#ffffffff",
-    text: "#000",
+    background: "#ffffff",
+    text: "#000000",
     card: "#4A90E2",
     primary: "#4A90E2",
-    border: "#ccc",
+    border: "#cccccc",
   },
 };
 
@@ -423,10 +519,10 @@ const MyDarkTheme = {
   colors: {
     ...DarkTheme.colors,
     background: "#191919",
-    text: "#fff",
+    text: "#ffffff",
     card: "#4A90E2",
     primary: "#4A90E2",
-    border: "#333",
+    border: "#333333",
   },
 };
 
@@ -452,7 +548,7 @@ const MainTabs = () => {
           position: "top",
         },
         tabBarLabelStyle: {
-          textTransform: "none", // Prevents uppercase transformation
+          textTransform: "none",
           fontSize: 14,
         },
       }}
@@ -492,10 +588,38 @@ const App = () => {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    justifyContent: "center",
     alignItems: "center",
     padding: 20,
     backgroundColor: "#191919",
+  },
+  searchWrapper: {
+    width: "100%",
+    position: "relative",
+    marginBottom: 16,
+  },
+  searchBar: {
+    width: "100%",
+    height: 44,
+    borderColor: "#4A90E2",
+    borderWidth: 1,
+    borderRadius: 8,
+    paddingLeft: 16,
+    paddingRight: 40,
+    color: "#fff",
+    backgroundColor: "#333",
+  },
+  clearButton: {
+    position: "absolute",
+    right: 10,
+    top: 0,
+    bottom: 0,
+    justifyContent: "center",
+    paddingHorizontal: 6,
+  },
+  clearButtonText: {
+    color: "#888",
+    fontSize: 16,
+    fontWeight: "bold",
   },
   buttonContainer: {
     flexDirection: "row",
@@ -504,20 +628,27 @@ const styles = StyleSheet.create({
     paddingHorizontal: 10,
     backgroundColor: "#191919",
   },
+  hinoListContent: {
+    paddingHorizontal: 10,
+    paddingBottom: 16,
+  },
+  emptyText: {
+    textAlign: "center",
+    marginTop: 32,
+    fontSize: 15,
+    opacity: 0.7,
+  },
   column: {
     width: "45%",
   },
   columnSmall: {
     width: "22%",
   },
-  columnBig: {
-    width: "90%",
-  },
   button: {
     backgroundColor: "#4A90E2",
     padding: 15,
     borderRadius: 8,
-    marginVertical: 10,
+    marginVertical: 8,
     width: "100%",
     shadowColor: "#000",
     shadowOffset: {
@@ -528,24 +659,14 @@ const styles = StyleSheet.create({
     shadowRadius: 3.84,
     elevation: 5,
   },
-  chapterContainer: {
-    width: "80%",
-    marginTop: 20,
+  chapterNavRow: {
+    flexDirection: "row",
+    justifyContent: "space-between",
+    gap: 12,
+    marginTop: 12,
   },
-  chapterButton: {
-    backgroundColor: "#4A90E2",
-    padding: 15,
-    borderRadius: 8,
-    marginVertical: 10,
-    width: "100%",
-    shadowColor: "#000",
-    shadowOffset: {
-      width: 0,
-      height: 2,
-    },
-    shadowOpacity: 0.25,
-    shadowRadius: 3.84,
-    elevation: 5,
+  chapterNavButton: {
+    flex: 1,
   },
   buttonText: {
     color: "white",
@@ -556,7 +677,7 @@ const styles = StyleSheet.create({
   bookTitle: {
     fontSize: 18,
     fontWeight: "bold",
-    marginBottom: 20,
+    marginBottom: 16,
     color: "#fff",
   },
   contentContainer: {
@@ -566,7 +687,7 @@ const styles = StyleSheet.create({
   contentTitle: {
     fontSize: 18,
     fontWeight: "bold",
-    marginBottom: 20,
+    marginBottom: 16,
     color: "#fff",
     textAlign: "center",
   },
@@ -575,16 +696,6 @@ const styles = StyleSheet.create({
     lineHeight: 24,
     textAlign: "left",
     color: "#fff",
-  },
-  searchBar: {
-    height: 40,
-    borderColor: "#4A90E2",
-    borderWidth: 1,
-    borderRadius: 8,
-    paddingHorizontal: 25,
-    marginBottom: 20,
-    color: "#fff",
-    backgroundColor: "#333",
   },
 });
 
