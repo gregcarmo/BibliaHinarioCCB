@@ -1,5 +1,5 @@
 // App.js
-import React, { useMemo, useState, useCallback } from "react";
+import React, { useMemo, useState, useCallback, useRef } from "react";
 import { NavigationContainer, DarkTheme, DefaultTheme, useTheme } from "@react-navigation/native";
 import { createMaterialTopTabNavigator } from "@react-navigation/material-top-tabs";
 import { createNativeStackNavigator } from "@react-navigation/native-stack";
@@ -314,6 +314,13 @@ const HinoContentScreen = ({ route, navigation }) => {
   );
 };
 
+const TUNINGS = [
+  { id: "C",  label: "Dó",  transpose: 0, bassOctaveDown: false },
+  { id: "Bb", label: "Si♭", transpose: 2, bassOctaveDown: false },
+  { id: "Eb", label: "Mi♭", transpose: 9, bassOctaveDown: true  },
+  { id: "F",  label: "Fá",  transpose: 7, bassOctaveDown: true  },
+];
+
 // Hino Partitura Screen Component
 const HinoPartituraScreen = ({ route }) => {
   const { colors } = useTheme();
@@ -321,6 +328,8 @@ const HinoPartituraScreen = ({ route }) => {
   const isDark = colorScheme === "dark";
   const { hinoId } = route.params;
   const hino = hinoContent[hinoId];
+  const [selectedTuning, setSelectedTuning] = useState("C");
+  const webViewRef = useRef(null);
 
   const abcNotation =
     hino.abc ||
@@ -377,19 +386,26 @@ const HinoPartituraScreen = ({ route }) => {
       <body>
         <div id="paper"></div>
         <script type="text/javascript">
-          try {
-            const abc = ${JSON.stringify(abcNotation)};
-            ABCJS.renderAbc("paper", abc, {
-              responsive: "resize",
-              scale: 1.0,
-              paddingtop: 0,
-              paddingbottom: 0,
-              paddingright: 0,
-              paddingleft: 0
-            });
-          } catch (e) {
-            document.body.innerHTML = "<p style='color: red;'>Erro ao renderizar partitura: " + e.message + "</p>";
-          }
+          const BASE_ABC = ${JSON.stringify(abcNotation)};
+          window.renderTuning = function(transpose, bassOctaveDown) {
+            try {
+              const abc = bassOctaveDown
+                ? BASE_ABC.replace(/^(V:[TB]\\s+clef=bass.*)$/gm, "$1 octave=-1")
+                : BASE_ABC;
+              ABCJS.renderAbc("paper", abc, {
+                responsive: "resize",
+                scale: 1.0,
+                visualTranspose: transpose,
+                paddingtop: 0,
+                paddingbottom: 0,
+                paddingright: 0,
+                paddingleft: 0
+              });
+            } catch (e) {
+              document.body.innerHTML = "<p style='color: red;'>Erro ao renderizar partitura: " + e.message + "</p>";
+            }
+          };
+          window.renderTuning(0, false);
         </script>
       </body>
     </html>
@@ -397,9 +413,61 @@ const HinoPartituraScreen = ({ route }) => {
     [abcNotation, isDark]
   );
 
+  const handleSelectTuning = useCallback((tuning) => {
+    setSelectedTuning(tuning.id);
+    webViewRef.current?.injectJavaScript(
+      `window.renderTuning && window.renderTuning(${tuning.transpose}, ${tuning.bassOctaveDown}); true;`
+    );
+  }, []);
+
+  const handleWebViewLoadEnd = useCallback(() => {
+    const active = TUNINGS.find((t) => t.id === selectedTuning);
+    if (active && active.transpose !== 0) {
+      webViewRef.current?.injectJavaScript(
+        `window.renderTuning && window.renderTuning(${active.transpose}, ${active.bassOctaveDown}); true;`
+      );
+    }
+  }, [selectedTuning]);
+
   return (
     <View style={{ flex: 1, backgroundColor: colors.background }}>
+      <View
+        style={[
+          styles.tuningBar,
+          {
+            backgroundColor: colors.background,
+            borderBottomColor: colors.border,
+          },
+        ]}
+      >
+        {TUNINGS.map((tuning) => {
+          const isActive = selectedTuning === tuning.id;
+          return (
+            <TouchableOpacity
+              key={tuning.id}
+              style={[
+                styles.tuningButton,
+                {
+                  backgroundColor: isActive ? "#4A90E2" : isDark ? "#2a2a2a" : "#eeeeee",
+                  borderColor: isActive ? "#4A90E2" : colors.border,
+                },
+              ]}
+              onPress={() => handleSelectTuning(tuning)}
+            >
+              <Text
+                style={[
+                  styles.tuningButtonText,
+                  { color: isActive ? "#ffffff" : colors.text },
+                ]}
+              >
+                {tuning.label}
+              </Text>
+            </TouchableOpacity>
+          );
+        })}
+      </View>
       <WebView
+        ref={webViewRef}
         originWhitelist={["*"]}
         source={{ html: htmlContent }}
         style={{ flex: 1, backgroundColor: colors.background }}
@@ -407,6 +475,7 @@ const HinoPartituraScreen = ({ route }) => {
         domStorageEnabled={true}
         scalesPageToFit={true}
         textZoom={100}
+        onLoadEnd={handleWebViewLoadEnd}
       />
     </View>
   );
@@ -696,6 +765,26 @@ const styles = StyleSheet.create({
     lineHeight: 24,
     textAlign: "left",
     color: "#fff",
+  },
+  tuningBar: {
+    flexDirection: "row",
+    justifyContent: "space-between",
+    gap: 8,
+    paddingHorizontal: 14,
+    paddingVertical: 10,
+    borderBottomWidth: 1,
+  },
+  tuningButton: {
+    flex: 1,
+    paddingVertical: 8,
+    borderRadius: 8,
+    borderWidth: 1,
+    alignItems: "center",
+    justifyContent: "center",
+  },
+  tuningButtonText: {
+    fontSize: 15,
+    fontWeight: "600",
   },
 });
 
